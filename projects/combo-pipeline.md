@@ -48,6 +48,10 @@ Scheduled Task propri ma di **job del dispatcher generale** della macchina
 ## Changelog
 
 <!-- Cose completate, dalla più recente. Formato: `- gg/mm/aaaa — testo` -->
+- 29/11/2026 — **Reddit via Bright Data: i guasti di Bright Data non fanno più fallire il job.**
+  - **Sintomo:** dal 20 al 26/11 sette richieste sono finite vuote (codici `proxy` sei volte, `rate_limit` una, letti dal pannello Bright Data), e ogni notte `beyblade-collect` falliva con un avviso all'utente; dal 27/11 la raccolta è ripresa da sola, 70 post a notte. L'account è attivo, 616 crediti gratuiti usati su 5.000 a novembre: l'assistente del supporto che lo dava sospeso guardava un altro account.
+  - **Comportamento nuovo:** un guasto dal lato di Bright Data esce 0 con la riga «Reddit: AVVISO»; il job fallisce solo su un rifiuto nostro (4xx tranne 429) o dopo 7 giorni senza post (soglia scelta, non misurata). Con la stessa regola il guasto del 20-26/11 avrebbe dato al più un avviso, la settima notte. Regressione in `npm run test:reddit-bd`.
+  - Persi i post di r/Beyblade del 20-26/11: ogni giro chiede solo gli ultimi 70.
 - 13/11/2026 — **Reddit torna in raccolta passando da Bright Data.**
   - **Antefatto:** Reddit ha respinto la richiesta di accesso ai dati il 12/11/2026, un'ora dopo l'invio (richiesta 18735677), con una formula standard: «not in compliance with Reddit's Responsible Builder Policy and/or lacks necessary details». L'utente ha scelto di leggere Reddit tramite un servizio esterno.
   - **Scelta dell'utente, col mio parere contrario dichiarato:** resta una raccolta che Reddit ha negato, fatta da un intermediario. Scartati: gli scraper su Apify (quello con 5.000 post gratis aveva 0 recensioni e 2 utenti), i repository GitHub che leggono Reddit dalla nostra macchina, l'API ufficiale.

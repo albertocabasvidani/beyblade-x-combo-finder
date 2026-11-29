@@ -4,7 +4,7 @@
  *
  * Uso: npx tsx scripts/test-reddit-bd.ts
  */
-import { daRecord, parlaDiTorneo } from './scrape-reddit';
+import { daRecord, parlaDiTorneo, codiceUscita, rifiutoNostro } from './scrape-reddit';
 
 let falliti = 0;
 function check(nome: string, ok: boolean, dettaglio = '') {
@@ -50,6 +50,19 @@ for (const [title, body, atteso] of casi) {
   const post = { id: 'x', title, body, url: 'u', score: 0, date: '', comments: [] };
   check(`filtro: «${title}» ${atteso ? 'passa' : 'resta fuori'}`, parlaDiTorneo(post) === atteso);
 }
+
+// Quando il giro fa fallire il job. Ora fissa al 26/11/2026 01:20, settima notte vuota per i proxy
+// di Bright Data; l'ultimo giro buono è del 19/11.
+const ora = Date.parse('2026-11-26T01:20:00Z');
+const T = { transitorio: true }, N = { transitorio: false };
+check('uscita: nessun fallimento → 0', codiceUscita([], '2026-11-01T00:00:00Z', ora) === 0);
+check('uscita: guasto di Bright Data, post di 3 giorni fa → 0', codiceUscita([T], '2026-11-23T01:00:00Z', ora) === 0);
+check('uscita: guasto di Bright Data, post di 6,9 giorni fa → 0', codiceUscita([T], '2026-11-19T03:00:00Z', ora) === 0);
+check('uscita: guasto di Bright Data, post di 8 giorni fa → 2', codiceUscita([T], '2026-11-18T01:00:00Z', ora) === 2);
+check('uscita: guasto di Bright Data, mai un post → 2', codiceUscita([T], undefined, ora) === 2);
+check('uscita: rifiuto nostro anche con post di ieri → 2', codiceUscita([T, N], '2026-11-25T01:00:00Z', ora) === 2);
+check('rifiuto nostro: 401 e 402 sì', rifiutoNostro(401) && rifiutoNostro(402));
+check('rifiuto nostro: 429, 500, 503 no', !rifiutoNostro(429) && !rifiutoNostro(500) && !rifiutoNostro(503));
 
 console.log(falliti ? `\n${falliti} controlli falliti` : '\nTutti i controlli passati');
 process.exit(falliti ? 1 : 0);

@@ -24,8 +24,17 @@
  * oltre la quota paga.
  *
  * Senza BRIGHTDATA_API_KEY (nel `.env` o nell'ambiente) la fonte è spenta: lo script lo dice ed
- * esce 0. Con la chiave, ogni fallimento esce 2. Non distruttivo: la cache si riscrive solo quando
- * ci sono post nuovi, uniti agli esistenti per id.
+ * esce 0. Non distruttivo: la cache si riscrive solo quando ci sono post nuovi, uniti agli
+ * esistenti per id.
+ *
+ * Uscita 2 (job in errore, e quindi un avviso all'utente) solo quando serve un intervento:
+ *   - un rifiuto che dipende da noi: HTTP 4xx diverso da 429 (chiave, permessi, pagamento);
+ *   - nessun post ricevuto da più di GIORNI_SENZA_POST giorni, qualunque sia la causa.
+ * Gli altri fallimenti stanno dal lato di Bright Data e si ritentano da soli la notte dopo: una
+ * richiesta finita vuota (codici `proxy` e `rate_limit`), uno stato «failed», una richiesta ferma,
+ * un 5xx, un 429, la rete. Escono 0 con la riga «Reddit: AVVISO». Dal 20 al 26/11/2026 sette
+ * notti di fila sono finite vuote per i proxy di Bright Data, ognuna con un errore del job, poi la
+ * raccolta è ripresa da sola senza nessun intervento.
  */
 import { readFileSync, writeFileSync, existsSync } from 'fs';
 import { join } from 'path';
@@ -39,6 +48,8 @@ const SUBREDDIT_URL = 'https://www.reddit.com/r/Beyblade/';
 const KEEP_TOP = 150;
 const TETTO_MENSILE = 4500;
 const ORE_MASSIME_IN_CORSO = 24;
+// Scelta, non misura: il guasto più lungo visto dal lato di Bright Data è durato 7 notti.
+const GIORNI_SENZA_POST = 7;
 const POST_PER_GIRO = (() => {
   const n = parseInt(process.env.REDDIT_BD_LIMIT ?? '', 10);
   return Number.isFinite(n) && n > 0 && n <= 200 ? n : 70;
@@ -115,10 +126,33 @@ export function fondi(records: any[]): { ricevuti: number; rilevanti: number; nu
   return { ricevuti, rilevanti, nuovi, inCache: top.length };
 }
 
-class Fallimento extends Error {}
+/** `transitorio`: il guasto sta dal lato di Bright Data e il giro dopo riprova da solo. */
+class Fallimento extends Error {
+  constructor(msg: string, readonly transitorio = true) { super(msg); }
+}
+
+/** Un rifiuto HTTP è nostro (chiave, permessi, pagamento) se è un 4xx diverso da 429. */
+export const rifiutoNostro = (status: number): boolean => status >= 400 && status < 500 && status !== 429;
+
+/**
+ * Exit code del giro. 2 se un fallimento chiede un intervento, o se da più di GIORNI_SENZA_POST
+ * giorni non arriva nessun post; altrimenti 0, anche con un fallimento transitorio.
+ */
+export function codiceUscita(fallimenti: { transitorio: boolean }[], lastOk: string | undefined, ora = Date.now()): 0 | 2 {
+  if (fallimenti.length === 0) return 0;
+  if (fallimenti.some((f) => !f.transitorio)) return 2;
+  const ok = lastOk ? Date.parse(lastOk) : NaN;
+  if (!Number.isFinite(ok)) return 2;
+  return (ora - ok) / 864e5 > GIORNI_SENZA_POST ? 2 : 0;
+}
 
 async function chiama(key: string, url: string, init: RequestInit = {}): Promise<{ status: number; text: string }> {
-  const r = await fetch(url, { ...init, headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json', ...(init.headers ?? {}) } });
+  let r: Response;
+  try {
+    r = await fetch(url, { ...init, headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json', ...(init.headers ?? {}) } });
+  } catch (e: any) {
+    throw new Fallimento(`Bright Data non raggiungibile: ${e?.message ?? e}`);
+  }
   // La risposta non contiene la chiave, ma si toglie comunque prima di poterla stampare.
   return { status: r.status, text: (await r.text()).split(key).join('<chiave>') };
 }
@@ -130,7 +164,7 @@ async function ritira(key: string, stato: Stato): Promise<string> {
   const p = await chiama(key, `${API}/progress/${pend.snapshotId}`);
   let j: any = {};
   try { j = JSON.parse(p.text); } catch { /* non JSON */ }
-  if (p.status !== 200 || !j.status) throw new Fallimento(`stato della richiesta ${pend.snapshotId} illeggibile: HTTP ${p.status} ${p.text.slice(0, 200)}`);
+  if (p.status !== 200 || !j.status) throw new Fallimento(`stato della richiesta ${pend.snapshotId} illeggibile: HTTP ${p.status} ${p.text.slice(0, 200)}`, !rifiutoNostro(p.status));
   if (j.status === 'running') {
     const ore = (Date.now() - Date.parse(pend.triggeredAt)) / 36e5;
     if (ore > ORE_MASSIME_IN_CORSO) {
@@ -172,7 +206,7 @@ async function lancia(key: string, stato: Stato): Promise<string> {
   const r = await chiama(key, url, { method: 'POST', body: JSON.stringify([{ url: SUBREDDIT_URL, sort_by: 'New' }]) });
   let j: any = {};
   try { j = JSON.parse(r.text); } catch { /* non JSON */ }
-  if (r.status !== 200 || !j.snapshot_id) throw new Fallimento(`lancio rifiutato: HTTP ${r.status} ${r.text.slice(0, 200)}`);
+  if (r.status !== 200 || !j.snapshot_id) throw new Fallimento(`lancio rifiutato: HTTP ${r.status} ${r.text.slice(0, 200)}`, !rifiutoNostro(r.status));
   stato.pending = { snapshotId: j.snapshot_id, triggeredAt: adesso(), limit: POST_PER_GIRO };
   return `lanciata la richiesta di ${POST_PER_GIRO} post (${usati} crediti usati nel mese)`;
 }
@@ -185,26 +219,35 @@ async function main() {
   }
   const stato = leggiJson<Stato>(STATE_PATH, {});
   const parti: string[] = [];
-  let errore = '';
+  const fallimenti: Fallimento[] = [];
   try {
     parti.push(await ritira(key, stato));
     parti.push(await lancia(key, stato));
   } catch (e: any) {
     if (!(e instanceof Fallimento)) throw e;
-    errore = e.message;
+    fallimenti.push(e);
     // Un ritiro fallito non deve fermare il lancio: altrimenti un guasto costa due notti.
     if (!stato.pending) {
-      try { parti.push(await lancia(key, stato)); } catch (e2: any) { errore += ` | ${e2?.message ?? e2}`; }
+      try { parti.push(await lancia(key, stato)); } catch (e2: any) {
+        fallimenti.push(e2 instanceof Fallimento ? e2 : new Fallimento(String(e2?.message ?? e2), false));
+      }
     }
   } finally {
     writeFileSync(STATE_PATH, JSON.stringify(stato, null, 2));
   }
   // Una sola riga che comincia per «Reddit:»: è quella che collect-sources ristampa nel riepilogo.
-  if (errore) {
-    console.error(`Reddit: FALLITO: ${errore}${parti.length ? ` | ${parti.join(' | ')}` : ''}`);
+  if (fallimenti.length === 0) {
+    console.log(`Reddit: ${parti.join(' | ')}`);
+    return;
+  }
+  const codice = codiceUscita(fallimenti, stato.lastOk);
+  const ultimo = stato.lastOk ? `ultimi post ricevuti il ${stato.lastOk.slice(0, 16)}` : 'nessun post mai ricevuto';
+  const testo = `${fallimenti.map((f) => f.message).join(' | ')}${parti.length ? ` | ${parti.join(' | ')}` : ''} | ${ultimo}`;
+  if (codice === 2) {
+    console.error(`Reddit: FALLITO: ${testo}`);
     process.exitCode = 2;
   } else {
-    console.log(`Reddit: ${parti.join(' | ')}`);
+    console.log(`Reddit: AVVISO, guasto di Bright Data, si riprova al giro dopo: ${testo}`);
   }
 }
 

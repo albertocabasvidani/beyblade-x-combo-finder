@@ -288,7 +288,7 @@ mai via API a pagamento. L'IA non calcola mai lo score né ri-parsa ciò che il 
   `fetch:transcripts` gira SEPARATO (ogni 5 min, `--batch 1`):
   scarica solo i video `relevant:true` (giudicati da `/judge-youtube`), nella lingua reale del video
   (`youtube_transcript_api.list()` + `.translate('en')` se non-EN e traducibile).
-- `collect-sources-task.bat` restituisce l'exit code di `collect:sources`: una fonte in errore fa fallire il job `beyblade-collect`. Con `BRIGHTDATA_API_KEY` presente `scrape-reddit.ts` esce 2 a ogni fallimento
+- `collect-sources-task.bat` restituisce l'exit code di `collect:sources`: una fonte in errore fa fallire il job `beyblade-collect`. Con `BRIGHTDATA_API_KEY` presente `scrape-reddit.ts` esce 2 solo su un rifiuto nostro (HTTP 4xx tranne 429: chiave, pagamento) o se non arrivano post da più di 7 giorni; un guasto dal lato di Bright Data (richiesta vuota per `proxy`/`rate_limit`, 5xx, rete) esce 0 con la riga «Reddit: AVVISO» e si ritenta la notte dopo
 - WBO gira headed (lo scheduler headless lo lascia no-op): rieseguire a mano quando serve dato fresco.
 - Bright Data: quota gratuita di 5.000 crediti al mese, un credito per post; lo script si ferma a 4.500 (`TETTO_MENSILE`).
   Non caricare fondi sull'account: senza fondi, a quota finita arriva un errore e nessun addebito.
