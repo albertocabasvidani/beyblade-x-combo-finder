@@ -32,7 +32,9 @@
  *   - nessun post ricevuto da più di GIORNI_SENZA_POST giorni, qualunque sia la causa.
  * Gli altri fallimenti stanno dal lato di Bright Data e si ritentano da soli la notte dopo: una
  * richiesta finita vuota (codici `proxy` e `rate_limit`), uno stato «failed», una richiesta ferma,
- * un 5xx, un 429, la rete. Escono 0 con la riga «Reddit: AVVISO». Dal 20 al 26/11/2026 sette
+ * un 5xx, un 429, la rete. Una richiesta finita vuota si ritenta subito, nello stesso giro, fino a
+ * 6 controlli a 5 minuti l'uno dall'altro (`ritenta`); se nessun ritentativo porta post, il giro
+ * esce 0 con la riga «Reddit: AVVISO». Dal 20 al 26/11/2026 sette
  * notti di fila sono finite vuote per i proxy di Bright Data, ognuna con un errore del job, poi la
  * raccolta è ripresa da sola senza nessun intervento.
  */
@@ -50,6 +52,15 @@ const TETTO_MENSILE = 4500;
 const ORE_MASSIME_IN_CORSO = 24;
 // Scelta, non misura: il guasto più lungo visto dal lato di Bright Data è durato 7 notti.
 const GIORNI_SENZA_POST = 7;
+// Ritentativi nello stesso giro dopo una richiesta finita vuota: un controllo ogni 5 minuti, al
+// più 6 (mezz'ora, scelta dell'utente). Una raccolta da 70 post è durata da 4 a 11 minuti, una
+// fallita da 8 a 19 (pannello Bright Data, 20-29/11/2026). REDDIT_BD_INTERVALLO_SEC lo accorcia
+// per una prova a mano.
+const TENTATIVI = 6;
+const INTERVALLO_MS = (() => {
+  const s = parseInt(process.env.REDDIT_BD_INTERVALLO_SEC ?? '', 10);
+  return Number.isFinite(s) && s > 0 ? s * 1000 : 5 * 60_000;
+})();
 const POST_PER_GIRO = (() => {
   const n = parseInt(process.env.REDDIT_BD_LIMIT ?? '', 10);
   // Fino a 1000 per un recupero a mano dopo un guasto (Bright Data non filtra per data: si
@@ -129,7 +140,7 @@ export function fondi(records: any[]): { ricevuti: number; rilevanti: number; nu
 }
 
 /** `transitorio`: il guasto sta dal lato di Bright Data e il giro dopo riprova da solo. */
-class Fallimento extends Error {
+export class Fallimento extends Error {
   constructor(msg: string, readonly transitorio = true) { super(msg); }
 }
 
@@ -213,6 +224,50 @@ async function lancia(key: string, stato: Stato): Promise<string> {
   return `lanciata la richiesta di ${POST_PER_GIRO} post (${usati} crediti usati nel mese)`;
 }
 
+const comeFallimento = (e: any): Fallimento => (e instanceof Fallimento ? e : new Fallimento(String(e?.message ?? e), false));
+
+export interface PassiGiro {
+  ritira: () => Promise<string>;
+  lancia: () => Promise<string>;
+  /** C'è una richiesta lanciata e non ancora ritirata. */
+  inCorso: () => boolean;
+  attendi: (ms: number) => Promise<void>;
+}
+
+/**
+ * Ritentativi nello stesso giro. Si entra solo se il ritiro è fallito per un guasto di Bright Data
+ * ed è partita la richiesta sostitutiva: ogni INTERVALLO_MS se ne controlla lo stato, al più
+ * TENTATIVI volte. Se è ancora in corso si aspetta il controllo dopo; se è finita vuota se ne lancia
+ * un'altra; se è arrivata coi post, i post entrano in cache, si lancia la richiesta per la notte
+ * dopo e il giro è riuscito. Una sola richiesta per volta: due raccolte riuscite insieme
+ * costerebbero crediti doppi. Allo scadere una richiesta ancora in corso resta per la notte dopo.
+ */
+export async function ritenta(passi: PassiGiro, fallimenti: Fallimento[], parti: string[], tentativi = TENTATIVI, intervallo = INTERVALLO_MS): Promise<void> {
+  if (fallimenti.length === 0 || fallimenti.some((f) => !f.transitorio) || !passi.inCorso()) return;
+  const primo = fallimenti.map((f) => f.message).join(' | ');
+  for (let i = 1; i <= tentativi; i++) {
+    await passi.attendi(intervallo);
+    let esito: string;
+    try {
+      esito = await passi.ritira();
+    } catch (e: any) {
+      const f = comeFallimento(e);
+      fallimenti.push(f);
+      if (!f.transitorio) return;
+      // Si lancia anche dopo l'ultimo controllo: quella richiesta la ritira la notte dopo.
+      try { parti.push(await passi.lancia()); } catch (e2: any) { fallimenti.push(comeFallimento(e2)); return; }
+      if (!passi.inCorso()) return;   // tetto mensile: nessuna richiesta partita
+      continue;
+    }
+    if (passi.inCorso()) continue;    // la richiesta sta ancora raccogliendo
+    fallimenti.length = 0;
+    parti.length = 0;
+    parti.push(`riuscito al ritentativo ${i} di ${tentativi} (prima: ${primo})`, esito);
+    try { parti.push(await passi.lancia()); } catch (e2: any) { fallimenti.push(comeFallimento(e2)); }
+    return;
+  }
+}
+
 async function main() {
   const key = chiave();
   if (!key) {
@@ -220,6 +275,7 @@ async function main() {
     return;
   }
   const stato = leggiJson<Stato>(STATE_PATH, {});
+  const salva = () => writeFileSync(STATE_PATH, JSON.stringify(stato, null, 2));
   const parti: string[] = [];
   const fallimenti: Fallimento[] = [];
   try {
@@ -231,11 +287,21 @@ async function main() {
     // Un ritiro fallito non deve fermare il lancio: altrimenti un guasto costa due notti.
     if (!stato.pending) {
       try { parti.push(await lancia(key, stato)); } catch (e2: any) {
-        fallimenti.push(e2 instanceof Fallimento ? e2 : new Fallimento(String(e2?.message ?? e2), false));
+        fallimenti.push(comeFallimento(e2));
       }
     }
   } finally {
-    writeFileSync(STATE_PATH, JSON.stringify(stato, null, 2));
+    salva();
+  }
+  try {
+    await ritenta({
+      ritira: () => ritira(key, stato),
+      lancia: () => lancia(key, stato),
+      inCorso: () => Boolean(stato.pending),
+      attendi: async (ms) => { salva(); await new Promise((r) => setTimeout(r, ms)); },
+    }, fallimenti, parti);
+  } finally {
+    salva();
   }
   // Una sola riga che comincia per «Reddit:»: è quella che collect-sources ristampa nel riepilogo.
   if (fallimenti.length === 0) {

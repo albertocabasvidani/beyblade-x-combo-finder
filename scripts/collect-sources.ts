@@ -9,8 +9,10 @@ const ROOT = join(import.meta.dirname, '..');
 // (dal 06/08 al 26/09/2026 WBO usciva 0 in 38 run su 52 senza scaricare nulla: «Done. 8/8» ogni giorno).
 const scripts = [
   // Reddit passa da Bright Data in due tempi (scrape-reddit.ts): ritira la richiesta della notte
-  // prima e ne lancia una nuova. Sono poche chiamate HTTP, nessun browser e nessuna attesa lunga.
-  { name: 'Reddit scraper', cmd: 'npx tsx scripts/scrape-reddit.ts', timeout: 180_000, summary: /^(Reddit: .*|scrape-reddit fallito.*)$/im },
+  // prima e ne lancia una nuova: poche chiamate HTTP, nessun browser. Se la richiesta è finita vuota
+  // ritenta nello stesso giro per mezz'ora (6 controlli a 5 minuti): da qui i 35 minuti. Il job
+  // beyblade-collect dura 5-6,5 minuti senza ritentativi (dispatcher, 26-29/11/2026) su 60.
+  { name: 'Reddit scraper', cmd: 'npx tsx scripts/scrape-reddit.ts', timeout: 2_100_000, summary: /^(Reddit: .*|scrape-reddit fallito.*)$/im },
   { name: 'arca.live scraper (KR)', cmd: 'npx tsx scripts/scrape-arca.ts', timeout: 180_000, summary: /^Salvati \d+ post.*$/im },
   { name: 'YouTube fetcher', cmd: 'npx tsx scripts/fetch-youtube.ts', timeout: 120_000, summary: /^(Saved \d+ new videos.*|Nessun canale letto.*)$/im },
   { name: 'Sheets fetcher', cmd: 'npx tsx scripts/fetch-sheets.ts', timeout: 120_000, summary: /^(Saved to .*|fetch-sheets fallito.*)$/im },

@@ -4,7 +4,7 @@
  *
  * Uso: npx tsx scripts/test-reddit-bd.ts
  */
-import { daRecord, parlaDiTorneo, codiceUscita, rifiutoNostro } from './scrape-reddit';
+import { daRecord, parlaDiTorneo, codiceUscita, rifiutoNostro, ritenta, Fallimento } from './scrape-reddit';
 
 let falliti = 0;
 function check(nome: string, ok: boolean, dettaglio = '') {
@@ -63,6 +63,59 @@ check('uscita: guasto di Bright Data, mai un post → 2', codiceUscita([T], unde
 check('uscita: rifiuto nostro anche con post di ieri → 2', codiceUscita([T, N], '2026-11-25T01:00:00Z', ora) === 2);
 check('rifiuto nostro: 401 e 402 sì', rifiutoNostro(401) && rifiutoNostro(402));
 check('rifiuto nostro: 429, 500, 503 no', !rifiutoNostro(429) && !rifiutoNostro(500) && !rifiutoNostro(503));
+
+// Ritentativi nello stesso giro, con un Bright Data finto: ogni richiesta ha una sequenza di esiti
+// letti a ogni controllo ('corsa' = ancora in corso, 'vuota' = finita senza post, 'ok' = post).
+async function giro(richieste: string[][], primoFallimento: Fallimento[], conPending = true) {
+  let pending = conPending;
+  let n = 0;              // indice della richiesta in corso (0 = la sostitutiva del primo tentativo)
+  let letture = 0;
+  const lanci: number[] = [];
+  const passi = {
+    inCorso: () => pending,
+    attendi: async () => {},
+    lancia: async () => { pending = true; lanci.push(++n); return `lancio ${n}`; },
+    ritira: async () => {
+      const seq = richieste[n] ?? ['vuota'];
+      const s = seq[Math.min(letture++, seq.length - 1)];
+      if (s === 'corsa') return 'in corso';
+      pending = false; letture = 0;
+      if (s === 'vuota') throw new Fallimento(`richiesta ${n} vuota`);
+      return `richiesta ${n}: post ricevuti`;
+    },
+  };
+  const fallimenti = [...primoFallimento];
+  const parti: string[] = ['lancio 0'];
+  await ritenta(passi, fallimenti, parti, 6, 0);
+  return { fallimenti, parti, lanci };
+}
+const vuota = () => [new Fallimento('richiesta della notte prima vuota')];
+
+{
+  const r = await giro([['corsa', 'ok']], vuota());
+  check('ritenta: sostitutiva riuscita al secondo controllo → giro riuscito', r.fallimenti.length === 0 && r.parti.some((p) => p.includes('ritentativo 2 di 6')), JSON.stringify(r));
+  check('ritenta: dopo il successo parte la richiesta per la notte dopo', r.lanci.length === 1, JSON.stringify(r.lanci));
+}
+{
+  const r = await giro([['vuota'], ['corsa', 'vuota'], ['ok']], vuota());
+  check('ritenta: due vuote, la terza arriva → riuscito', r.fallimenti.length === 0 && r.lanci.length === 3, JSON.stringify(r));
+}
+{
+  const r = await giro([['vuota'], ['vuota'], ['vuota'], ['vuota'], ['vuota'], ['vuota']], vuota());
+  check(`ritenta: tutte vuote → 6 controlli, e l'ultima richiesta lanciata resta per la notte dopo`, r.lanci.length === 6 && r.fallimenti.length === 7, JSON.stringify({ l: r.lanci, f: r.fallimenti.length }));
+}
+{
+  const r = await giro([['corsa']], vuota());
+  check('ritenta: sostitutiva ancora in corso dopo 6 controlli → resta per la notte dopo, nessun lancio', r.lanci.length === 0 && r.fallimenti.length === 1, JSON.stringify(r));
+}
+{
+  const r = await giro([['ok']], [new Fallimento('lancio rifiutato: HTTP 402', false)]);
+  check('ritenta: rifiuto nostro → nessun ritentativo', r.lanci.length === 0 && r.parti.length === 1, JSON.stringify(r));
+}
+{
+  const r = await giro([['ok']], vuota(), false);
+  check('ritenta: nessuna richiesta sostitutiva partita (tetto) → nessun ritentativo', r.lanci.length === 0 && r.fallimenti.length === 1, JSON.stringify(r));
+}
 
 console.log(falliti ? `\n${falliti} controlli falliti` : '\nTutti i controlli passati');
 process.exit(falliti ? 1 : 0);
