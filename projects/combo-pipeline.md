@@ -1,7 +1,7 @@
 ---
 name: combo-pipeline
 status: active
-updated: 13/11/2026
+updated: 29/11/2026
 health: yellow
 blocked-by: null
 current-plan: plans/pipeline-dati-beyblade-x-combo-da-tornei-db-parti--2026-06-15-1107.md
@@ -29,6 +29,7 @@ Scheduled Task propri ma di **job del dispatcher generale** della macchina
 - 27/07/2026 — Rifinire le CX unresolved via `/update-combos`. *(migrato da `next-step`; dipende dalla riattivazione dello step, ora in pausa)*
 - 12/09/2026 — 7 placement su 22.899 hanno ancora il timestamp del post come `eventName`: sono residui del vecchio `combos.json` mai ri-parsati (il fix dell'11/09 vale da lì in avanti), quindi non si deduplicano con la stringa corretta. Effetto trascurabile sul punteggio — si chiudono da soli quando quelle pagine WBO vengono ri-scaricate, o a mano con un `score:combos` su evidenza ri-parsata
 - 23/07/2026 — Le overBlade (`data/parts-master.json`) non hanno `shortName`: WBO/YouTube usano spesso codici a 2 lettere per over+assist incollati prima del ratchet (es. "BahamutBlitz BK1-50I", "BRACHIO BLITZ OD 5-60FF") che `cx-resolve.ts` non sa decodificare (gestisce solo nomi pieni incollati tipo "BreakHeavy"). Il pattern "BK" ricorre 53 volte nel solo ledger WBO. Servirebbe assegnare shortName ufficiali alle overBlade e insegnare a `resolveCoda` i codici a 2 lettere — ma senza conoscenza certa della convenzione WBO non è stato tentato (rischio di risolvere combo sbagliate)
+- 29/11/2026 — **Post di r/Beyblade persi dal 20 al 26/11 (richieste Bright Data vuote): recupero accantonato dall'utente.** Bright Data non filtra per data, quindi si recuperano solo chiedendo più post «New» in un giro a mano: stimati circa 600 post e 600-660 crediti (52 post al giorno, misurati il 13/11). `REDDIT_BD_LIMIT` arriva già a 1000. Non si sa se «New» scenda così indietro: il massimo chiesto finora è 100 post. Proposta non decisa: dopo un guasto, il primo giro buono chiede da sé 70 post più 52 per ogni giorno perso
 
 ## Known issues
 
@@ -37,7 +38,8 @@ Scheduled Task propri ma di **job del dispatcher generale** della macchina
 - 16/06/2026 — Reddit blocca l'accesso non autenticato. *Aggiornamento 12/11/2026*: la sessione loggata nel profilo Playwright non è più una via: vedi la voce del 12/11 su Reddit
 - 25/07/2026 — `/mine-reddit` non ha (ancora) un passaggio deterministico di dedup id come `scripts/reddit-merge.ts`: creando a mano due nuove combo da un report Reddit ho duplicato l'`id` di due combo già esistenti (`shark-scale-3-60-low-rush`, `meteor-dragoon-9-60-elevate`), non essendomi accorto che esistevano già sotto un nome pieno del bit invece della sigla che avevo ipotizzato. Prevenzione: prima di creare una combo nuova a mano, cercare sempre `blade+ratchet+bit` (non solo l'id ipotizzato) in `combos.json`. *Aggiornamento 11/09/2026*: è ricapitato tre volte (06/08, 09/09); ora `score:combos` unisce da sé le voci con lo stesso id (vedi Changelog), quindi il difetto residuo è solo il lavoro sprecato dal comando, non il dato
 
-- 13/11/2026 — **Reddit via Bright Data: il giro notturno intero non è ancora stato visto.** Lo scraper è provato a pezzi (vedi Changelog del 13/11), non il ciclo ritira-e-lancia su due notti né il conteggio dei crediti contro il pannello di Bright Data. Serve `BRIGHTDATA_API_KEY` nel `.env` del server; la chiave usata nelle prove è comparsa in una sessione e va rigenerata. I commenti arrivano in parte: nei post con 20 o più commenti ne arrivano fra 11 e 21 (9 casi)
+- 13/11/2026 — **Reddit via Bright Data: resta da sistemare la chiave e il conteggio dei crediti.** *Aggiornamento 29/11/2026*: il ciclo ritira-e-lancia ha girato sul server (pannello Bright Data: 70 post al 100% le notti del 27, 28 e 29/11; `lastOk` 29/11 01:04 UTC). Crediti di novembre: 616 secondo il pannello, 560 secondo `data/reddit-bd-state.json`; lo script ne conta circa il 10% in meno, scarto non indagato. Serve `BRIGHTDATA_API_KEY` nel `.env` del server; la chiave usata nelle prove è comparsa in una sessione e va rigenerata. I commenti arrivano in parte: nei post con 20 o più commenti ne arrivano fra 11 e 21 (9 casi)
+- 29/11/2026 — **Reddit via Bright Data: i ritentativi nello stesso giro non sono mai stati visti contro un guasto vero.** Provati solo su un Bright Data finto (`npm run test:reddit-bd`). La prima notte con una richiesta vuota va letta nel log di `beyblade-collect`: riga «Reddit:» con «riuscito al ritentativo N di 6», oppure «AVVISO», e durata del job (fino a mezz'ora in più, limite 60 minuti)
 - 12/11/2026 — **`dedupMentions` in `score-combos.ts` tiene una sola mention per `source` in ogni combo, la prima inserita.** Lo score non cambia (conta le fonti distinte), ma quando quella mention esce dal cutoff la combo perde la fonte anche se ne esistevano di più recenti, scartate dal dedup. Tutti i canali YouTube hanno `source: "youtube"`, quindi contano come una fonte sola nella corroboration: scelta lasciata com'era
 
 ## In progress
