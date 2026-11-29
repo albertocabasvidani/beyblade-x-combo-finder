@@ -52,7 +52,9 @@ const ORE_MASSIME_IN_CORSO = 24;
 const GIORNI_SENZA_POST = 7;
 const POST_PER_GIRO = (() => {
   const n = parseInt(process.env.REDDIT_BD_LIMIT ?? '', 10);
-  return Number.isFinite(n) && n > 0 && n <= 200 ? n : 70;
+  // Fino a 1000 per un recupero a mano dopo un guasto (Bright Data non filtra per data: si
+  // chiedono più post «New»); il giro normale resta a 70.
+  return Number.isFinite(n) && n > 0 && n <= 1000 ? n : 70;
 })();
 
 // Le stesse parole delle vecchie ricerche su Reddit (tournament, tourney, won, winning, top cut).
