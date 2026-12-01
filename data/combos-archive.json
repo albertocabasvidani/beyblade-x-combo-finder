@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T03:04:00.814Z",
+  "lastUpdated": "2026-12-01T03:06:15.949Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -225,6 +225,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-10-25"
+    },
+    {
+      "id": "aero-pegasus-7-60-rubber-accel",
+      "line": "bx",
+      "blade": "aero-pegasus",
+      "ratchet": "7-60",
+      "bit": "rubber-accel",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Aero Pegasus 7-60 Rubber Accel",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Ranked Invitational",
+          "url": "https://www.metabeys.com/events/1765914657782",
+          "weight": 1,
+          "date": "2025-11-30"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
     },
     {
       "id": "aero-pegasus-7-70-point",
@@ -5270,6 +5314,50 @@
       "archivedDate": "2026-11-24"
     },
     {
+      "id": "emperor-brave-heavy-7-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "low-rush",
+      "lockChip": "emperor",
+      "mainBlade": "brave",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Emperor Brave H 7-60 Low Rush",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Nov. 30, 2025  1:38 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-11-30"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
+    },
+    {
       "id": "emperor-brave-heavy-9-60-hexa",
       "line": "cx",
       "blade": null,
@@ -5664,6 +5752,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-24"
+    },
+    {
+      "id": "emperor-might-heavy-9-60-gear-point",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "gear-point",
+      "lockChip": "emperor",
+      "mainBlade": "might",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Emperor Might H 9-60 Gear Point",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Nov. 30, 2025  8:10 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-11-30"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
     },
     {
       "id": "emperor-might-heavy-9-60-hexa",
@@ -13945,6 +14077,50 @@
       "archivedDate": "2026-10-08"
     },
     {
+      "id": "megatron-operate",
+      "line": "bx",
+      "blade": "megatron",
+      "ratchet": null,
+      "bit": "operate",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Megatron Operate",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Nov. 30, 2025  1:38 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-11-30"
+        }
+      ],
+      "dateAdded": "2026-06-21",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
+    },
+    {
       "id": "optimus-primal-3-80-under-needle",
       "line": "bx",
       "blade": "optimus-primal",
@@ -14552,6 +14728,52 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-12"
+    },
+    {
+      "id": "pegasus-blast-assault-9-60-level",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "level",
+      "lockChip": "pegasus",
+      "mainBlade": "blast",
+      "assistBlade": "assault",
+      "overBlade": null,
+      "displayName": "Pegasus Blast A 9-60 Level",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo segnalata su Reddit r/Beyblade.",
+      "sources": [
+        {
+          "name": "Reddit r/Beyblade",
+          "url": "https://reddit.com/r/Beyblade/comments/1parq6l/bbx_companion_combo_ranking_november_2025/",
+          "weight": 0.6,
+          "date": "2025-11-30"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-06-16",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
     },
     {
       "id": "pegasus-blast-assault-9-60-wedge",
@@ -15299,6 +15521,56 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-18"
+    },
+    {
+      "id": "pegasus-blast-heavy-5-60-level",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-60",
+      "bit": "level",
+      "lockChip": "pegasus",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Pegasus Blast H 5-60 Level",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Ranked Invitational",
+          "url": "https://www.metabeys.com/events/1765914657782",
+          "weight": 1,
+          "date": "2025-11-30"
+        },
+        {
+          "name": "MetaBeys — Cardboard Classics BBBBXXXXL",
+          "url": "https://www.metabeys.com/events/1764353066224",
+          "weight": 1,
+          "date": "2025-11-23"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
     },
     {
       "id": "pegasus-blast-heavy-7-60-low-rush",
@@ -22667,6 +22939,51 @@
       "archivedDate": "2026-10-22"
     },
     {
+      "id": "rhino-horn-4-60-quake",
+      "line": "bx",
+      "blade": "rhino-horn",
+      "ratchet": "4-60",
+      "bit": "quake",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Rhino Horn 4-60 Quake",
+      "type": "defense",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo segnalata su Reddit r/Beyblade.",
+      "sources": [
+        {
+          "name": "Reddit r/Beyblade",
+          "url": "https://reddit.com/r/Beyblade/comments/1parq6l/bbx_companion_combo_ranking_november_2025/",
+          "weight": 0.6,
+          "date": "2025-11-30"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-06-16",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
+    },
+    {
       "id": "rhino-horn-4-60-taper",
       "line": "bx",
       "blade": "rhino-horn",
@@ -24555,6 +24872,50 @@
       "archivedDate": "2026-09-29"
     },
     {
+      "id": "shark-scale-4-60-rubber-accel",
+      "line": "bx",
+      "blade": "shark-scale",
+      "ratchet": "4-60",
+      "bit": "rubber-accel",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Scale 4-60 Rubber Accel",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Ranked Invitational",
+          "url": "https://www.metabeys.com/events/1765914657782",
+          "weight": 1,
+          "date": "2025-11-30"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
+    },
+    {
       "id": "shark-scale-5-70-hexa",
       "line": "bx",
       "blade": "shark-scale",
@@ -24905,6 +25266,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-10-19"
+    },
+    {
+      "id": "shark-scale-9-70-wedge",
+      "line": "bx",
+      "blade": "shark-scale",
+      "ratchet": "9-70",
+      "bit": "wedge",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Scale 9-70 Wedge",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Ranked Invitational",
+          "url": "https://www.metabeys.com/events/1765914657782",
+          "weight": 1,
+          "date": "2025-11-30"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
     },
     {
       "id": "shelter-drake-5-60-wedge",
@@ -25258,6 +25663,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-12"
+    },
+    {
+      "id": "silver-wolf-6-60-point",
+      "line": "bx",
+      "blade": "silver-wolf",
+      "ratchet": "6-60",
+      "bit": "point",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Silver Wolf 6-60 Point",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Ranked Invitational",
+          "url": "https://www.metabeys.com/events/1765914657782",
+          "weight": 1,
+          "date": "2025-11-30"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
     },
     {
       "id": "silver-wolf-7-60-low-rush",
@@ -25740,6 +26189,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-14"
+    },
+    {
+      "id": "sol-blast-heavy-1-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "low-rush",
+      "lockChip": "sol",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Sol Blast H 1-60 Low Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Nov. 30, 2025  4:16 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-11-30"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-01",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-01"
     },
     {
       "id": "sol-blast-jaggy-7-60-rush",

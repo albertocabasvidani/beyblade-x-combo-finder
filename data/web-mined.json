@@ -2,32 +2,32 @@
   "pages": {
     "https://beywatch.gg/tournaments": {
       "sourceId": "website-beywatch-gg",
-      "hash": "bde9b36031ce855877bbe0f3e6193da9631f8207509bbbe7c12b419bc01aacaa",
-      "minedDate": "2026-11-30",
-      "combosFound": 6
+      "hash": "b5965d92cf689d125fceb08855f10db8c265964fa4ef0ca6228389dd49161f0d",
+      "minedDate": "2026-12-01",
+      "combosFound": 10
     },
     "https://beywatch.gg/tournaments?page=2": {
       "sourceId": "website-beywatch-gg",
-      "hash": "a5034615a1af91edcb72b8b6581cf7d8ed61af80a09d7813daeb438025b711a3",
-      "minedDate": "2026-11-28",
-      "combosFound": 4
+      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "minedDate": "2026-12-01",
+      "combosFound": 0
     },
     "https://okuyama3093.com/beyblade-3on3deck-strongest/": {
       "sourceId": "okuyama3093",
-      "hash": "68c885b225b9a01eab7491b1af8c48c659fd5dfefba7c7e806bd0a9860120450",
-      "minedDate": "2026-11-30",
+      "hash": "4fe1aa0f0998185d803807559aef6110c0245e223c43796cd129a0ca3594963e",
+      "minedDate": "2026-12-01",
       "combosFound": 3
     },
     "https://okuyama3093.com/beyblade-onebey-strongest/": {
       "sourceId": "okuyama3093",
-      "hash": "69de53f7fb7eb8847cbec2dcdde8aaa884c8df492e1876059dd1479ea2d4a17a",
-      "minedDate": "2026-11-30",
+      "hash": "e990a6be259ca84125896f360b9d8c385d2783f0383b27c4086f6e9edf6be822",
+      "minedDate": "2026-12-01",
       "combosFound": 2
     },
     "https://okuyama3093.com/beybladex-customize-rankings/": {
       "sourceId": "okuyama3093",
-      "hash": "b5686637c8c7ac2bbae214d11ba388b5599f7a9b3fbe89c0e9e8766ce86be87f",
-      "minedDate": "2026-11-30",
+      "hash": "290467f64c576bd14b2622bd56bffea623b24a6e9141b0643d420e72e29f1af8",
+      "minedDate": "2026-12-01",
       "combosFound": 5
     },
     "https://polishbladers.pl/zwyciezcy": {
@@ -43,6 +43,6 @@
       "combosFound": 62
     }
   },
-  "letture": 56,
-  "lastRun": "2026-11-30"
+  "letture": 61,
+  "lastRun": "2026-12-01"
 }
