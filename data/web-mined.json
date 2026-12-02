@@ -2,15 +2,15 @@
   "pages": {
     "https://beywatch.gg/tournaments": {
       "sourceId": "website-beywatch-gg",
-      "hash": "b5965d92cf689d125fceb08855f10db8c265964fa4ef0ca6228389dd49161f0d",
-      "minedDate": "2026-12-01",
-      "combosFound": 10
+      "hash": "e81f64762209bd70b2b8299e65a6e54a3979090a944b641d77f6abde1e11058d",
+      "minedDate": "2026-12-02",
+      "combosFound": 7
     },
     "https://beywatch.gg/tournaments?page=2": {
       "sourceId": "website-beywatch-gg",
-      "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "minedDate": "2026-12-01",
-      "combosFound": 0
+      "hash": "8a320fe6e18adbc828c4ce12bbcbef004c33db99bd3bcb628f10f72bca0c19a0",
+      "minedDate": "2026-12-02",
+      "combosFound": 3
     },
     "https://okuyama3093.com/beyblade-3on3deck-strongest/": {
       "sourceId": "okuyama3093",
@@ -38,11 +38,11 @@
     },
     "https://sbbl.es/beyblade-database/beyblade-stats": {
       "sourceId": "sbbl",
-      "hash": "323faeb6527f03cada88e343b4ac9fe8868e65e432d763f244b385b9769899a9",
-      "minedDate": "2026-11-30",
-      "combosFound": 62
+      "hash": "9b43b48f686643f68d0111debef10a31917ab7af1ebea91aea80585d782f40a3",
+      "minedDate": "2026-12-02",
+      "combosFound": 61
     }
   },
-  "letture": 61,
-  "lastRun": "2026-12-01"
+  "letture": 64,
+  "lastRun": "2026-12-02"
 }
