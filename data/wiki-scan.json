@@ -4,12 +4,12 @@
     "List of Beyblade X products (Takara Tomy)": {
       "revid": 654085,
       "timestamp": "2026-11-22T08:43:03.000Z",
-      "lastScannedDate": "2026-12-02"
+      "lastScannedDate": "2026-12-03"
     },
     "List of Beyblade X products (Hasbro)": {
       "revid": 653016,
       "timestamp": "2026-11-13T03:23:04.000Z",
-      "lastScannedDate": "2026-12-02"
+      "lastScannedDate": "2026-12-03"
     }
   },
   "pages": {
@@ -210,12 +210,12 @@
       "notes": "Aggiunto G3084 Rival Rumble Pack (stesso combo): nessuna parte nuova."
     },
     "DracielShield 7-60D": {
-      "revid": 649836,
-      "timestamp": "2026-09-23T23:21:34.000Z",
-      "lastScannedDate": "2026-09-24",
+      "revid": 655122,
+      "timestamp": "2026-12-03T01:41:32.000Z",
+      "lastScannedDate": "2026-12-03",
       "kind": "product",
-      "kindSource": "heuristic",
-      "notes": "Revid cambiato, verificato: nessun nuovo componente (solo modifiche testuali/gallery/date release)."
+      "kindSource": "ai",
+      "notes": "parti già nel master"
     },
     "DranzerSpiral 3-80T": {
       "revid": 645273,
@@ -226,12 +226,12 @@
       "notes": "Revid cambiato, verificato: nessun nuovo componente (solo modifiche testuali/gallery/date release)."
     },
     "DrigerSlash 4-80P": {
-      "revid": 649286,
-      "timestamp": "2026-09-16T07:33:28.000Z",
-      "lastScannedDate": "2026-09-17",
+      "revid": 655121,
+      "timestamp": "2026-12-03T01:40:49.000Z",
+      "lastScannedDate": "2026-12-03",
       "kind": "product",
-      "kindSource": "heuristic",
-      "notes": "Revid cambiato, verificato: nessun nuovo componente (solo modifiche testuali/gallery/date release)."
+      "kindSource": "ai",
+      "notes": "parti già nel master"
     },
     "Rock Leone 6-80GN": {
       "revid": 649945,
@@ -398,12 +398,12 @@
       "notes": "Sorgente mancante (source:null, unverified) per blade shinobi-knife gia' in master: popolata source.page/revid, names ja/romaji da JPName/RomajiName (hasbro 'Knife Shinobi' gia' corretto), status verified."
     },
     "StormPegasis 3-70RA": {
-      "revid": 649292,
-      "timestamp": "2026-09-16T07:37:21.000Z",
-      "lastScannedDate": "2026-09-17",
+      "revid": 655123,
+      "timestamp": "2026-12-03T01:42:45.000Z",
+      "lastScannedDate": "2026-12-03",
       "kind": "product",
-      "kindSource": "heuristic",
-      "notes": "Sorgente mancante (source:null, unverified) per blade storm-pegasis gia' in master: popolata source.page/revid, names ja/romaji/hasbro da JPName/RomajiName/AKA, status verified."
+      "kindSource": "ai",
+      "notes": "parti già nel master; riedizione starter"
     },
     "BucksAntlers B2-60D": {
       "revid": 643145,
@@ -2388,11 +2388,12 @@
       "kindSource": "heuristic"
     },
     "VictoryValkyrie 2-60RA": {
-      "revid": 645283,
-      "timestamp": "2026-07-31T07:41:05.000Z",
-      "lastScannedDate": "2026-08-14",
+      "revid": 655126,
+      "timestamp": "2026-12-03T02:21:58.000Z",
+      "lastScannedDate": "2026-12-03",
       "kind": "product",
-      "kindSource": "heuristic"
+      "kindSource": "ai",
+      "notes": "parti già nel master"
     },
     "Spinosaurus 3-85A": {
       "revid": 613329,
@@ -3054,18 +3055,18 @@
     "Blade - SiegSuperion": {
       "revid": 651639,
       "timestamp": "2026-10-23T06:33:31.000Z",
-      "lastScannedDate": "2026-12-02",
+      "lastScannedDate": "2026-12-03",
       "kind": "part",
       "kindSource": "ai",
-      "notes": "parte già nel master (suppress-superion)"
+      "notes": "già nel master (suppress-superion)"
     },
     "SiegSuperion 0-70LP": {
       "revid": 655065,
       "timestamp": "2026-11-29T22:26:35.000Z",
-      "lastScannedDate": "2026-12-02",
+      "lastScannedDate": "2026-12-03",
       "kind": "product",
       "kindSource": "ai",
-      "notes": "blade, ratchet 0-70, bit Low Point già noti"
+      "notes": "parti già nel master"
     },
     "Bey Kick Off Set": {
       "revid": 599877,
