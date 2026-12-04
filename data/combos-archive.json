@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T03:04:10.602Z",
+  "lastUpdated": "2026-12-04T03:03:05.933Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -662,6 +662,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-23"
+    },
+    {
+      "id": "cerberus-blast-heavy-7-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "kick",
+      "lockChip": "cerberus",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Cerberus Blast H 7-60 Kick",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 03, 2025  1:45 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-03"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
     },
     {
       "id": "cerberus-blast-jaggy-7-60-low-rush",
@@ -2305,6 +2349,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-16"
+    },
+    {
+      "id": "crimson-garuda-7-70-rush",
+      "line": "bx",
+      "blade": "crimson-garuda",
+      "ratchet": "7-70",
+      "bit": "rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Crimson Garuda 7-70 Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 03, 2025  10:50 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-03"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
     },
     {
       "id": "crimson-garuda-9-60-kick",
@@ -11128,6 +11216,51 @@
       "archivedDate": "2026-10-22"
     },
     {
+      "id": "hells-scythe-4-50-rush",
+      "line": "bx",
+      "blade": "hells-scythe",
+      "ratchet": "4-50",
+      "bit": "rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Hells Scythe 4-50 Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=0PCO4rPERQs",
+          "weight": 0.6,
+          "date": "2025-12-03"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
+    },
+    {
       "id": "hells-scythe-4-60-high-needle",
       "line": "bx",
       "blade": "hells-scythe",
@@ -15969,6 +16102,52 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-25"
+    },
+    {
+      "id": "pegasus-blast-heavy-9-60-low-flat",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-flat",
+      "lockChip": "pegasus",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Pegasus Blast H 9-60 Low Flat",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=FFqYKZcDCPg",
+          "weight": 0.6,
+          "date": "2025-12-03"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
     },
     {
       "id": "pegasus-blast-heavy-9-60-rubber-accel",
@@ -24867,6 +25046,56 @@
       "archivedDate": "2026-07-03"
     },
     {
+      "id": "shark-edge-2-60-low-rush",
+      "line": "bx",
+      "blade": "shark-edge",
+      "ratchet": "2-60",
+      "bit": "low-rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Edge 2-60 Low Rush",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Aug. 21, 2025  6:44 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-08-21"
+        },
+        {
+          "name": "WBO — Dec. 03, 2025  10:50 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-03"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
+    },
+    {
       "id": "shark-edge-3-60-zap",
       "line": "bx",
       "blade": "shark-edge",
@@ -25849,6 +26078,51 @@
       "archivedDate": "2026-11-11"
     },
     {
+      "id": "shinobi-shadow-3-60-low-rush",
+      "line": "bx",
+      "blade": "shinobi-shadow",
+      "ratchet": "3-60",
+      "bit": "low-rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shinobi Shadow 3-60 Low Rush",
+      "type": "defense",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=0PCO4rPERQs",
+          "weight": 0.6,
+          "date": "2025-12-03"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
+    },
+    {
       "id": "shinobi-shadow-3-60-wedge",
       "line": "bx",
       "blade": "shinobi-shadow",
@@ -26198,6 +26472,50 @@
       },
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-07-18"
+    },
+    {
+      "id": "silver-wolf-9-60-flat",
+      "line": "bx",
+      "blade": "silver-wolf",
+      "ratchet": "9-60",
+      "bit": "flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Silver Wolf 9-60 Flat",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 03, 2025  10:50 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-03"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
     },
     {
       "id": "silver-wolf-9-60-high-needle",
@@ -26595,6 +26913,52 @@
       "archivedDate": "2026-11-14"
     },
     {
+      "id": "sol-blast-dual-9-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "kick",
+      "lockChip": "sol",
+      "mainBlade": "blast",
+      "assistBlade": "dual",
+      "overBlade": null,
+      "displayName": "Sol Blast D 9-60 Kick",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=bmS1xeiNFIQ",
+          "weight": 0.6,
+          "date": "2025-12-03"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
+    },
+    {
       "id": "sol-blast-heavy-1-60-low-rush",
       "line": "cx",
       "blade": null,
@@ -26637,6 +27001,62 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-01"
+    },
+    {
+      "id": "sol-blast-heavy-4-50-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "4-50",
+      "bit": "low-rush",
+      "lockChip": "sol",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Sol Blast H 4-50 Low Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 01, 2025  3:29 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-01"
+        },
+        {
+          "name": "WBO — Dec. 02, 2025  7:13 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-02"
+        },
+        {
+          "name": "WBO — Dec. 03, 2025  1:36 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-03"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
     },
     {
       "id": "sol-blast-jaggy-7-60-rush",
@@ -28537,6 +28957,50 @@
       "archivedDate": "2026-09-12"
     },
     {
+      "id": "tyranno-beat-3-70-cyclone",
+      "line": "bx",
+      "blade": "tyranno-beat",
+      "ratchet": "3-70",
+      "bit": "cyclone",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Tyranno Beat 3-70 Cyclone",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 03, 2025  10:50 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-03"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
+    },
+    {
       "id": "tyranno-beat-3-70-low-rush",
       "line": "bx",
       "blade": "tyranno-beat",
@@ -28623,6 +29087,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-23"
+    },
+    {
+      "id": "tyranno-beat-5-60-low-flat",
+      "line": "bx",
+      "blade": "tyranno-beat",
+      "ratchet": "5-60",
+      "bit": "low-flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Tyranno Beat 5-60 Low Flat",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 03, 2025  10:50 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-03"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
     },
     {
       "id": "tyranno-beat-5-60-low-orb",
@@ -34499,6 +35007,51 @@
       "archivedDate": "2026-09-12"
     },
     {
+      "id": "wizard-rod-5-60-bound-spike",
+      "line": "bx",
+      "blade": "wizard-rod",
+      "ratchet": "5-60",
+      "bit": "bound-spike",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Wizard Rod 5-60 Bound Spike",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=bmS1xeiNFIQ",
+          "weight": 0.6,
+          "date": "2025-12-03"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
+    },
+    {
       "id": "wizard-rod-5-60-low-rush",
       "line": "bx",
       "blade": "wizard-rod",
@@ -34935,6 +35488,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-14"
+    },
+    {
+      "id": "wolf-hunt-free-0-60-disk-ball",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "0-60",
+      "bit": "disk-ball",
+      "lockChip": "wolf",
+      "mainBlade": "hunt",
+      "assistBlade": "free",
+      "overBlade": null,
+      "displayName": "Wolf Hunt F 0-60 Disk Ball",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Impulse - Turbo Scott Saga 2",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-03"
+        }
+      ],
+      "dateAdded": "2026-09-27",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-04"
     },
     {
       "id": "wolf-hunt-free-3-60-point",
