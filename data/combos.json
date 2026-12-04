@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T03:03:05.576Z",
+  "lastUpdated": "2026-12-04T03:04:32.564Z",
   "combos": [
     {
       "id": "wizard-rod-1-60-hexa",
@@ -130169,7 +130169,7 @@
           "stadiums": [
             "xtreme"
           ],
-          "score": 1.32,
+          "score": 1.31,
           "tags": [
             "tournament-proven"
           ]
@@ -206951,195 +206951,6 @@
       }
     },
     {
-      "id": "dran-strike-5-50-kick",
-      "line": "bx",
-      "blade": "dran-strike",
-      "ratchet": "5-50",
-      "bit": "kick",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Dran Strike 5-50 Kick",
-      "type": "attack",
-      "score": 1.72,
-      "scoreBreakdown": {
-        "performance": 0.247,
-        "presence": 0,
-        "corroboration": 0.524,
-        "tournamentEvents": 6,
-        "wins": 2,
-        "topCutAppearances": 6,
-        "lastPlacementDate": "2026-09-23",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Charlottesville Fight Club 2",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-08-18"
-        },
-        {
-          "name": "WBO — Crozet Fight Club 2",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-08-25"
-        }
-      ],
-      "dateAdded": "2026-09-12",
-      "dateUpdated": "2026-12-04",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-127211",
-            "eventName": "West Cary Bar Brawl #2",
-            "date": "2026-08-16",
-            "placement": 1,
-            "players": 39,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-127196",
-            "eventName": "Charlottesville Fight Club 2",
-            "date": "2026-08-18",
-            "placement": 2,
-            "players": 18,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-challonge-asqmanassas",
-            "eventName": "Mid-Atlantic All-Star Invitational Qualifier: Manassas",
-            "date": "2026-08-22",
-            "placement": 2,
-            "players": 48,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1933128",
-            "eventName": "Crozet Fight Club 2",
-            "date": "2026-08-25",
-            "placement": 3,
-            "players": 10,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1936401",
-            "eventName": "Charlottesville Fight Club 3",
-            "date": "2026-09-01",
-            "placement": 3,
-            "players": 17,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1936414",
-            "eventName": "Waynesboro Fight Club 4",
-            "date": "2026-09-23",
-            "placement": 1,
-            "players": 9,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ],
-        "usage": [],
-        "mentions": [
-          {
-            "source": "wbo-charlottesville-fight-club-2",
-            "date": "2026-08-18",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-crozet-fight-club-2",
-            "date": "2026-08-25",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ]
-      },
-      "windows": {
-        "90": {
-          "performance": 0.06,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-09-23",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.5,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.247,
-          "presence": 0,
-          "corroboration": 0.524,
-          "tournamentEvents": 6,
-          "wins": 2,
-          "topCutAppearances": 6,
-          "lastPlacementDate": "2026-09-23",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.247,
-          "presence": 0,
-          "corroboration": 0.524,
-          "tournamentEvents": 6,
-          "wins": 2,
-          "topCutAppearances": 6,
-          "lastPlacementDate": "2026-09-23",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "hover-wyvern-1-70-rush",
       "line": "bx",
       "blade": "hover-wyvern",
@@ -207425,6 +207236,195 @@
             "xtreme"
           ],
           "score": 1.72,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dran-strike-5-50-kick",
+      "line": "bx",
+      "blade": "dran-strike",
+      "ratchet": "5-50",
+      "bit": "kick",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Dran Strike 5-50 Kick",
+      "type": "attack",
+      "score": 1.71,
+      "scoreBreakdown": {
+        "performance": 0.247,
+        "presence": 0,
+        "corroboration": 0.524,
+        "tournamentEvents": 6,
+        "wins": 2,
+        "topCutAppearances": 6,
+        "lastPlacementDate": "2026-09-23",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Charlottesville Fight Club 2",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-08-18"
+        },
+        {
+          "name": "WBO — Crozet Fight Club 2",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-08-25"
+        }
+      ],
+      "dateAdded": "2026-09-12",
+      "dateUpdated": "2026-12-04",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-127211",
+            "eventName": "West Cary Bar Brawl #2",
+            "date": "2026-08-16",
+            "placement": 1,
+            "players": 39,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-127196",
+            "eventName": "Charlottesville Fight Club 2",
+            "date": "2026-08-18",
+            "placement": 2,
+            "players": 18,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-challonge-asqmanassas",
+            "eventName": "Mid-Atlantic All-Star Invitational Qualifier: Manassas",
+            "date": "2026-08-22",
+            "placement": 2,
+            "players": 48,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1933128",
+            "eventName": "Crozet Fight Club 2",
+            "date": "2026-08-25",
+            "placement": 3,
+            "players": 10,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1936401",
+            "eventName": "Charlottesville Fight Club 3",
+            "date": "2026-09-01",
+            "placement": 3,
+            "players": 17,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1936414",
+            "eventName": "Waynesboro Fight Club 4",
+            "date": "2026-09-23",
+            "placement": 1,
+            "players": 9,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-charlottesville-fight-club-2",
+            "date": "2026-08-18",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-crozet-fight-club-2",
+            "date": "2026-08-25",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ]
+      },
+      "windows": {
+        "90": {
+          "performance": 0.06,
+          "presence": 0,
+          "corroboration": 0.333,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-09-23",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.5,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.247,
+          "presence": 0,
+          "corroboration": 0.524,
+          "tournamentEvents": 6,
+          "wins": 2,
+          "topCutAppearances": 6,
+          "lastPlacementDate": "2026-09-23",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.247,
+          "presence": 0,
+          "corroboration": 0.524,
+          "tournamentEvents": 6,
+          "wins": 2,
+          "topCutAppearances": 6,
+          "lastPlacementDate": "2026-09-23",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.71,
           "tags": [
             "tournament-proven"
           ]
@@ -237211,7 +237211,7 @@
       "type": "stamina",
       "score": 1.26,
       "scoreBreakdown": {
-        "performance": 0.116,
+        "performance": 0.115,
         "presence": 0,
         "corroboration": 0.697,
         "tournamentEvents": 4,
@@ -237389,7 +237389,7 @@
           ]
         },
         "365": {
-          "performance": 0.116,
+          "performance": 0.115,
           "presence": 0,
           "corroboration": 0.697,
           "tournamentEvents": 4,
@@ -274266,7 +274266,7 @@
       "type": "attack",
       "score": 0.93,
       "scoreBreakdown": {
-        "performance": 0.03,
+        "performance": 0.029,
         "presence": 0,
         "corroboration": 0.722,
         "tournamentEvents": 4,
@@ -274432,7 +274432,7 @@
       },
       "windows": {
         "365": {
-          "performance": 0.03,
+          "performance": 0.029,
           "presence": 0,
           "corroboration": 0.722,
           "tournamentEvents": 4,
@@ -683755,5 +683755,5 @@
       "solid": 5.5
     }
   },
-  "windowsRef": "2026-12-04T03:02:49.499Z"
+  "windowsRef": "2026-12-04T03:04:31.798Z"
 }
