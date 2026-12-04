@@ -4,12 +4,12 @@
     "List of Beyblade X products (Takara Tomy)": {
       "revid": 654085,
       "timestamp": "2026-11-22T08:43:03.000Z",
-      "lastScannedDate": "2026-12-03"
+      "lastScannedDate": "2026-12-04"
     },
     "List of Beyblade X products (Hasbro)": {
-      "revid": 653016,
-      "timestamp": "2026-11-13T03:23:04.000Z",
-      "lastScannedDate": "2026-12-03"
+      "revid": 655135,
+      "timestamp": "2026-12-03T03:12:01.000Z",
+      "lastScannedDate": "2026-12-04"
     }
   },
   "pages": {
@@ -22,12 +22,12 @@
       "notes": "pagina-lista"
     },
     "List of Beyblade X products (Hasbro)": {
-      "revid": 653016,
-      "timestamp": "2026-11-13T03:23:04.000Z",
-      "lastScannedDate": "2026-11-14",
+      "revid": 655135,
+      "timestamp": "2026-12-03T03:12:01.000Z",
+      "lastScannedDate": "2026-12-04",
       "kind": "product",
-      "kindSource": "heuristic",
-      "notes": "pagina lista: aggiunta riga NFL CX Top Pack, nessuna parte da estrarre da qui"
+      "kindSource": "ai",
+      "notes": "lista, nessuna parte nuova"
     },
     "DranSword 3-60F": {
       "revid": 655085,
@@ -398,12 +398,12 @@
       "notes": "Sorgente mancante (source:null, unverified) per blade shinobi-knife gia' in master: popolata source.page/revid, names ja/romaji da JPName/RomajiName (hasbro 'Knife Shinobi' gia' corretto), status verified."
     },
     "StormPegasis 3-70RA": {
-      "revid": 655123,
-      "timestamp": "2026-12-03T01:42:45.000Z",
-      "lastScannedDate": "2026-12-03",
+      "revid": 655141,
+      "timestamp": "2026-12-03T10:27:54.000Z",
+      "lastScannedDate": "2026-12-04",
       "kind": "product",
       "kindSource": "ai",
-      "notes": "parti già nel master; riedizione starter"
+      "notes": "parti già nel master"
     },
     "BucksAntlers B2-60D": {
       "revid": 643145,
@@ -2594,11 +2594,12 @@
       "kindSource": "heuristic"
     },
     "Bit - Rubber Accel": {
-      "revid": 650009,
-      "timestamp": "2026-09-26T04:38:31.000Z",
-      "lastScannedDate": "2026-09-27",
+      "revid": 655132,
+      "timestamp": "2026-12-03T03:09:33.000Z",
+      "lastScannedDate": "2026-12-04",
       "kind": "part",
-      "kindSource": "heuristic"
+      "kindSource": "ai",
+      "notes": "già nel master, stats uguali"
     },
     "PhoenixRudder 9-70G": {
       "revid": 648973,
@@ -3055,15 +3056,15 @@
     "Blade - SiegSuperion": {
       "revid": 651639,
       "timestamp": "2026-10-23T06:33:31.000Z",
-      "lastScannedDate": "2026-12-03",
+      "lastScannedDate": "2026-12-04",
       "kind": "part",
       "kindSource": "ai",
-      "notes": "già nel master (suppress-superion)"
+      "notes": "già nel master come suppress-superion, stats uguali"
     },
     "SiegSuperion 0-70LP": {
       "revid": 655065,
       "timestamp": "2026-11-29T22:26:35.000Z",
-      "lastScannedDate": "2026-12-03",
+      "lastScannedDate": "2026-12-04",
       "kind": "product",
       "kindSource": "ai",
       "notes": "parti già nel master"
