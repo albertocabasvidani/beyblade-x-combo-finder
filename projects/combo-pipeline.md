@@ -1,7 +1,7 @@
 ---
 name: combo-pipeline
 status: active
-updated: 29/11/2026
+updated: 04/12/2026
 health: yellow
 blocked-by: null
 current-plan: plans/pipeline-dati-beyblade-x-combo-da-tornei-db-parti--2026-06-15-1107.md
@@ -48,6 +48,10 @@ Scheduled Task propri ma di **job del dispatcher generale** della macchina
 - 05/10/2026 — **Limite di sessione Claude: gli step aspettano invece di morire.** `daily-pipeline.bat` e `discover-sources.bat` impostano `CLAUDE_CODE_RETRY_WATCHDOG=1` (doc ufficiale, pagina env-vars): un `claude -p` al limite aspetta l'orario di azzeramento e riprende. Prima uno step al limite falliva e il job, con un solo tentativo, perdeva la giornata (la settimana per discover). Tetto all'attesa: `timeoutMin` del dispatcher, 180 per la pipeline e 120 per discover (era 60). `recover-combos.bat` lasciato senza di proposito: se la pipeline è morta al timeout il limite è lungo, e un'altra attesa terrebbe ferma la coda solo per niente. Resta: vedere un run vero arrivato al limite che aspetta e riprende — le docs lo dicono, non l'ho osservato
 
 ## Changelog
+
+- 04/12/2026 — **Polish Bladers tolta dalle fonti web lette.**
+  - **Sintomo:** `beyblade-collect` usciva 1 dal 02/12: `https://polishbladers.pl/zwyciezcy` rispondeva `HTTP 429`, ultima lettura buona il 28/11. Dal 13/11 al 01/12 si era letta 3 notti su 19 (le altre: testo di 80 caratteri, pagina-filtro).
+  - **Rimedio:** tolto il blocco `mine` da `data/sources.json`; la fonte resta nell'elenco, quindi le menzioni già raccolte conservano il peso 0,6. `fetch-web` toglie da sé la pagina da `web-cache.json`.
 
 <!-- Cose completate, dalla più recente. Formato: `- gg/mm/aaaa — testo` -->
 - 29/11/2026 — **Reddit via Bright Data: i guasti di Bright Data non fanno più fallire il job.**

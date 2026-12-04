@@ -341,9 +341,11 @@ Cult Bistrot (it), BeyMac/Beybreakr/Casual Beyblader X (en), LBP/Galaxy (pt), Fl
 CAS**: BBX Weekly (`parts-usage`, ranking per-parte). **BBX.gg escluso** (championship/belt + eventi
 sovrapposti a WBO senza id condiviso → rischio doppioni). Facebook PH/MY e Instagram restano in
 `manualVerification` (non automatizzabili senza login/API).
-Web lette da `/mine-web` (campo `mine`): SBBL, Polish Bladers, okuyama3093, BEYWATCH.GG (solo eventi
+Web lette da `/mine-web` (campo `mine`): SBBL, okuyama3093, BEYWATCH.GG (solo eventi
 senza slug `wbo-`/`metabeys-`). Web **non lette** perché senza combo complete: probladers (classifica e
 podi per giocatore), `wbo-overseas-note` (punteggi per parte), `note-bey-bee` (notizie di prodotto).
+Polish Bladers non si legge più: la pagina si leggeva una notte su cinque (pagina-filtro, poi `HTTP 429`).
+Le sue menzioni già raccolte restano, col peso della fonte.
 
 ## Automazione (job del dispatcher generale)
 
