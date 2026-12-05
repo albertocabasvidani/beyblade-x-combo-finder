@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02",
+  "version": "2026-12-05",
   "generator": "scripts/bootstrap-master.ts (base) — arricchito da /scrape-parts-master",
   "blades": [
     {
@@ -4483,7 +4483,7 @@
         "revid": 650337
       },
       "status": "verified",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-05",
       "image": {
         "file": "suppress-superion.png",
         "wikiFile": "BladeSiegSuperion.png",
@@ -4994,7 +4994,7 @@
         "page": "VanishLucifer WW",
         "url": "https://beyblade.fandom.com/wiki/VanishLucifer_WW"
       },
-      "lastVerified": "2026-11-13",
+      "lastVerified": "2026-12-05",
       "status": "verified",
       "type": "defense",
       "integratedRatchet": true,
@@ -13658,7 +13658,8 @@
         }
       ],
       "products": [
-        "CX-12"
+        "CX-12",
+        "UX-22"
       ],
       "firstReleaseSet": "CX-12",
       "source": {
@@ -13666,7 +13667,7 @@
         "url": "https://beyblade.fandom.com/wiki/PhoenixFlare_Z9-80WW",
         "revid": 643472
       },
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-05",
       "status": "verified",
       "type": "defense",
       "shortName": "WW",
