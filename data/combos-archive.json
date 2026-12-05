@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T03:03:05.933Z",
+  "lastUpdated": "2026-12-05T03:05:02.141Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -15832,6 +15832,52 @@
       "archivedDate": "2026-11-24"
     },
     {
+      "id": "pegasus-blast-free-7-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "kick",
+      "lockChip": "pegasus",
+      "mainBlade": "blast",
+      "assistBlade": "free",
+      "overBlade": null,
+      "displayName": "Pegasus Blast F 7-60 Kick",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=d41Zsfz6wUo",
+          "weight": 0.6,
+          "date": "2025-12-04"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-05",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-05"
+    },
+    {
       "id": "pegasus-blast-heavy-1-70-kick",
       "line": "cx",
       "blade": null,
@@ -26429,6 +26475,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-10-19"
+    },
+    {
+      "id": "silver-wolf-7-60-rubber-accel",
+      "line": "bx",
+      "blade": "silver-wolf",
+      "ratchet": "7-60",
+      "bit": "rubber-accel",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Silver Wolf 7-60 Rubber Accel",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 04, 2025  9:34 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-10-26"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-05",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-05"
     },
     {
       "id": "silver-wolf-7-60-unite",
