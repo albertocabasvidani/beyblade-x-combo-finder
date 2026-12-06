@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T03:05:02.141Z",
+  "lastUpdated": "2026-12-06T03:04:23.879Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -25236,6 +25236,51 @@
       "archivedDate": "2026-09-12"
     },
     {
+      "id": "shark-gill-3-60-level",
+      "line": "bx",
+      "blade": "shark-gill",
+      "ratchet": "3-60",
+      "bit": "level",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Gill 3-60 Level",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=zYn2K89Xfog",
+          "weight": 0.6,
+          "date": "2025-12-05"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-06",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-06"
+    },
+    {
       "id": "shark-gill-4-50-under-needle",
       "line": "bx",
       "blade": "shark-gill",
@@ -34318,6 +34363,51 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-12"
+    },
+    {
+      "id": "wizard-arrow-0-60-rush",
+      "line": "bx",
+      "blade": "wizard-arrow",
+      "ratchet": "0-60",
+      "bit": "rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Wizard Arrow 0-60 Rush",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=zYn2K89Xfog",
+          "weight": 0.6,
+          "date": "2025-12-05"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-06",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-06"
     },
     {
       "id": "wizard-arrow-3-60-high-needle",
