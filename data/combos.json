@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T03:04:23.618Z",
+  "lastUpdated": "2026-12-06T03:07:23.096Z",
   "combos": [
     {
       "id": "wizard-rod-1-60-hexa",
@@ -62921,7 +62921,7 @@
       "type": "attack",
       "score": 7.05,
       "scoreBreakdown": {
-        "performance": 0.779,
+        "performance": 0.778,
         "presence": 0.611,
         "corroboration": 0.697,
         "tournamentEvents": 124,
@@ -65092,7 +65092,7 @@
           ]
         },
         "365": {
-          "performance": 0.779,
+          "performance": 0.778,
           "presence": 0.611,
           "corroboration": 0.697,
           "tournamentEvents": 124,
@@ -104382,7 +104382,7 @@
       "type": "attack",
       "score": 5.19,
       "scoreBreakdown": {
-        "performance": 0.598,
+        "performance": 0.597,
         "presence": 0.335,
         "corroboration": 0.706,
         "tournamentEvents": 64,
@@ -105490,7 +105490,7 @@
           ]
         },
         "365": {
-          "performance": 0.598,
+          "performance": 0.597,
           "presence": 0.335,
           "corroboration": 0.706,
           "tournamentEvents": 64,
@@ -203265,7 +203265,7 @@
       },
       "windows": {
         "90": {
-          "performance": 0.043,
+          "performance": 0.042,
           "presence": 0,
           "corroboration": 0.333,
           "tournamentEvents": 1,
@@ -210780,168 +210780,6 @@
       }
     },
     {
-      "id": "glory-valkyrie-jolt",
-      "line": "ux",
-      "blade": "glory-valkyrie",
-      "ratchet": null,
-      "bit": "jolt",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Glory Valkyrie Jolt",
-      "type": "attack",
-      "score": 1.64,
-      "scoreBreakdown": {
-        "performance": 0.261,
-        "presence": 0,
-        "corroboration": 0.444,
-        "tournamentEvents": 5,
-        "wins": 2,
-        "topCutAppearances": 5,
-        "lastPlacementDate": "2026-10-13",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Shark Adventure #4",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-08-29"
-        }
-      ],
-      "dateAdded": "2026-09-12",
-      "dateUpdated": "2026-12-06",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1936270",
-            "eventName": "Shark Adventure #4",
-            "date": "2026-08-29",
-            "placement": 3,
-            "players": 25,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-challonge-bbug3",
-            "eventName": "Drago Master",
-            "date": "2026-09-12",
-            "placement": 1,
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-128463",
-            "eventName": "NEBO Presents: LOCKED IN (2026)",
-            "date": "2026-09-26",
-            "placement": 4,
-            "players": 39,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-128523",
-            "eventName": "Hop & Vine Monthly #2",
-            "date": "2026-09-30",
-            "placement": 2,
-            "players": 15,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1937986",
-            "eventName": "“Bi-Weekly BBX Tournament #5 - Beybladin' X Spokane”",
-            "date": "2026-10-13",
-            "placement": 1,
-            "players": 32,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ],
-        "usage": [],
-        "mentions": [
-          {
-            "source": "wbo-shark-adventure-4",
-            "date": "2026-08-29",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ]
-      },
-      "windows": {
-        "90": {
-          "performance": 0.24,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 4,
-          "wins": 2,
-          "topCutAppearances": 4,
-          "lastPlacementDate": "2026-10-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.36,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.261,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 5,
-          "wins": 2,
-          "topCutAppearances": 5,
-          "lastPlacementDate": "2026-10-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.64,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.261,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 5,
-          "wins": 2,
-          "topCutAppearances": 5,
-          "lastPlacementDate": "2026-10-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.64,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "silver-wolf-7-60-free-ball",
       "line": "bx",
       "blade": "silver-wolf",
@@ -211281,6 +211119,168 @@
             "xtreme"
           ],
           "score": 1.64,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "glory-valkyrie-jolt",
+      "line": "ux",
+      "blade": "glory-valkyrie",
+      "ratchet": null,
+      "bit": "jolt",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Glory Valkyrie Jolt",
+      "type": "attack",
+      "score": 1.63,
+      "scoreBreakdown": {
+        "performance": 0.261,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 5,
+        "wins": 2,
+        "topCutAppearances": 5,
+        "lastPlacementDate": "2026-10-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Shark Adventure #4",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-08-29"
+        }
+      ],
+      "dateAdded": "2026-09-12",
+      "dateUpdated": "2026-12-06",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1936270",
+            "eventName": "Shark Adventure #4",
+            "date": "2026-08-29",
+            "placement": 3,
+            "players": 25,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-challonge-bbug3",
+            "eventName": "Drago Master",
+            "date": "2026-09-12",
+            "placement": 1,
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-128463",
+            "eventName": "NEBO Presents: LOCKED IN (2026)",
+            "date": "2026-09-26",
+            "placement": 4,
+            "players": 39,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-128523",
+            "eventName": "Hop & Vine Monthly #2",
+            "date": "2026-09-30",
+            "placement": 2,
+            "players": 15,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1937986",
+            "eventName": "“Bi-Weekly BBX Tournament #5 - Beybladin' X Spokane”",
+            "date": "2026-10-13",
+            "placement": 1,
+            "players": 32,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-shark-adventure-4",
+            "date": "2026-08-29",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ]
+      },
+      "windows": {
+        "90": {
+          "performance": 0.24,
+          "presence": 0,
+          "corroboration": 0.333,
+          "tournamentEvents": 4,
+          "wins": 2,
+          "topCutAppearances": 4,
+          "lastPlacementDate": "2026-10-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.36,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.261,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 5,
+          "wins": 2,
+          "topCutAppearances": 5,
+          "lastPlacementDate": "2026-10-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.63,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.261,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 5,
+          "wins": 2,
+          "topCutAppearances": 5,
+          "lastPlacementDate": "2026-10-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.63,
           "tags": [
             "tournament-proven"
           ]
@@ -218333,7 +218333,7 @@
       },
       "windows": {
         "90": {
-          "performance": 0.158,
+          "performance": 0.157,
           "presence": 0,
           "corroboration": 0.333,
           "tournamentEvents": 2,
@@ -232457,7 +232457,7 @@
       "type": "attack",
       "score": 1.3,
       "scoreBreakdown": {
-        "performance": 0.118,
+        "performance": 0.117,
         "presence": 0,
         "corroboration": 0.722,
         "tournamentEvents": 4,
@@ -232642,7 +232642,7 @@
           ]
         },
         "365": {
-          "performance": 0.118,
+          "performance": 0.117,
           "presence": 0,
           "corroboration": 0.722,
           "tournamentEvents": 4,
@@ -253665,7 +253665,7 @@
       },
       "windows": {
         "180": {
-          "performance": 0.048,
+          "performance": 0.047,
           "presence": 0,
           "corroboration": 0.667,
           "tournamentEvents": 1,
@@ -269186,180 +269186,6 @@
       }
     },
     {
-      "id": "mummy-curse-9-60-low-orb",
-      "line": "bx",
-      "blade": "mummy-curse",
-      "ratchet": "9-60",
-      "bit": "low-orb",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Mummy Curse 9-60 Low Orb",
-      "type": "defense",
-      "score": 0.96,
-      "scoreBreakdown": {
-        "performance": 0.08,
-        "presence": 0,
-        "corroboration": 0.524,
-        "tournamentEvents": 5,
-        "wins": 0,
-        "topCutAppearances": 5,
-        "lastPlacementDate": "2026-07-26",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Mar. 25, 2026  5:55 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-03-22"
-        },
-        {
-          "name": "WBO — Jan. 20, 2026  8:52 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-19-01"
-        },
-        {
-          "name": "YouTube",
-          "url": "https://youtube.com/watch?v=hA2k98T9C0o",
-          "weight": 0.6,
-          "date": "2026-09-20"
-        },
-        {
-          "name": "YouTube",
-          "url": "https://youtube.com/watch?v=WeXcdRpEzMc",
-          "weight": 0.6,
-          "date": "2026-06-10"
-        }
-      ],
-      "dateAdded": "2026-06-17",
-      "dateUpdated": "2026-12-06",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1911966",
-            "eventName": "The Joyful Toad Weekly Standard #21",
-            "date": "2026-01-19",
-            "placement": 3,
-            "players": 48,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-123440",
-            "eventName": "“OVERTURE (Swiss) - Intercities Team Clash Match - SPOKANE, WA vs. RICHAND, WA”",
-            "date": "2026-03-22",
-            "placement": 2,
-            "players": 28,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-126549",
-            "eventName": "PDX Ranked Fridays #10",
-            "date": "2026-06-19",
-            "placement": 2,
-            "players": 16,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1932348",
-            "eventName": "Nook Arena 40",
-            "date": "2026-07-18",
-            "placement": 3,
-            "players": 13,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-127009",
-            "eventName": "Spin For Initiative @ Swords & Spoons #5",
-            "date": "2026-07-26",
-            "placement": 3,
-            "players": 24,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ],
-        "usage": [],
-        "mentions": [
-          {
-            "source": "wbo-mar-25-2026-5-55-pm",
-            "date": "2026-03-22",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "tier": "narrative",
-            "source": "youtube",
-            "url": "https://youtube.com/watch?v=hA2k98T9C0o",
-            "lang": "en",
-            "date": "2026-09-20",
-            "kind": "recommendation"
-          }
-        ]
-      },
-      "windows": {
-        "180": {
-          "performance": 0.063,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 3,
-          "wins": 0,
-          "topCutAppearances": 3,
-          "lastPlacementDate": "2026-07-26",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.73,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.08,
-          "presence": 0,
-          "corroboration": 0.524,
-          "tournamentEvents": 5,
-          "wins": 0,
-          "topCutAppearances": 5,
-          "lastPlacementDate": "2026-07-26",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.96,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "wizard-rod-5-60-ball",
       "line": "bx",
       "blade": "wizard-rod",
@@ -269819,6 +269645,180 @@
             "xtreme"
           ],
           "score": 0.96,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mummy-curse-9-60-low-orb",
+      "line": "bx",
+      "blade": "mummy-curse",
+      "ratchet": "9-60",
+      "bit": "low-orb",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Mummy Curse 9-60 Low Orb",
+      "type": "defense",
+      "score": 0.95,
+      "scoreBreakdown": {
+        "performance": 0.08,
+        "presence": 0,
+        "corroboration": 0.524,
+        "tournamentEvents": 5,
+        "wins": 0,
+        "topCutAppearances": 5,
+        "lastPlacementDate": "2026-07-26",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Mar. 25, 2026  5:55 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-03-22"
+        },
+        {
+          "name": "WBO — Jan. 20, 2026  8:52 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-19-01"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=hA2k98T9C0o",
+          "weight": 0.6,
+          "date": "2026-09-20"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=WeXcdRpEzMc",
+          "weight": 0.6,
+          "date": "2026-06-10"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-06",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1911966",
+            "eventName": "The Joyful Toad Weekly Standard #21",
+            "date": "2026-01-19",
+            "placement": 3,
+            "players": 48,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-123440",
+            "eventName": "“OVERTURE (Swiss) - Intercities Team Clash Match - SPOKANE, WA vs. RICHAND, WA”",
+            "date": "2026-03-22",
+            "placement": 2,
+            "players": 28,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-126549",
+            "eventName": "PDX Ranked Fridays #10",
+            "date": "2026-06-19",
+            "placement": 2,
+            "players": 16,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1932348",
+            "eventName": "Nook Arena 40",
+            "date": "2026-07-18",
+            "placement": 3,
+            "players": 13,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-127009",
+            "eventName": "Spin For Initiative @ Swords & Spoons #5",
+            "date": "2026-07-26",
+            "placement": 3,
+            "players": 24,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-mar-25-2026-5-55-pm",
+            "date": "2026-03-22",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "tier": "narrative",
+            "source": "youtube",
+            "url": "https://youtube.com/watch?v=hA2k98T9C0o",
+            "lang": "en",
+            "date": "2026-09-20",
+            "kind": "recommendation"
+          }
+        ]
+      },
+      "windows": {
+        "180": {
+          "performance": 0.063,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 3,
+          "wins": 0,
+          "topCutAppearances": 3,
+          "lastPlacementDate": "2026-07-26",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.08,
+          "presence": 0,
+          "corroboration": 0.524,
+          "tournamentEvents": 5,
+          "wins": 0,
+          "topCutAppearances": 5,
+          "lastPlacementDate": "2026-07-26",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
           "tags": [
             "tournament-proven"
           ]
@@ -326249,7 +326249,7 @@
       "type": "balance",
       "score": 0.69,
       "scoreBreakdown": {
-        "performance": 0.067,
+        "performance": 0.066,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 2,
@@ -326314,7 +326314,7 @@
       },
       "windows": {
         "180": {
-          "performance": 0.067,
+          "performance": 0.066,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 2,
@@ -326330,7 +326330,7 @@
           ]
         },
         "365": {
-          "performance": 0.067,
+          "performance": 0.066,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 2,
@@ -385804,7 +385804,7 @@
       "type": "attack",
       "score": 0.56,
       "scoreBreakdown": {
-        "performance": 0.048,
+        "performance": 0.047,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -385857,7 +385857,7 @@
       },
       "windows": {
         "180": {
-          "performance": 0.048,
+          "performance": 0.047,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -385873,7 +385873,7 @@
           ]
         },
         "365": {
-          "performance": 0.048,
+          "performance": 0.047,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -385904,7 +385904,7 @@
       "type": "defense",
       "score": 0.56,
       "scoreBreakdown": {
-        "performance": 0.048,
+        "performance": 0.047,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -385957,7 +385957,7 @@
       },
       "windows": {
         "180": {
-          "performance": 0.048,
+          "performance": 0.047,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -385973,7 +385973,7 @@
           ]
         },
         "365": {
-          "performance": 0.048,
+          "performance": 0.047,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -682172,5 +682172,5 @@
       "solid": 5.5
     }
   },
-  "windowsRef": "2026-12-06T03:04:09.723Z"
+  "windowsRef": "2026-12-06T03:07:22.183Z"
 }
