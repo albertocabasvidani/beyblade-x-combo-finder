@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T03:04:23.879Z",
+  "lastUpdated": "2026-12-07T03:03:56.752Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -5180,6 +5180,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-25"
+    },
+    {
+      "id": "emperor-blast-heavy-1-70-taper",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-70",
+      "bit": "taper",
+      "lockChip": "emperor",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Emperor Blast H 1-70 Taper",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 07, 2025  2:52 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-06"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-07",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-07"
     },
     {
       "id": "emperor-blast-heavy-4-50-taper",
@@ -16106,6 +16150,50 @@
       "archivedDate": "2026-11-15"
     },
     {
+      "id": "pegasus-blast-heavy-7-70-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-70",
+      "bit": "hexa",
+      "lockChip": "pegasus",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Pegasus Blast H 7-70 Hexa",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 08, 2025  4:55 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-06"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-07",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-07"
+    },
+    {
       "id": "pegasus-blast-heavy-9-60-free-ball",
       "line": "cx",
       "blade": null,
@@ -25142,6 +25230,50 @@
       "archivedDate": "2026-12-04"
     },
     {
+      "id": "shark-edge-3-60-cyclone",
+      "line": "bx",
+      "blade": "shark-edge",
+      "ratchet": "3-60",
+      "bit": "cyclone",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Edge 3-60 Cyclone",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 07, 2025  2:52 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-06"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-07",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-07"
+    },
+    {
       "id": "shark-edge-3-60-zap",
       "line": "bx",
       "blade": "shark-edge",
@@ -26256,6 +26388,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-16"
+    },
+    {
+      "id": "silver-wolf-1-60-kick",
+      "line": "bx",
+      "blade": "silver-wolf",
+      "ratchet": "1-60",
+      "bit": "kick",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Silver Wolf 1-60 Kick",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — Banana 10k Main Event",
+          "url": "https://www.metabeys.com/events/1771195298227",
+          "weight": 1,
+          "date": "2025-12-06"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-07",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-07"
     },
     {
       "id": "silver-wolf-3-60-kick",
@@ -28220,6 +28396,52 @@
       "archivedDate": "2026-11-05"
     },
     {
+      "id": "sol-eclipse-round-9-60-taper",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "taper",
+      "lockChip": "sol",
+      "mainBlade": "eclipse",
+      "assistBlade": "round",
+      "overBlade": null,
+      "displayName": "Sol Eclipse R 9-60 Taper",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=vK9pwSjyzbI",
+          "weight": 0.6,
+          "date": "2025-12-06"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-07",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-07"
+    },
+    {
       "id": "sol-eclipse-slash-9-60-kick",
       "line": "cx",
       "blade": null,
@@ -29970,6 +30192,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-10-30"
+    },
+    {
+      "id": "unicorn-sting-4-50-taper",
+      "line": "bx",
+      "blade": "unicorn-sting",
+      "ratchet": "4-50",
+      "bit": "taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Unicorn Sting 4-50 Taper",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 07, 2025  2:52 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-06"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-07",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-07"
     },
     {
       "id": "unicorn-sting-4-60-point",
