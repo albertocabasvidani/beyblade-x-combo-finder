@@ -235,6 +235,11 @@ Valor Bison, ordine Takara Tomy contro Hasbro: `scripts/lib/nomi-parti.ts`, usat
 un ordine inverso che porterebbe a due blade diversi non entra). Ratchet anche **M-65/M-85** (di
 metallo). Lock chip **«Normal»** (`generic` nel master): non è un prodotto, nelle fonti torneo indica un
 qualsiasi lock chip **non di metallo**; quelli di metallo hanno `metal: true` (oggi Valkyrie ed Emperor).
+Ogni combo CX con un lock chip non di metallo è **una combo «Normal»**: «DranDelta PH3-60LR» e «NormalDelta
+PH3-60LR» danno `normal-peak-delta-heavy-3-60-low-rush`. Lo fanno `cx-resolve.ts` alla risoluzione e
+`score-combos.ts` (`normalizeLockChips`, prima di `dedupById`) sulle combo già in `combos.json`; la regola
+sta in `src/lib/lock-chip.ts`. Sul sito una combo Normal non mostra foto né link d'acquisto del lock chip, e
+il filtro per un lock chip non di metallo (Dran, Pegasus…) trova le combo Normal.
 Le **versioni 2.0** (KnightShield, WizardArrow, HellsScythe, DranSword) sono blade a sé (`*-v2`), con
 gli alias «(Version 2.0)». Ogni bit e ogni assist deve avere la sigla: `build:parts` avvisa se manca.
 Recupero misurato: ~87% delle righe prima `unresolved`. Le CX entrano nello scoring come le BX (id-set

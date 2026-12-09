@@ -7,6 +7,7 @@ import { buildAmazonUrl, type AmazonConfigFile, type AsinIndex, type PartLookup 
 import { track } from '../../lib/analytics';
 import { ScoreBadge, scoreTier } from './score-badge';
 import { PartThumb } from './part-thumb';
+import { GENERIC_LOCK_CHIP } from '../../lib/lock-chip';
 
 interface Props {
   combo: SlimCombo;
@@ -80,6 +81,9 @@ export function ComboCard({ combo, view, thresholds, amazon, displayName, locale
         { key: 'ratchet', id: combo.ratchet },
         { key: 'bit', id: combo.bit },
       ];
+  // Il lock chip «Normal» non è un prodotto (= un qualsiasi lock chip non di metallo): resta nel nome,
+  // ma non ha foto né link d'acquisto.
+  const physicalParts = parts.filter((p) => p.id && !(p.key === 'lockChip' && p.id === GENERIC_LOCK_CHIP));
 
   // striscia laterale: #1 oro→scarlatto, CX viola, altrimenti neutro
   const railBg = isTop ? 'var(--rail-1)' : combo.line === 'cx' ? 'var(--rail-cx)' : 'var(--rail-2)';
@@ -91,7 +95,7 @@ export function ComboCard({ combo, view, thresholds, amazon, displayName, locale
   // Foto delle parti, nell'ordine del nome (blade, ratchet, bit; per le CX lock chip → bit).
   const Thumbs = ({ size }: { size: number }) => (
     <div data-testid="combo-thumbs" class="flex flex-wrap gap-1.5">
-      {parts.filter((p) => p.id).map((p) => (
+      {physicalParts.map((p) => (
         <PartThumb key={p.key} file={partImage(p.key, p.id)} name={partName(p.key, p.id) || p.key} size={size} />
       ))}
     </div>
@@ -131,7 +135,7 @@ export function ComboCard({ combo, view, thresholds, amazon, displayName, locale
   // L'unica superficie affiliata della card (i chip ✓/! del confronto con le proprie parti sono stati
   // tolti il 02/10/2026). Chiuso di default per non allungare 60 card; l'apertura e' un evento
   // PostHog, cosi' si misura se conviene aprirlo sempre.
-  const buyable = amazon ? parts.filter((p) => p.id) : [];
+  const buyable = amazon ? physicalParts : [];
 
   const toggleBuy = () => {
     const next = !buyOpen;

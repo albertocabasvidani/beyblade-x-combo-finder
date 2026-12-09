@@ -16,6 +16,7 @@ import { join } from 'path';
 import { scoreCombo, WINDOW_DAYS, WINDOW_KEYS, windowCutoff, windowTags, evidenceInWindow, qualifiesForWindow, windowThresholds, retagTiers } from '../src/lib/scoring';
 import { isFresh, cutoffISO, CUTOFF_DAYS } from './lib/freshness';
 import { segnalaAllarme } from './lib/allarme-step';
+import { GENERIC_LOCK_CHIP, canonicalLockChip, metalLockChipIds } from '../src/lib/lock-chip';
 import type {
   Combo, CombosDatabase, ComboEvidence, ComboWindows, MentionEvidence, PlacementEvidence, TierThresholds,
   UsageEvidence, WindowKey,
@@ -26,6 +27,7 @@ const DATA = join(ROOT, 'data');
 const combosPath = join(DATA, 'combos.json');
 const evidencePath = join(DATA, 'metabeys-evidence.json');
 const wboPath = join(DATA, 'wbo-evidence.json');
+const partsPath = join(DATA, 'parts.json');
 
 const today = () => new Date().toISOString().slice(0, 10);
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -49,6 +51,8 @@ function legacyMentions(combo: Combo): MentionEvidence[] {
 function main() {
   if (!existsSync(combosPath)) { console.error('combos.json mancante.'); process.exit(1); }
   const db: CombosDatabase = JSON.parse(readFileSync(combosPath, 'utf8'));
+  const normalized = normalizeLockChips(db);
+  if (normalized > 0) console.log(`score-combos: ${normalized} combo CX con lock chip non di metallo passate sotto «Normal».`);
   const mergedIds = dedupById(db);
   if (mergedIds.length > 0) console.log(`score-combos: ${mergedIds.length} id duplicati uniti: ${mergedIds.join(', ')}`);
   const evidence = existsSync(evidencePath) ? JSON.parse(readFileSync(evidencePath, 'utf8')) : { combos: {} };
@@ -212,6 +216,36 @@ function main() {
  * file è per score) e vi si fondono evidenza, sources, tag e note delle altre; placements e mentions
  * vengono deduplicati con le stesse chiavi del merge normale. Ritorna gli id uniti.
  */
+/**
+ * Ogni combo CX con un lock chip non di metallo si registra sotto il lock chip generico «Normal»
+ * (src/lib/lock-chip.ts): cambiano lockChip, id e nome mostrato, e dedupById unisce poi le combo che
+ * diventano uguali (DranDelta PH e PegasusDelta PH sono la stessa combo). Copre le combo arrivate da
+ * ogni fonte, anche quelle scritte da /mine-reddit e dagli altri merge, che non passano da cx-resolve.
+ * Se parts.json non ha il lock chip «Normal» non tocca niente.
+ */
+function normalizeLockChips(db: CombosDatabase): number {
+  const parts = JSON.parse(readFileSync(partsPath, 'utf8'));
+  const lockChips: Array<{ id: string; name: string; metal?: boolean }> = parts.lockChips ?? [];
+  const generic = lockChips.find((l) => l.id === GENERIC_LOCK_CHIP);
+  if (!generic) return 0;
+  const metal = metalLockChipIds(lockChips);
+  const nameOf = new Map(lockChips.map((l) => [l.id, l.name]));
+  let n = 0;
+  for (const c of db.combos) {
+    if (c.line !== 'cx' || !c.lockChip) continue;
+    const target = canonicalLockChip(c.lockChip, metal);
+    if (target === c.lockChip) continue;
+    const prefix = `${c.lockChip}-`;
+    if (!c.id.startsWith(prefix)) throw new Error(`score-combos: l'id ${c.id} non comincia col lock chip ${c.lockChip}`);
+    const oldName = nameOf.get(c.lockChip);
+    c.id = `${target}-${c.id.slice(prefix.length)}`;
+    if (oldName && c.displayName.startsWith(`${oldName} `)) c.displayName = `${generic.name} ${c.displayName.slice(oldName.length + 1)}`;
+    c.lockChip = target;
+    n++;
+  }
+  return n;
+}
+
 function dedupById(db: CombosDatabase): string[] {
   const first = new Map<string, Combo>();
   const merged: string[] = [];

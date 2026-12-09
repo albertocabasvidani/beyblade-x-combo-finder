@@ -47,6 +47,12 @@ Scheduled Task propri ma di **job del dispatcher generale** della macchina
 
 ## Changelog
 
+- 09/12/2026 — **Combo CX con lock chip non di metallo unite sotto «Normal», su decisione dell'utente.**
+  - **Regola:** il lock chip conta solo se è di metallo (Valkyrie, Emperor); ogni altro diventa `normal`, nel parser (`cx-resolve.ts`) e in `score-combos.ts` per le combo già salvate (`src/lib/lock-chip.ts`).
+  - **Effetto misurato (09/12):** 907 combo CX passate sotto Normal, 75 id doppi uniti; in `combos.json` restano 817 combo Normal, 342 Emperor, 102 Valkyrie. WBO piazzamenti 18.435 → 18.432: in 3 podi lo stesso giocatore aveva due combo che ora coincidono (es. «PegasusBlast Heavy 9-60 Kick» e «PhoenixBlast Heavy 9-60 Kick») e contano una volta.
+  - **Sito:** la card di una combo Normal mostra le foto delle altre parti ma non quella del lock chip, e non lo mette fra le parti da comprare; cercando un lock chip non di metallo (es. Pegasus) escono le combo Normal (provato sulla build: 560 combo nell'ultimo anno).
+  - Nello stesso giro `combos.json` ha preso anche le combo nuove del lavoro precedente (V2, Valor Bison, sigle), mai ricalcolate prima: 5.580 → 5.800 combo.
+
 - 09/12/2026 — **Riconoscimento più flessibile dei nomi delle parti, su indicazione dell'utente.**
   - **Nomi invertiti e senza spazio:** un blade di due parole si riconosce anche con le parole in ordine inverso («BisonValor» = Valor Bison, «HorusShatter» = Shatter Horus), in WBO e MetaBeys (`scripts/lib/nomi-parti.ts`). Un ordine inverso che porterebbe a due blade diversi non entra.
   - **Ratchet di metallo:** il parser WBO accetta `M-65` e `M-85` come ratchet («HeavensRing M-85FB», «PhoenixForce WHM-65MT»).

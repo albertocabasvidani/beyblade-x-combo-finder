@@ -43,10 +43,10 @@ check('Hover Wyvern 7-60J → hover-wyvern', comboId(r, 'Hover Wyvern 7-60J') ==
 check('MeteorDragoon 3-70J risolve al blade giusto', comboId(r, 'MeteorDragoon 3-70J') === 'meteor-dragoon-3-70-jolt');
 
 // --- CX risolte (deterministico, order-agnostic + Western) ---
-check('CX "PegasusBlast Wheel1-50Hexa"', comboId(r, 'PegasusBlast Wheel1-50Hexa') === 'pegasus-blast-wheel-1-50-hexa');
-check('CX assist a nome intero "KrakenWriggle Heavy9-60Orb"', comboId(r, 'KrakenWriggle Heavy9-60Orb') === 'kraken-wriggle-heavy-9-60-orb');
+check('CX "PegasusBlast Wheel1-50Hexa"', comboId(r, 'PegasusBlast Wheel1-50Hexa') === 'normal-blast-wheel-1-50-hexa');
+check('CX assist a nome intero "KrakenWriggle Heavy9-60Orb"', comboId(r, 'KrakenWriggle Heavy9-60Orb') === 'normal-wriggle-heavy-9-60-orb');
 check('CX Expand over+assist gluati "BahamutBlitz FlowKnuckle1-50Bound Spike"',
-  comboId(r, 'BahamutBlitz FlowKnuckle1-50Bound Spike') === 'bahamut-flow-blitz-knuckle-1-50-bound-spike');
+  comboId(r, 'BahamutBlitz FlowKnuckle1-50Bound Spike') === 'normal-flow-blitz-knuckle-1-50-bound-spike');
 // Sigla over+assist (data/cx-sigle.json, dai nomi ufficiali): "BK" = Break + Knuckle, nome del prodotto CX-13.
 check('CX sigla over+assist "BahamutBlitz BK1-50I" = BahamutBlitz FlowKnuckle con Break',
   comboId(r, 'BahamutBlitz BK1-50I') === comboId(r, 'BahamutBlitz BreakKnuckle1-50I') && comboId(r, 'BahamutBlitz BK1-50I') !== null);
@@ -56,12 +56,18 @@ check('CX sigla con lettera fuori tabella "EmperorDelta PX3-60LR" → unresolved
 check('CX Expand over+assist gluati "ValkyrieBlitz BreakHeavy 9-60 Orb"',
   comboId(r, 'ValkyrieBlitz BreakHeavy 9-60 Orb') === 'valkyrie-break-blitz-heavy-9-60-orb');
 check('CX order-agnostic: "Dran Brave S" e "Courage Dran S" (Western) → stesso id',
-  comboId(r, 'Dran Brave S 9-60 Hexa') === 'dran-brave-slash-9-60-hexa' &&
-  comboId(r, 'Courage Dran S 9-60 Hexa') === 'dran-brave-slash-9-60-hexa');
-check('CX gluato order-agnostic "HellsArc Bumper 9-60 Hexa"', comboId(r, 'HellsArc Bumper 9-60 Hexa') === 'hells-arc-bumper-9-60-hexa');
+  comboId(r, 'Dran Brave S 9-60 Hexa') === 'normal-brave-slash-9-60-hexa' &&
+  comboId(r, 'Courage Dran S 9-60 Hexa') === 'normal-brave-slash-9-60-hexa');
+check('CX gluato order-agnostic "HellsArc Bumper 9-60 Hexa"', comboId(r, 'HellsArc Bumper 9-60 Hexa') === 'normal-arc-bumper-9-60-hexa');
+// Lock chip non di metallo = «Normal»: la stessa combo comunque sia scritta; quelli di metallo restano loro.
+check('CX lock chip non di metallo → normal: "DranDelta PH3-60LR" = "NormalDelta PH3-60LR"',
+  comboId(r, 'DranDelta PH3-60LR') === 'normal-peak-delta-heavy-3-60-low-rush' &&
+  comboId(r, 'NormalDelta PH3-60LR') === 'normal-peak-delta-heavy-3-60-low-rush');
+check('CX lock chip di metallo resta suo: "EmperorDelta PH3-60LR" → emperor-',
+  (comboId(r, 'EmperorDelta PH3-60LR') ?? '').startsWith('emperor-'));
 const cxLine = parseComboLine(r, 'BahamutBlitz FlowKnuckle1-50Bound Spike');
 check('CX emette i campi giusti (line/lockChip/overBlade/assistBlade)',
-  cxLine.ok && cxLine.combo.line === 'cx' && cxLine.combo.lockChip === 'bahamut' &&
+  cxLine.ok && cxLine.combo.line === 'cx' && cxLine.combo.lockChip === 'normal' &&
   cxLine.combo.overBlade === 'flow' && cxLine.combo.assistBlade === 'knuckle' && cxLine.combo.blade === null);
 
 // --- Combo a parte integrata (ratchet incluso → ratchet null) ---
@@ -74,7 +80,7 @@ check('Integrata: Ratchet Integrated Bit + blade BX "SharkScale Operate" (ratche
   intg2.ok && intg2.combo.blade === 'shark-scale' && intg2.combo.bit === 'operate' && intg2.combo.ratchet === null);
 const intg3 = parseComboLine(r, 'PegasusBlast Wheel Operate');
 check('Integrata: Ratchet Integrated Bit + lama CX "PegasusBlast Wheel Operate" (cx, ratchet null)',
-  intg3.ok && intg3.combo.line === 'cx' && intg3.combo.lockChip === 'pegasus' &&
+  intg3.ok && intg3.combo.line === 'cx' && intg3.combo.lockChip === 'normal' &&
   intg3.combo.bit === 'operate' && intg3.combo.ratchet === null);
 
 // --- BX hardening: nome Western che ingloba ratchet+bit (oggi scartato dalla guard) ---

@@ -1,5 +1,6 @@
 import type { SelectedParts, ComboLine, WindowKey } from './types';
 import type { SlimCombo } from './slim-combos';
+import { GENERIC_LOCK_CHIP } from './lock-chip';
 
 /** Le sole parti di una combo: soddisfatto sia da `Combo` sia da `SlimCombo`. */
 export interface ComboParts {
@@ -62,6 +63,8 @@ interface FilterOptions {
   period: WindowKey;
   // Metrica dell'ordinamento (default score).
   sort?: SortKey;
+  // Lock chip di metallo (parts.json): chi cerca un lock chip non di metallo trova anche le combo «Normal».
+  metalLockChips?: ReadonlySet<string>;
 }
 
 // Ranking unico BX + UX + CX, ordinato per la metrica scelta nella finestra. La linea è solo
@@ -70,10 +73,10 @@ interface FilterOptions {
 export function filterCombos(
   combos: SlimCombo[],
   selected: SelectedParts,
-  { period, sort = 'score' }: FilterOptions,
+  { period, sort = 'score', metalLockChips }: FilterOptions,
 ): SlimCombo[] {
   let base = combos.filter((c) => c.windows[period] !== undefined);
-  if (hasAnySelection(selected)) base = base.filter((c) => matchesSearch(c, selected));
+  if (hasAnySelection(selected)) base = base.filter((c) => matchesSearch(c, selected, metalLockChips));
   return [...base].sort(compareCombos(period, sort));
 }
 
@@ -125,11 +128,15 @@ export function aggregateBlades(sorted: SlimCombo[], period: WindowKey, sort: So
  * Fino al 02/10/2026 c'erano anche «Compare with my parts» e «Buildable», che trattavano le parti
  * inserite come un inventario: tolti, perché la stessa selezione faceva due lavori diversi.
  */
-export function matchesSearch(combo: ComboParts, selected: SelectedParts): boolean {
+export function matchesSearch(combo: ComboParts, selected: SelectedParts, metalLockChips?: ReadonlySet<string>): boolean {
   const blades = [...selected.blades, ...selected.mainBlades];
   const has = (want: string[], part: string | null | undefined) => want.length === 0 || (!!part && want.includes(part));
+  // Una combo «Normal» si monta con qualsiasi lock chip non di metallo: la trova anche chi cerca Dran.
+  const lockOk = has(selected.lockChips, combo.lockChip)
+    || (combo.lockChip === GENERIC_LOCK_CHIP && !!metalLockChips
+      && selected.lockChips.some((id) => !metalLockChips.has(id)));
   return has(blades, bladeOf(combo))
-    && has(selected.lockChips, combo.lockChip)
+    && lockOk
     && has(selected.assistBlades, combo.assistBlade)
     && has(selected.overBlades, combo.overBlade)
     && has(selected.ratchets, combo.ratchet)

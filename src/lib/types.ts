@@ -56,6 +56,10 @@ export interface LockChip {
   image?: string;
   nameWestern?: string;
   line: 'cx';
+  /** Lock chip di metallo (oggi Valkyrie ed Emperor): pesa di più, e la combo resta sua. */
+  metal?: boolean;
+  /** «Normal»: non è un prodotto, sta per un qualsiasi lock chip non di metallo (src/lib/lock-chip.ts). */
+  generic?: boolean;
 }
 
 export interface MainBlade {

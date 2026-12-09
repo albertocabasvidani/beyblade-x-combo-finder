@@ -8,6 +8,7 @@ import { subscribeMarket, chooseMarket, type MarketSource } from '../../lib/mark
 import { AdUnit } from '../ads/ad-unit';
 import { INFEED_AFTER, INFEED_EVERY } from '../../lib/ads-config';
 import { PartSearch, type PartCategory } from './part-search';
+import { metalLockChipIds } from '../../lib/lock-chip';
 import { ComboCard, countLabel } from './combo-card';
 import { BladeRow } from './blade-row';
 
@@ -148,7 +149,7 @@ export default function ComboSearch({ parts, initial, dataUrl, amazon, locale, t
     selected.assistBlades.length === 0 && selected.overBlades.length === 0 &&
     selected.ratchets.length === 0 && selected.bits.length === 0;
 
-  let results = filterCombos(db.combos, selected, { period, sort });
+  let results = filterCombos(db.combos, selected, { period, sort, metalLockChips: metalLockChipIds(parts.lockChips) });
   if (tournamentOnly) results = results.filter((c) => c.windows[period]!.tags.includes('tournament-proven'));
   if (metaOnly) results = results.filter((c) => c.windows[period]!.tags.some((tag) => tag === 'meta' || tag === 'top-tier'));
   // Vista lame: si aggrega l'insieme filtrato, prima del fuoco su una lama (che riguarda le combo).

@@ -21,6 +21,7 @@
 import { readFileSync, existsSync } from 'fs';
 import { join } from 'path';
 import type { BladeType } from '../../src/lib/types';
+import { GENERIC_LOCK_CHIP } from '../../src/lib/lock-chip';
 
 const SIGLE_PATH = join(import.meta.dirname, '..', '..', 'data', 'cx-sigle.json');
 
@@ -35,7 +36,7 @@ const RATCHET_RE = /(?:\d|M)-\d{2}/;
 const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/\s+/g, ' ').trim();
 const squash = (s: string) => norm(s).replace(/[\s-]+/g, '');
 
-export interface CxRef { id: string; name: string; shortName?: string; type?: BladeType }
+export interface CxRef { id: string; name: string; shortName?: string; type?: BladeType; metal?: boolean }
 export interface CxResolution {
   lockChip: CxRef;
   mainBlade: CxRef;
@@ -51,6 +52,8 @@ export interface CxResolver {
   assistByName: Map<string, CxRef>;
   overByName: Map<string, CxRef>;
   overByCode: Map<string, CxRef>;
+  /** Lock chip «Normal»: ogni lock chip non di metallo si registra sotto di lui (src/lib/lock-chip.ts). */
+  genericLock: CxRef | null;
 }
 
 function addKey(m: Map<string, CxRef>, key: string, v: CxRef) {
@@ -71,8 +74,10 @@ export function buildCxResolver(parts: any, sigle: CxSigle | null = loadSigle())
   const assistByName = new Map<string, CxRef>();
   const overByName = new Map<string, CxRef>();
 
+  let genericLock: CxRef | null = null;
   for (const p of parts.lockChips ?? []) {
-    const v: CxRef = { id: p.id, name: p.name };
+    const v: CxRef = { id: p.id, name: p.name, ...(p.metal ? { metal: true } : {}) };
+    if (p.id === GENERIC_LOCK_CHIP) genericLock = v;
     addKey(lock, p.name, v);
     if (p.nameWestern) addKey(lock, p.nameWestern, v);
   }
@@ -112,7 +117,7 @@ export function buildCxResolver(parts: any, sigle: CxSigle | null = loadSigle())
       if (v) overByCode.set(lettera.toUpperCase(), v);
     }
   }
-  return { lock, main, assistByCode, assistByName, overByName, overByCode };
+  return { lock, main, assistByCode, assistByName, overByName, overByCode, genericLock };
 }
 
 const assistRef = (r: CxResolver, t: string): CxRef | null =>
@@ -204,7 +209,9 @@ export function resolveCxBladePart(r: CxResolver, bladePart: string): CxResult {
       if (codaTokens.length === 0) continue; // CX senza assist → incompleta
       const coda = resolveCoda(r, codaTokens);
       if (!coda) continue;
-      return { ok: true, cx: { lockChip: core.lock, mainBlade: core.main, assistBlade: coda.assist, overBlade: coda.over } };
+      // Un lock chip non di metallo vale come un altro: la combo si registra sotto «Normal».
+      const lockChip = r.genericLock && !core.lock.metal ? r.genericLock : core.lock;
+      return { ok: true, cx: { lockChip, mainBlade: core.main, assistBlade: coda.assist, overBlade: coda.over } };
     }
   }
   return { ok: false };

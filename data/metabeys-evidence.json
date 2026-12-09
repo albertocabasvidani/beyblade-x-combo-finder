@@ -13416,17 +13416,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-7-60-hexa": {
-      "id": "pegasus-blast-heavy-7-60-hexa",
+    "normal-blast-heavy-7-60-hexa": {
+      "id": "normal-blast-heavy-7-60-hexa",
       "line": "cx",
       "blade": null,
       "ratchet": "7-60",
       "bit": "hexa",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 7-60 Hexa",
+      "displayName": "Normal Blast H 7-60 Hexa",
       "type": "attack",
       "placements": [
         {
@@ -13851,17 +13851,17 @@
         }
       ]
     },
-    "bahamut-peak-delta-heavy-1-60-jolt": {
-      "id": "bahamut-peak-delta-heavy-1-60-jolt",
+    "normal-peak-delta-heavy-1-60-jolt": {
+      "id": "normal-peak-delta-heavy-1-60-jolt",
       "line": "cx",
       "blade": null,
       "ratchet": "1-60",
       "bit": "jolt",
-      "lockChip": "bahamut",
+      "lockChip": "normal",
       "mainBlade": "delta",
       "assistBlade": "heavy",
       "overBlade": "peak",
-      "displayName": "Bahamut Delta Peak H 1-60 Jolt",
+      "displayName": "Normal Delta Peak H 1-60 Jolt",
       "type": "balance",
       "placements": [
         {
@@ -15147,17 +15147,17 @@
         }
       ]
     },
-    "brachio-peak-delta-heavy-1-60-kick": {
-      "id": "brachio-peak-delta-heavy-1-60-kick",
+    "normal-peak-delta-heavy-1-60-kick": {
+      "id": "normal-peak-delta-heavy-1-60-kick",
       "line": "cx",
       "blade": null,
       "ratchet": "1-60",
       "bit": "kick",
-      "lockChip": "brachio",
+      "lockChip": "normal",
       "mainBlade": "delta",
       "assistBlade": "heavy",
       "overBlade": "peak",
-      "displayName": "Brachio Delta Peak H 1-60 Kick",
+      "displayName": "Normal Delta Peak H 1-60 Kick",
       "type": "balance",
       "placements": [
         {
@@ -15172,6 +15172,19 @@
           "deckScore": "C",
           "lang": "en",
           "url": "https://www.metabeys.com/events/1784673692244"
+        },
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1783975372256",
+          "eventName": "InBEYsion New Genesis at the New Store + Jude and Busy's Birthday Bash!!",
+          "date": "2026-07-11",
+          "placement": 3,
+          "topCutSize": 4,
+          "players": 88,
+          "deckScore": "C",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1783975372256"
         }
       ],
       "usage": []
@@ -15607,35 +15620,6 @@
           "deckScore": "B",
           "lang": "en",
           "url": "https://www.metabeys.com/events/1784493089162"
-        }
-      ],
-      "usage": []
-    },
-    "whale-peak-delta-heavy-1-60-kick": {
-      "id": "whale-peak-delta-heavy-1-60-kick",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "1-60",
-      "bit": "kick",
-      "lockChip": "whale",
-      "mainBlade": "delta",
-      "assistBlade": "heavy",
-      "overBlade": "peak",
-      "displayName": "Whale Delta Peak H 1-60 Kick",
-      "type": "balance",
-      "placements": [
-        {
-          "source": "metabeys",
-          "tier": "structured",
-          "eventId": "1783975372256",
-          "eventName": "InBEYsion New Genesis at the New Store + Jude and Busy's Birthday Bash!!",
-          "date": "2026-07-11",
-          "placement": 3,
-          "topCutSize": 4,
-          "players": 88,
-          "deckScore": "C",
-          "lang": "en",
-          "url": "https://www.metabeys.com/events/1783975372256"
         }
       ],
       "usage": []
@@ -18367,17 +18351,17 @@
       ],
       "usage": []
     },
-    "bahamut-break-blitz-heavy-1-60-level": {
-      "id": "bahamut-break-blitz-heavy-1-60-level",
+    "normal-break-blitz-heavy-1-60-level": {
+      "id": "normal-break-blitz-heavy-1-60-level",
       "line": "cx",
       "blade": null,
       "ratchet": "1-60",
       "bit": "level",
-      "lockChip": "bahamut",
+      "lockChip": "normal",
       "mainBlade": "blitz",
       "assistBlade": "heavy",
       "overBlade": "break",
-      "displayName": "Bahamut Blitz Break H 1-60 Level",
+      "displayName": "Normal Blitz Break H 1-60 Level",
       "type": "attack",
       "placements": [
         {
@@ -20095,17 +20079,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-jaggy-9-60-under-needle": {
-      "id": "pegasus-blast-jaggy-9-60-under-needle",
+    "normal-blast-jaggy-9-60-under-needle": {
+      "id": "normal-blast-jaggy-9-60-under-needle",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "under-needle",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "jaggy",
       "overBlade": null,
-      "displayName": "Pegasus Blast J 9-60 Under Needle",
+      "displayName": "Normal Blast J 9-60 Under Needle",
       "type": "attack",
       "placements": [
         {
@@ -21041,17 +21025,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-6-60-point": {
-      "id": "pegasus-blast-heavy-6-60-point",
+    "normal-blast-heavy-6-60-point": {
+      "id": "normal-blast-heavy-6-60-point",
       "line": "cx",
       "blade": null,
       "ratchet": "6-60",
       "bit": "point",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 6-60 Point",
+      "displayName": "Normal Blast H 6-60 Point",
       "type": "attack",
       "placements": [
         {
@@ -21305,17 +21289,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-3-60-low-rush": {
-      "id": "pegasus-blast-heavy-3-60-low-rush",
+    "normal-blast-heavy-3-60-low-rush": {
+      "id": "normal-blast-heavy-3-60-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "3-60",
       "bit": "low-rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 3-60 Low Rush",
+      "displayName": "Normal Blast H 3-60 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -22218,17 +22202,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-3-60-wall-ball": {
-      "id": "pegasus-blast-heavy-3-60-wall-ball",
+    "normal-blast-heavy-3-60-wall-ball": {
+      "id": "normal-blast-heavy-3-60-wall-ball",
       "line": "cx",
       "blade": null,
       "ratchet": "3-60",
       "bit": "wall-ball",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 3-60 Wall Ball",
+      "displayName": "Normal Blast H 3-60 Wall Ball",
       "type": "attack",
       "placements": [
         {
@@ -22247,17 +22231,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-6-60-kick": {
-      "id": "pegasus-blast-heavy-6-60-kick",
+    "normal-blast-heavy-6-60-kick": {
+      "id": "normal-blast-heavy-6-60-kick",
       "line": "cx",
       "blade": null,
       "ratchet": "6-60",
       "bit": "kick",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 6-60 Kick",
+      "displayName": "Normal Blast H 6-60 Kick",
       "type": "attack",
       "placements": [
         {
@@ -22289,17 +22273,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-wheel-9-60-free-ball": {
-      "id": "pegasus-blast-wheel-9-60-free-ball",
+    "normal-blast-wheel-9-60-free-ball": {
+      "id": "normal-blast-wheel-9-60-free-ball",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "free-ball",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "wheel",
       "overBlade": null,
-      "displayName": "Pegasus Blast W 9-60 Free Ball",
+      "displayName": "Normal Blast W 9-60 Free Ball",
       "type": "attack",
       "placements": [
         {
@@ -22576,17 +22560,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-9-60-low-rush": {
-      "id": "pegasus-blast-heavy-9-60-low-rush",
+    "normal-blast-heavy-9-60-low-rush": {
+      "id": "normal-blast-heavy-9-60-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "low-rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 9-60 Low Rush",
+      "displayName": "Normal Blast H 9-60 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -22631,17 +22615,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-9-60-kick": {
-      "id": "pegasus-blast-heavy-9-60-kick",
+    "normal-blast-heavy-9-60-kick": {
+      "id": "normal-blast-heavy-9-60-kick",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "kick",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 9-60 Kick",
+      "displayName": "Normal Blast H 9-60 Kick",
       "type": "attack",
       "placements": [
         {
@@ -22673,17 +22657,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-wheel-9-60-low-rush": {
-      "id": "pegasus-blast-wheel-9-60-low-rush",
+    "normal-blast-wheel-9-60-low-rush": {
+      "id": "normal-blast-wheel-9-60-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "low-rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "wheel",
       "overBlade": null,
-      "displayName": "Pegasus Blast W 9-60 Low Rush",
+      "displayName": "Normal Blast W 9-60 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -22922,17 +22906,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-3-60-level": {
-      "id": "pegasus-blast-heavy-3-60-level",
+    "normal-blast-heavy-3-60-level": {
+      "id": "normal-blast-heavy-3-60-level",
       "line": "cx",
       "blade": null,
       "ratchet": "3-60",
       "bit": "level",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 3-60 Level",
+      "displayName": "Normal Blast H 3-60 Level",
       "type": "attack",
       "placements": [
         {
@@ -23009,17 +22993,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-jaggy-4-50-low-rush": {
-      "id": "pegasus-blast-jaggy-4-50-low-rush",
+    "normal-blast-jaggy-4-50-low-rush": {
+      "id": "normal-blast-jaggy-4-50-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "4-50",
       "bit": "low-rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "jaggy",
       "overBlade": null,
-      "displayName": "Pegasus Blast J 4-50 Low Rush",
+      "displayName": "Normal Blast J 4-50 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -23212,17 +23196,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-6-70-low-rush": {
-      "id": "pegasus-blast-heavy-6-70-low-rush",
+    "normal-blast-heavy-6-70-low-rush": {
+      "id": "normal-blast-heavy-6-70-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "6-70",
       "bit": "low-rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 6-70 Low Rush",
+      "displayName": "Normal Blast H 6-70 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -23241,17 +23225,17 @@
       ],
       "usage": []
     },
-    "wizard-blast-heavy-7-60-kick": {
-      "id": "wizard-blast-heavy-7-60-kick",
+    "normal-blast-heavy-7-60-kick": {
+      "id": "normal-blast-heavy-7-60-kick",
       "line": "cx",
       "blade": null,
       "ratchet": "7-60",
       "bit": "kick",
-      "lockChip": "wizard",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Wizard Blast H 7-60 Kick",
+      "displayName": "Normal Blast H 7-60 Kick",
       "type": "attack",
       "placements": [
         {
@@ -23328,17 +23312,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-4-50-low-rush": {
-      "id": "pegasus-blast-heavy-4-50-low-rush",
+    "normal-blast-heavy-4-50-low-rush": {
+      "id": "normal-blast-heavy-4-50-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "4-50",
       "bit": "low-rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 4-50 Low Rush",
+      "displayName": "Normal Blast H 4-50 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -23589,17 +23573,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-4-50-level": {
-      "id": "pegasus-blast-heavy-4-50-level",
+    "normal-blast-heavy-4-50-level": {
+      "id": "normal-blast-heavy-4-50-level",
       "line": "cx",
       "blade": null,
       "ratchet": "4-50",
       "bit": "level",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 4-50 Level",
+      "displayName": "Normal Blast H 4-50 Level",
       "type": "attack",
       "placements": [
         {
@@ -23718,17 +23702,17 @@
       ],
       "usage": []
     },
-    "hells-flow-rage-heavy-1-50-rush": {
-      "id": "hells-flow-rage-heavy-1-50-rush",
+    "normal-flow-rage-heavy-1-50-rush": {
+      "id": "normal-flow-rage-heavy-1-50-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "1-50",
       "bit": "rush",
-      "lockChip": "hells",
+      "lockChip": "normal",
       "mainBlade": "rage",
       "assistBlade": "heavy",
       "overBlade": "flow",
-      "displayName": "Hells Rage Flow H 1-50 Rush",
+      "displayName": "Normal Rage Flow H 1-50 Rush",
       "type": "stamina",
       "placements": [
         {
@@ -23876,17 +23860,17 @@
       ],
       "usage": []
     },
-    "pegasus-rage-heavy-1-50-kick": {
-      "id": "pegasus-rage-heavy-1-50-kick",
+    "normal-rage-heavy-1-50-kick": {
+      "id": "normal-rage-heavy-1-50-kick",
       "line": "cx",
       "blade": null,
       "ratchet": "1-50",
       "bit": "kick",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "rage",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Rage H 1-50 Kick",
+      "displayName": "Normal Rage H 1-50 Kick",
       "type": "stamina",
       "placements": [
         {
@@ -24121,17 +24105,17 @@
       ],
       "usage": []
     },
-    "hells-flare-heavy-7-60-kick": {
-      "id": "hells-flare-heavy-7-60-kick",
+    "normal-flare-heavy-7-60-kick": {
+      "id": "normal-flare-heavy-7-60-kick",
       "line": "cx",
       "blade": null,
       "ratchet": "7-60",
       "bit": "kick",
-      "lockChip": "hells",
+      "lockChip": "normal",
       "mainBlade": "flare",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Hells Flare H 7-60 Kick",
+      "displayName": "Normal Flare H 7-60 Kick",
       "type": "balance",
       "placements": [
         {
@@ -24492,17 +24476,17 @@
       ],
       "usage": []
     },
-    "bahamut-blitz-heavy-7-60-low-rush": {
-      "id": "bahamut-blitz-heavy-7-60-low-rush",
+    "normal-blitz-heavy-7-60-low-rush": {
+      "id": "normal-blitz-heavy-7-60-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "7-60",
       "bit": "low-rush",
-      "lockChip": "bahamut",
+      "lockChip": "normal",
       "mainBlade": "blitz",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Bahamut Blitz H 7-60 Low Rush",
+      "displayName": "Normal Blitz H 7-60 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -24521,17 +24505,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-9-60-taper": {
-      "id": "pegasus-blast-heavy-9-60-taper",
+    "normal-blast-heavy-9-60-taper": {
+      "id": "normal-blast-heavy-9-60-taper",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "taper",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 9-60 Taper",
+      "displayName": "Normal Blast H 9-60 Taper",
       "type": "attack",
       "placements": [
         {
@@ -24579,17 +24563,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-wheel-6-60-hexa": {
-      "id": "pegasus-blast-wheel-6-60-hexa",
+    "normal-blast-wheel-6-60-hexa": {
+      "id": "normal-blast-wheel-6-60-hexa",
       "line": "cx",
       "blade": null,
       "ratchet": "6-60",
       "bit": "hexa",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "wheel",
       "overBlade": null,
-      "displayName": "Pegasus Blast W 6-60 Hexa",
+      "displayName": "Normal Blast W 6-60 Hexa",
       "type": "attack",
       "placements": [
         {
@@ -24608,17 +24592,17 @@
       ],
       "usage": []
     },
-    "ragna-rage-heavy-9-60-rush": {
-      "id": "ragna-rage-heavy-9-60-rush",
+    "normal-rage-heavy-9-60-rush": {
+      "id": "normal-rage-heavy-9-60-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "rush",
-      "lockChip": "ragna",
+      "lockChip": "normal",
       "mainBlade": "rage",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Ragna Rage H 9-60 Rush",
+      "displayName": "Normal Rage H 9-60 Rush",
       "type": "stamina",
       "placements": [
         {
@@ -25124,17 +25108,17 @@
       ],
       "usage": []
     },
-    "wizard-arc-heavy-9-60-rush": {
-      "id": "wizard-arc-heavy-9-60-rush",
+    "normal-arc-heavy-9-60-rush": {
+      "id": "normal-arc-heavy-9-60-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "rush",
-      "lockChip": "wizard",
+      "lockChip": "normal",
       "mainBlade": "arc",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Wizard Arc H 9-60 Rush",
+      "displayName": "Normal Arc H 9-60 Rush",
       "type": "balance",
       "placements": [
         {
@@ -25514,17 +25498,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-1-60-rush": {
-      "id": "pegasus-blast-heavy-1-60-rush",
+    "normal-blast-heavy-1-60-rush": {
+      "id": "normal-blast-heavy-1-60-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "1-60",
       "bit": "rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 1-60 Rush",
+      "displayName": "Normal Blast H 1-60 Rush",
       "type": "attack",
       "placements": [
         {
@@ -25612,17 +25596,17 @@
       ],
       "usage": []
     },
-    "wizard-arc-heavy-5-60-rush": {
-      "id": "wizard-arc-heavy-5-60-rush",
+    "normal-arc-heavy-5-60-rush": {
+      "id": "normal-arc-heavy-5-60-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "5-60",
       "bit": "rush",
-      "lockChip": "wizard",
+      "lockChip": "normal",
       "mainBlade": "arc",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Wizard Arc H 5-60 Rush",
+      "displayName": "Normal Arc H 5-60 Rush",
       "type": "balance",
       "placements": [
         {
@@ -25873,17 +25857,17 @@
       ],
       "usage": []
     },
-    "sol-eclipse-heavy-9-60-jolt": {
-      "id": "sol-eclipse-heavy-9-60-jolt",
+    "normal-eclipse-heavy-9-60-jolt": {
+      "id": "normal-eclipse-heavy-9-60-jolt",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "jolt",
-      "lockChip": "sol",
+      "lockChip": "normal",
       "mainBlade": "eclipse",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Sol Eclipse H 9-60 Jolt",
+      "displayName": "Normal Eclipse H 9-60 Jolt",
       "type": "balance",
       "placements": [
         {
@@ -25902,17 +25886,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-jaggy-9-60-low-rush": {
-      "id": "pegasus-blast-jaggy-9-60-low-rush",
+    "normal-blast-jaggy-9-60-low-rush": {
+      "id": "normal-blast-jaggy-9-60-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "9-60",
       "bit": "low-rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "jaggy",
       "overBlade": null,
-      "displayName": "Pegasus Blast J 9-60 Low Rush",
+      "displayName": "Normal Blast J 9-60 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -26076,17 +26060,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-3-60-taper": {
-      "id": "pegasus-blast-heavy-3-60-taper",
+    "normal-blast-heavy-3-60-taper": {
+      "id": "normal-blast-heavy-3-60-taper",
       "line": "cx",
       "blade": null,
       "ratchet": "3-60",
       "bit": "taper",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 3-60 Taper",
+      "displayName": "Normal Blast H 3-60 Taper",
       "type": "attack",
       "placements": [
         {
@@ -26250,17 +26234,17 @@
       ],
       "usage": []
     },
-    "pegasus-blast-heavy-5-60-low-rush": {
-      "id": "pegasus-blast-heavy-5-60-low-rush",
+    "normal-blast-heavy-5-60-low-rush": {
+      "id": "normal-blast-heavy-5-60-low-rush",
       "line": "cx",
       "blade": null,
       "ratchet": "5-60",
       "bit": "low-rush",
-      "lockChip": "pegasus",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Pegasus Blast H 5-60 Low Rush",
+      "displayName": "Normal Blast H 5-60 Low Rush",
       "type": "attack",
       "placements": [
         {
@@ -26553,17 +26537,17 @@
       ],
       "usage": []
     },
-    "sol-blast-heavy-3-60-kick": {
-      "id": "sol-blast-heavy-3-60-kick",
+    "normal-blast-heavy-3-60-kick": {
+      "id": "normal-blast-heavy-3-60-kick",
       "line": "cx",
       "blade": null,
       "ratchet": "3-60",
       "bit": "kick",
-      "lockChip": "sol",
+      "lockChip": "normal",
       "mainBlade": "blast",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Sol Blast H 3-60 Kick",
+      "displayName": "Normal Blast H 3-60 Kick",
       "type": "attack",
       "placements": [
         {
@@ -26698,17 +26682,17 @@
       ],
       "usage": []
     },
-    "bahamut-blitz-heavy-3-60-trans-kick": {
-      "id": "bahamut-blitz-heavy-3-60-trans-kick",
+    "normal-blitz-heavy-3-60-trans-kick": {
+      "id": "normal-blitz-heavy-3-60-trans-kick",
       "line": "cx",
       "blade": null,
       "ratchet": "3-60",
       "bit": "trans-kick",
-      "lockChip": "bahamut",
+      "lockChip": "normal",
       "mainBlade": "blitz",
       "assistBlade": "heavy",
       "overBlade": null,
-      "displayName": "Bahamut Blitz H 3-60 Trans Kick",
+      "displayName": "Normal Blitz H 3-60 Trans Kick",
       "type": "attack",
       "placements": [
         {
@@ -27525,7 +27509,7 @@
   ],
   "stats": {
     "events": 96,
-    "combosResolved": 399,
+    "combosResolved": 398,
     "placements": 1539,
     "usageRows": 50,
     "unresolved": 123
