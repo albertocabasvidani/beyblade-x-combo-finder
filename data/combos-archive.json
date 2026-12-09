@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T03:03:28.612Z",
+  "lastUpdated": "2026-12-09T03:03:42.076Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -16498,6 +16498,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-01"
+    },
+    {
+      "id": "pegasus-blast-heavy-6-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "6-60",
+      "bit": "low-rush",
+      "lockChip": "pegasus",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Pegasus Blast H 6-60 Low Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 08, 2025  8:00 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-08"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-09",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-09"
     },
     {
       "id": "pegasus-blast-heavy-6-60-trans-kick",
@@ -33969,6 +34013,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-14"
+    },
+    {
+      "id": "whale-blast-wheel-9-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-rush",
+      "lockChip": "whale",
+      "mainBlade": "blast",
+      "assistBlade": "wheel",
+      "overBlade": null,
+      "displayName": "Whale Blast W 9-60 Low Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 08, 2025  11:32 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-08"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-09",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-09"
     },
     {
       "id": "whale-blast-wheel-9-60-rubber-accel",
