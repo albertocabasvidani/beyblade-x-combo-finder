@@ -330,6 +330,19 @@
           "eventId": "1790114759532",
           "eventName": "InBEYsion Weekly September 21st",
           "date": "2026-09-22",
+          "placement": 1,
+          "topCutSize": 4,
+          "players": 24,
+          "deckScore": "B",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1790114759532"
+        },
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1790114759532",
+          "eventName": "InBEYsion Weekly September 21st",
+          "date": "2026-09-22",
           "placement": 3,
           "topCutSize": 4,
           "players": 24,
@@ -3872,6 +3885,19 @@
         {
           "source": "metabeys",
           "tier": "structured",
+          "eventId": "1790114759532",
+          "eventName": "InBEYsion Weekly September 21st",
+          "date": "2026-09-22",
+          "placement": 1,
+          "topCutSize": 4,
+          "players": 24,
+          "deckScore": "B",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1790114759532"
+        },
+        {
+          "source": "metabeys",
+          "tier": "structured",
           "eventId": "1789790133135",
           "eventName": "NRG Locals (9/17/26)",
           "date": "2026-09-17",
@@ -4132,6 +4158,34 @@
           "lang": "en"
         }
       ]
+    },
+    "hells-scythe-v2-7-70-rush": {
+      "id": "hells-scythe-v2-7-70-rush",
+      "line": "bx",
+      "blade": "hells-scythe-v2",
+      "ratchet": "7-70",
+      "bit": "rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Hells Scythe V2 7-70 Rush",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1796662321814",
+          "eventName": "Banana Games Sunday Prize Bey Tournament",
+          "date": "2026-12-06",
+          "placement": 3,
+          "topCutSize": 4,
+          "players": 26,
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1796662321814"
+        }
+      ],
+      "usage": []
     },
     "suppress-superion-9-60-hexa": {
       "id": "suppress-superion-9-60-hexa",
@@ -4474,6 +4528,19 @@
           "players": 48,
           "lang": "en",
           "url": "https://www.metabeys.com/events/1795556384387"
+        },
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1791944570844",
+          "eventName": "InBeysion Thanksgiving",
+          "date": "2026-10-12",
+          "placement": 1,
+          "topCutSize": 4,
+          "players": 33,
+          "deckScore": "C",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1791944570844"
         },
         {
           "source": "metabeys",
@@ -4894,6 +4961,32 @@
           "deckScore": "B",
           "lang": "en",
           "url": "https://www.metabeys.com/events/1796187891431"
+        },
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1794383047907",
+          "eventName": "InBEYsion Weekly November 9th (Beyblade X)",
+          "date": "2026-11-09",
+          "placement": 4,
+          "topCutSize": 4,
+          "players": 46,
+          "deckScore": "B",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1794383047907"
+        },
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1791944570844",
+          "eventName": "InBeysion Thanksgiving",
+          "date": "2026-10-12",
+          "placement": 3,
+          "topCutSize": 4,
+          "players": 33,
+          "deckScore": "C",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1791944570844"
         },
         {
           "source": "metabeys",
@@ -7623,6 +7716,35 @@
       ],
       "usage": []
     },
+    "hells-scythe-v2-1-50-rush": {
+      "id": "hells-scythe-v2-1-50-rush",
+      "line": "bx",
+      "blade": "hells-scythe-v2",
+      "ratchet": "1-50",
+      "bit": "rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Hells Scythe V2 1-50 Rush",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1795806246143",
+          "eventName": "NRG League Week 14",
+          "date": "2026-11-26",
+          "placement": 4,
+          "topCutSize": 4,
+          "players": 36,
+          "deckScore": "C",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1795806246143"
+        }
+      ],
+      "usage": []
+    },
     "aero-pegasus-1-70-hexa": {
       "id": "aero-pegasus-1-70-hexa",
       "line": "bx",
@@ -8378,6 +8500,35 @@
           "lang": "en"
         }
       ]
+    },
+    "knight-shield-v2-9-60-wall-wedge": {
+      "id": "knight-shield-v2-9-60-wall-wedge",
+      "line": "bx",
+      "blade": "knight-shield-v2",
+      "ratchet": "9-60",
+      "bit": "wall-wedge",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Knight Shield V2 9-60 Wall Wedge",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1795556382643",
+          "eventName": "InBEYsion Weekly November 23rd",
+          "date": "2026-11-23",
+          "placement": 2,
+          "topCutSize": 4,
+          "players": 41,
+          "deckScore": "B",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1795556382643"
+        }
+      ],
+      "usage": []
     },
     "shark-scale-5-60-low-rush": {
       "id": "shark-scale-5-60-low-rush",
@@ -9268,6 +9419,19 @@
         {
           "source": "metabeys",
           "tier": "structured",
+          "eventId": "1790114757797",
+          "eventName": "The InBEYsion: MaltLiquor's Birthday Bash",
+          "date": "2026-09-20",
+          "placement": 3,
+          "topCutSize": 4,
+          "players": 95,
+          "deckScore": "B",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1790114757797"
+        },
+        {
+          "source": "metabeys",
+          "tier": "structured",
           "eventId": "1789513399657",
           "eventName": "InBEYsion Weekly September 14th",
           "date": "2026-09-14",
@@ -9600,6 +9764,35 @@
           "deckScore": "B",
           "lang": "en",
           "url": "https://www.metabeys.com/events/1781464572675"
+        }
+      ],
+      "usage": []
+    },
+    "knight-shield-v2-9-60-free-ball": {
+      "id": "knight-shield-v2-9-60-free-ball",
+      "line": "bx",
+      "blade": "knight-shield-v2",
+      "ratchet": "9-60",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Knight Shield V2 9-60 Free Ball",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "metabeys",
+          "tier": "structured",
+          "eventId": "1793741383848",
+          "eventName": "InBEYsion Weekly November 2nd (Beyblade X)",
+          "date": "2026-11-02",
+          "placement": 3,
+          "topCutSize": 4,
+          "players": 56,
+          "deckScore": "B",
+          "lang": "en",
+          "url": "https://www.metabeys.com/events/1793741383848"
         }
       ],
       "usage": []
@@ -26730,11 +26923,6 @@
       "ctx": "1796662321814 3°"
     },
     {
-      "line": "Hells Scythe V2 / 7-70 / Rush",
-      "reason": "nome parte non risolto",
-      "ctx": "1796662321814 3°"
-    },
-    {
       "line": "Supress Superion / 1-70 / Kick",
       "reason": "nome parte non risolto",
       "ctx": "1796662326455 1°"
@@ -26775,16 +26963,6 @@
       "ctx": "1795806246143 2°"
     },
     {
-      "line": "Hells Scythe V2 / 1-50 / Rush",
-      "reason": "nome parte non risolto",
-      "ctx": "1795806246143 4°"
-    },
-    {
-      "line": "Knight Shield V2 / 9-60 / Wall Wedge",
-      "reason": "nome parte non risolto",
-      "ctx": "1795556382643 2°"
-    },
-    {
       "line": "Glory Valkyrke / / Rush",
       "reason": "segmento vuoto (incompleto)",
       "ctx": "1795556384387 1°"
@@ -26798,11 +26976,6 @@
       "line": "Glory Valkyrie / - / Kick",
       "reason": "nome parte non risolto",
       "ctx": "1794383047907 1°"
-    },
-    {
-      "line": "SharkScale / 3-60 / Rush",
-      "reason": "nome parte non risolto",
-      "ctx": "1794383047907 4°"
     },
     {
       "line": "Glory Valkyrie / - / Kick",
@@ -26823,11 +26996,6 @@
       "line": "Glory Valkyrie / - / Rush",
       "reason": "nome parte non risolto",
       "ctx": "1793741383848 2°"
-    },
-    {
-      "line": "Knight Shield V2 / 9-60 / Free Ball",
-      "reason": "nome parte non risolto",
-      "ctx": "1793741383848 3°"
     },
     {
       "line": "Hells Nether / - / Kick",
@@ -26860,19 +27028,9 @@
       "ctx": "1791944570844 1°"
     },
     {
-      "line": "WizardRod / 1-60 / Free Ball",
-      "reason": "nome parte non risolto",
-      "ctx": "1791944570844 1°"
-    },
-    {
       "line": "Hells Nether / - / Level",
       "reason": "nome parte non risolto",
       "ctx": "1791944570844 2°"
-    },
-    {
-      "line": "SharkScale / 3-60 / Rush",
-      "reason": "nome parte non risolto",
-      "ctx": "1791944570844 3°"
     },
     {
       "line": "/ /",
@@ -26920,16 +27078,6 @@
       "ctx": "1790212059347 4°"
     },
     {
-      "line": "WizardRod / 1-60 / Hexa",
-      "reason": "nome parte non risolto",
-      "ctx": "1790114759532 1°"
-    },
-    {
-      "line": "SharkScale / 3-60 / Narrow",
-      "reason": "nome parte non risolto",
-      "ctx": "1790114759532 1°"
-    },
-    {
       "line": "Glory Valkyrie / / Rush",
       "reason": "segmento vuoto (incompleto)",
       "ctx": "1790114759532 2°"
@@ -26963,11 +27111,6 @@
       "line": "Glory Valkyrie / / Kick",
       "reason": "segmento vuoto (incompleto)",
       "ctx": "1790114757797 2°"
-    },
-    {
-      "line": "SharkScale / 3-60 / Free Ball",
-      "reason": "nome parte non risolto",
-      "ctx": "1790114757797 3°"
     },
     {
       "line": "Hells Nether / - / Rush",
@@ -27382,9 +27525,9 @@
   ],
   "stats": {
     "events": 96,
-    "combosResolved": 395,
-    "placements": 1529,
+    "combosResolved": 399,
+    "placements": 1539,
     "usageRows": 50,
-    "unresolved": 133
+    "unresolved": 123
   }
 }

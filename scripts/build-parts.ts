@@ -38,6 +38,7 @@ interface MasterPart {
   firstReleaseSet?: string;
   integratedRatchet?: boolean;
   metal?: boolean;
+  generic?: boolean;
   stats?: Stats;
   statsAlt?: StatsAlt;
   source?: { page?: string; url?: string; revid?: number };
@@ -119,6 +120,8 @@ function deriveParts(master: Master) {
     name: p.names.tt,
     ...withWestern(p.names),
     line: 'cx',
+    ...(p.metal ? { metal: true } : {}),      // lock chip di metallo (oggi Valkyrie ed Emperor): pesa di più
+    ...(p.generic ? { generic: true } : {}),  // "Normal": un qualsiasi lock chip non di metallo, non un prodotto
     ...withImage(p),
   }));
 
@@ -256,6 +259,18 @@ function main() {
     `${newParts.mainBlades.length} main blade, ${newParts.assistBlades.length} assist blade, ` +
     `${newParts.overBlades.length} over blade, ${newParts.ratchets.length} ratchet, ${newParts.bits.length} bit. Guardrail combos OK.`
   );
+
+  // Ogni bit deve avere la sua sigla: le fonti scrivono i bit soprattutto così ("3-60LR", "WHM-65MT").
+  const bitSenzaSigla = newParts.bits.filter((b: any) => !b.shortName).map((b: any) => b.id);
+  if (bitSenzaSigla.length > 0) {
+    console.warn(`\n⚠️  ${bitSenzaSigla.length} bit senza sigla (shortName) nel master: le righe che li scrivono in sigla restano non risolte. La sigla si legge nel nome ufficiale di un prodotto che li contiene:`);
+    console.warn('  ' + bitSenzaSigla.join(', '));
+  }
+  const assistSenzaSigla = newParts.assistBlades.filter((a: any) => !a.shortName).map((a: any) => a.id);
+  if (assistSenzaSigla.length > 0) {
+    console.warn(`\n⚠️  ${assistSenzaSigla.length} assist blade senza sigla (shortName) nel master: nel nome delle combo CX resta vuoto. Sigla dal nome ufficiale di un prodotto (data/cx-sigle.json):`);
+    console.warn('  ' + assistSenzaSigla.join(', '));
+  }
 
   if (productsDangling.length > 0) {
     console.warn(`\n⚠️  ${productsDangling.length} parti referenziate da products.json NON sono ancora nel master (da completare con /scrape-parts-master):`);

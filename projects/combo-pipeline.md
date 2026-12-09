@@ -47,8 +47,16 @@ Scheduled Task propri ma di **job del dispatcher generale** della macchina
 
 ## Changelog
 
+- 09/12/2026 — **Riconoscimento più flessibile dei nomi delle parti, su indicazione dell'utente.**
+  - **Nomi invertiti e senza spazio:** un blade di due parole si riconosce anche con le parole in ordine inverso («BisonValor» = Valor Bison, «HorusShatter» = Shatter Horus), in WBO e MetaBeys (`scripts/lib/nomi-parti.ts`). Un ordine inverso che porterebbe a due blade diversi non entra.
+  - **Ratchet di metallo:** il parser WBO accetta `M-65` e `M-85` come ratchet («HeavensRing M-85FB», «PhoenixForce WHM-65MT»).
+  - **Sigle:** aggiunte quelle dei bit Metal Taper (MT) e Low Cyclone (LC) e dell'assist Quell (Q), lette nei nomi ufficiali dei prodotti; ora ogni bit e ogni assist ha la sua, e `build:parts` avvisa se ne manca una.
+  - **Lock chip «Normal»:** non è un prodotto. Nelle fonti torneo indica un qualsiasi lock chip non di metallo; nel master è un lock chip `generic`, e Valkyrie ed Emperor portano `metal: true`.
+  - **Versioni 2.0 come blade nuovi:** KnightShield V2 e WizardArrow V2 (BX-53 All In One Set) indicate dall'utente; HellsScythe V2 (CX-20) e DranSword V2 (BX-00) aggiunte da me perché il wiki le documenta allo stesso modo, con stat proprie.
+  - **Valor Bison** segnato come blade a ratchet integrato (prodotto «Valor Bison FB», senza ratchet).
+  - **Effetto misurato (09/12):** WBO piazzamenti 18.206 → 18.435, combo 3.641 → 3.777, ledger delle non risolte 141 → 27 voci (restano refusi e righe incomplete del vecchio thread); MetaBeys 395 → 399 combo, non risolte 133 → 123. Le 111 righe del ledger che ora risolvono sono state lette una per una: nessun abbinamento sbagliato.
 - 09/12/2026 — **Sigle CX over+assist risolte con una tabella ricavata dai nomi ufficiali.**
-  - **Sintomo:** le CX scritte in sigla («EmperorDelta PH3-60LR» = Peak + Heavy) restavano non risolte: `parts-master.json` non ha `shortName` per gli over né per gli assist Erase, Knuckle, Odd, Quell, Vertical. Il sito WBO nuovo scrive tutte le CX così.
+  - **Sintomo:** le CX scritte in sigla («EmperorDelta PH3-60LR» = Peak + Heavy) restavano non risolte: `parts-master.json` non ha `shortName` per gli over ~~né per gli assist Erase, Knuckle, Odd, Quell, Vertical~~ (riletto il 09/12: dei cinque mancava solo Quell, aggiunta «Q» nel giro successivo). Il sito WBO nuovo scrive tutte le CX così.
   - **Rimedio:** `scripts/build-cx-sigle.ts` legge da `data/products-wiki.json` il nome ufficiale di ogni bey CX e le sue parti («UnicornDelta PO3-60GU» → overBlade peak, assistBlade odd), e scrive `data/cx-sigle.json`: 8 over (B F G I O P T W) e 19 assist, ricavati da 35 bey; esce 1 se una lettera porta a due parti diverse. `cx-resolve.ts` usa la tabella per le lettere che lo `shortName` non copre e per i token di due maiuscole; se una lettera contraddice uno `shortName` si ferma. Si rigenera con `build:products-wiki` (che ora la ricostruisce in coda) o `build:cx-sigle`.
   - **Effetto misurato (09/12, `parse:wbo`):** piazzamenti 18.146 → 18.206, combo 3.599 → 3.641, ledger 189 → 141 voci; righe-combo del sito non risolte 219 → 174 su 2.708. MetaBeys invariato. Le 174 restanti non sono sigle: 69 col lock chip «Normal» (non in `parts-master`), 67 «(Version 2.0)» di KnightShield e WizardArrow, 25 «BisonValor» (blade non in catalogo), 6 col bit «MT», 7 altre.
 - 09/12/2026 — **WBO: i risultati si leggono dalle pagine evento del sito nuovo.**

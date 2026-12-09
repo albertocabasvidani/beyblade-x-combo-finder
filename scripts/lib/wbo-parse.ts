@@ -14,6 +14,7 @@ import { join } from 'path';
 import type { PlacementEvidence, UsageEvidence, BladeType } from '../../src/lib/types';
 import { isFresh } from './freshness';
 import { buildCxResolver, resolveCxBladePart, cxComboId, cxDisplayName, type CxResolver } from './cx-resolve';
+import { aggiungiInvertiti } from './nomi-parti';
 
 const ROOT = join(import.meta.dirname, '..', '..');
 const partsPath = join(ROOT, 'data', 'parts.json');
@@ -29,7 +30,8 @@ export const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/\s
  */
 export const squash = (s: string) => norm(s).replace(/[\s-]+/g, '');
 
-const RATCHET_RE = /\d-\d{2}/;        // tokenizzazione combo + guard "landmine"
+// Ratchet: cifra-trattino-due cifre, oppure M-NN per i ratchet di metallo (M-65, M-85).
+const RATCHET_RE = /(?:\d|M)-\d{2}/;        // tokenizzazione combo + guard "landmine"
 const STAGE_RE = /\s*\([^)]*\)\s*$/;  // " (First Stage & Final Stage)", " (Both Stages)", ...
 
 // ---- Resolver -------------------------------------------------------------
@@ -65,7 +67,7 @@ export function buildResolver(partsArg?: any): Resolver {
   // "Spear Scorpio 0-70Z"); addKey li scarterebbe per la guard sul ratchet, e la forma nuda
   // ("Rock Golem") non verrebbe mai indicizzata. Qui strippiamo il suffisso ratchet+resto e
   // indicizziamo anche il nome nudo, così le forme Western invertite risolvono.
-  const stripRatchetSuffix = (s: string) => s.replace(/\s*\d-\d{2}.*$/, '').trim();
+  const stripRatchetSuffix = (s: string) => s.replace(/\s*(?:\d|M)-\d{2}.*$/, '').trim();
   const addBlade = (key: string | undefined, v: BladeRef) => {
     if (!key) return;
     addKey(blade, key, v);
@@ -78,6 +80,12 @@ export function buildResolver(partsArg?: any): Resolver {
     addBlade(b.nameWestern, v);
     for (const a of b.aliases ?? []) addBlade(a, v);
   }
+  // Ordine inverso delle due parole del nome ("BisonValor" per "Valor Bison"), dopo le chiavi dirette.
+  aggiungiInvertiti(blade, (parts.blades ?? []).map((b: any) => ({
+    nomi: [b.name, b.nameWestern, b.nameWestern && stripRatchetSuffix(b.nameWestern),
+      ...(b.aliases ?? []).flatMap((a: string) => [a, stripRatchetSuffix(a)])],
+    valore: blade.get(squash(b.name))!,
+  })).filter((x: any) => x.valore), (s) => { const k = squash(s); return RATCHET_RE.test(k) ? '' : k; });
   for (const b of parts.bits ?? []) {
     const v: BitRef = { id: b.id, name: b.name, ...(b.integratedRatchet ? { integratedRatchet: true } : {}) };
     addKey(bit, b.name, v);

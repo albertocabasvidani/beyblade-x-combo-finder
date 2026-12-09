@@ -230,6 +230,13 @@ assist come sigla/nome, eventuale over-blade gluato all'assist) le scompone `scr
 Hasbro, es. "Courage"=Brave), **conservativo** (risolve solo su assegnazione univoca; ambiguo → ledger,
 niente combo inventate). Hardening BX: i nomi Western che inglobano ratchet+bit ("Rock Golem 1-60UN")
 vengono indicizzati anche nudi; prefisso-username ("Beezo PhoenixWing") strippato se la coda risolve.
+I nomi di blade di due parole si riconoscono anche **in ordine inverso e senza spazio** ("BisonValor" =
+Valor Bison, ordine Takara Tomy contro Hasbro: `scripts/lib/nomi-parti.ts`, usato da WBO e MetaBeys;
+un ordine inverso che porterebbe a due blade diversi non entra). Ratchet anche **M-65/M-85** (di
+metallo). Lock chip **«Normal»** (`generic` nel master): non è un prodotto, nelle fonti torneo indica un
+qualsiasi lock chip **non di metallo**; quelli di metallo hanno `metal: true` (oggi Valkyrie ed Emperor).
+Le **versioni 2.0** (KnightShield, WizardArrow, HellsScythe, DranSword) sono blade a sé (`*-v2`), con
+gli alias «(Version 2.0)». Ogni bit e ogni assist deve avere la sigla: `build:parts` avvisa se manca.
 Recupero misurato: ~87% delle righe prima `unresolved`. Le CX entrano nello scoring come le BX (id-set
 `lockChip-[overBlade]-mainBlade-assistBlade-ratchet-bit`). `cx-resolve.ts` è **condiviso con
 `parse:metabeys`**, che risolve le CX a 4 segmenti (`core / assist / ratchet / bit`) componendo

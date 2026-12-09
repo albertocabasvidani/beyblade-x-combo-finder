@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05",
+  "version": "2026-12-09",
   "blades": [
     {
       "id": "aero-pegasus",
@@ -380,6 +380,23 @@
       "image": "dran-sword.png"
     },
     {
+      "id": "dran-sword-v2",
+      "name": "Dran Sword V2",
+      "aliases": [
+        "DranSword (Version 2.0)",
+        "DranSword Version 2.0",
+        "DranSword 2.0"
+      ],
+      "type": "attack",
+      "line": "bx",
+      "releaseSet": "BX-00",
+      "stats": {
+        "atk": 60,
+        "def": 27,
+        "sta": 23
+      }
+    },
+    {
       "id": "dranzer-spiral",
       "name": "Dranzer Spiral",
       "nameWestern": "Dranzer Spiral",
@@ -614,6 +631,23 @@
       "image": "hells-scythe.png"
     },
     {
+      "id": "hells-scythe-v2",
+      "name": "Hells Scythe V2",
+      "aliases": [
+        "HellsScythe (Version 2.0)",
+        "HellsScythe Version 2.0",
+        "HellsScythe 2.0"
+      ],
+      "type": "balance",
+      "line": "bx",
+      "releaseSet": "CX-20",
+      "stats": {
+        "atk": 33,
+        "def": 38,
+        "sta": 39
+      }
+    },
+    {
       "id": "hellsnether",
       "name": "HellsNether",
       "nameWestern": "Nether Incendio",
@@ -743,6 +777,23 @@
         "sta": 25
       },
       "image": "knight-shield.png"
+    },
+    {
+      "id": "knight-shield-v2",
+      "name": "Knight Shield V2",
+      "aliases": [
+        "KnightShield (Version 2.0)",
+        "KnightShield Version 2.0",
+        "KnightShield 2.0"
+      ],
+      "type": "defense",
+      "line": "bx",
+      "releaseSet": "BX-53",
+      "stats": {
+        "atk": 22,
+        "def": 60,
+        "sta": 28
+      }
     },
     {
       "id": "kong-yell",
@@ -1679,6 +1730,7 @@
       "name": "Valor Bison",
       "type": "stamina",
       "line": "ux",
+      "integratedRatchet": true,
       "releaseSet": "G3497",
       "stats": {
         "atk": 36,
@@ -1822,6 +1874,23 @@
       "image": "wizard-arrow.png"
     },
     {
+      "id": "wizard-arrow-v2",
+      "name": "Wizard Arrow V2",
+      "aliases": [
+        "WizardArrow (Version 2.0)",
+        "WizardArrow Version 2.0",
+        "WizardArrow 2.0"
+      ],
+      "type": "stamina",
+      "line": "bx",
+      "releaseSet": "BX-53",
+      "stats": {
+        "atk": 17,
+        "def": 33,
+        "sta": 60
+      }
+    },
+    {
       "id": "wizard-rod",
       "name": "Wizard Rod",
       "nameWestern": "Wand Wizard",
@@ -1922,6 +1991,7 @@
       "id": "emperor",
       "name": "Emperor",
       "line": "cx",
+      "metal": true,
       "image": "emperor.png"
     },
     {
@@ -1988,6 +2058,12 @@
       "line": "cx"
     },
     {
+      "id": "normal",
+      "name": "Normal",
+      "line": "cx",
+      "generic": true
+    },
+    {
       "id": "pegasus",
       "name": "Pegasus",
       "line": "cx",
@@ -2047,6 +2123,7 @@
       "id": "valkyrie",
       "name": "Valkyrie",
       "line": "cx",
+      "metal": true,
       "image": "valkyrie.png"
     },
     {
@@ -2432,8 +2509,8 @@
     },
     {
       "id": "quell",
-      "name": "Quell",
-      "shortName": "",
+      "name": "Q (Quell)",
+      "shortName": "Q",
       "line": "cx",
       "image": "quell.png"
     },
@@ -3364,6 +3441,7 @@
     {
       "id": "low-cyclone",
       "name": "Low Cyclone",
+      "shortName": "LC",
       "stats": {
         "atk": 45,
         "def": 5,
@@ -3483,6 +3561,7 @@
       "id": "metal-taper",
       "name": "Metal Taper",
       "type": "balance",
+      "shortName": "MT",
       "aliases": [
         "Metaru Tēpā"
       ],

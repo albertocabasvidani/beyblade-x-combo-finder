@@ -31,7 +31,7 @@ function loadSigle(): CxSigle | null {
   return existsSync(SIGLE_PATH) ? JSON.parse(readFileSync(SIGLE_PATH, 'utf8')) : null;
 }
 
-const RATCHET_RE = /\d-\d{2}/;
+const RATCHET_RE = /(?:\d|M)-\d{2}/;
 const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/\s+/g, ' ').trim();
 const squash = (s: string) => norm(s).replace(/[\s-]+/g, '');
 

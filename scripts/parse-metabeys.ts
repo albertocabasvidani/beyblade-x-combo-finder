@@ -16,6 +16,7 @@ import { join } from 'path';
 import type { PlacementEvidence, UsageEvidence, BladeType } from '../src/lib/types';
 import { isFresh, parseLongDate } from './lib/freshness';
 import { buildCxResolver, resolveCxBladePart, cxComboId, cxDisplayName, type CxResolver } from './lib/cx-resolve';
+import { aggiungiInvertiti } from './lib/nomi-parti';
 
 const ROOT = join(import.meta.dirname, '..');
 const DATA = join(ROOT, 'data');
@@ -24,6 +25,8 @@ const partsPath = join(DATA, 'parts.json');
 const outPath = join(DATA, 'metabeys-evidence.json');
 
 const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/\s+/g, ' ').trim();
+// Chiave dei blade senza spazi: "KnightShield" e "Knight Shield" sono lo stesso nome.
+const bladeKey = (s: string) => norm(s).replace(/\s+/g, '');
 
 interface Resolver {
   blade: Map<string, { id: string; name: string; type: BladeType }>;
@@ -37,17 +40,22 @@ function buildResolver(): Resolver {
   const blade = new Map<string, { id: string; name: string; type: BladeType }>();
   for (const b of parts.blades) {
     const v = { id: b.id, name: b.name, type: b.type as BladeType };
-    blade.set(norm(b.name), v);
-    if (b.nameWestern) blade.set(norm(b.nameWestern), v);
+    blade.set(bladeKey(b.name), v);
+    if (b.nameWestern) blade.set(bladeKey(b.nameWestern), v);
   }
   // Alias (community/hasbro/native/romaji) in seconda passata: non clobberano mai name/nameWestern.
   for (const b of parts.blades) {
     const v = { id: b.id, name: b.name, type: b.type as BladeType };
     for (const a of b.aliases ?? []) {
-      const k = norm(a);
+      const k = bladeKey(a);
       if (k && !blade.has(k)) blade.set(k, v);
     }
   }
+  // Ordine inverso delle due parole del nome ("Bison Valor" per "Valor Bison"), dopo le chiavi dirette.
+  aggiungiInvertiti(blade, parts.blades.map((b: any) => ({
+    nomi: [b.name, b.nameWestern, ...(b.aliases ?? [])],
+    valore: blade.get(bladeKey(b.name))!,
+  })).filter((x: any) => x.valore), bladeKey);
   const bit = new Map<string, { id: string; name: string }>();
   for (const b of parts.bits) bit.set(norm(b.name), { id: b.id, name: b.name });
   const ratchet = new Set<string>(parts.ratchets.map((r: any) => r.id));
@@ -66,7 +74,7 @@ const combos = new Map<string, ComboAcc>();
 const unresolved: { line: string; reason: string; ctx?: string }[] = [];
 
 function ensure(r: Resolver, bladeName: string, ratchet: string, bitName: string): ComboAcc | null {
-  const b = r.blade.get(norm(bladeName));
+  const b = r.blade.get(bladeKey(bladeName));
   const bit = r.bit.get(norm(bitName));
   if (!b) { return null; }
   if (!r.ratchet.has(ratchet)) { return null; }

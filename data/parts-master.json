@@ -1118,6 +1118,48 @@
       }
     },
     {
+      "id": "dran-sword-v2",
+      "category": "blade",
+      "line": "bx",
+      "type": "attack",
+      "names": {
+        "tt": "Dran Sword V2",
+        "hasbro": null
+      },
+      "aliases": [
+        {
+          "value": "DranSword (Version 2.0)",
+          "lang": "en",
+          "kind": "community"
+        },
+        {
+          "value": "DranSword Version 2.0",
+          "lang": "en",
+          "kind": "community"
+        },
+        {
+          "value": "DranSword 2.0",
+          "lang": "en",
+          "kind": "community"
+        }
+      ],
+      "firstReleaseSet": "BX-00",
+      "products": [
+        "BX-00"
+      ],
+      "source": {
+        "page": "Blade - DranSword",
+        "url": "https://beyblade.fandom.com/wiki/Blade_-_DranSword"
+      },
+      "status": "verified",
+      "lastVerified": "2026-12-09",
+      "stats": {
+        "atk": 60,
+        "def": 27,
+        "sta": 23
+      }
+    },
+    {
       "id": "dranzer-spiral",
       "category": "blade",
       "line": "bx",
@@ -1800,6 +1842,48 @@
       }
     },
     {
+      "id": "hells-scythe-v2",
+      "category": "blade",
+      "line": "bx",
+      "type": "balance",
+      "names": {
+        "tt": "Hells Scythe V2",
+        "hasbro": null
+      },
+      "aliases": [
+        {
+          "value": "HellsScythe (Version 2.0)",
+          "lang": "en",
+          "kind": "community"
+        },
+        {
+          "value": "HellsScythe Version 2.0",
+          "lang": "en",
+          "kind": "community"
+        },
+        {
+          "value": "HellsScythe 2.0",
+          "lang": "en",
+          "kind": "community"
+        }
+      ],
+      "firstReleaseSet": "CX-20",
+      "products": [
+        "CX-20"
+      ],
+      "source": {
+        "page": "Blade - HellsScythe",
+        "url": "https://beyblade.fandom.com/wiki/Blade_-_HellsScythe"
+      },
+      "status": "verified",
+      "lastVerified": "2026-12-09",
+      "stats": {
+        "atk": 33,
+        "def": 38,
+        "sta": 39
+      }
+    },
+    {
       "id": "hellsnether",
       "category": "blade",
       "line": "ux",
@@ -2200,6 +2284,48 @@
         "file": "knight-shield.png",
         "wikiFile": "BladeKnightShield.png",
         "fetchedAt": "2026-08-19"
+      }
+    },
+    {
+      "id": "knight-shield-v2",
+      "category": "blade",
+      "line": "bx",
+      "type": "defense",
+      "names": {
+        "tt": "Knight Shield V2",
+        "hasbro": null
+      },
+      "aliases": [
+        {
+          "value": "KnightShield (Version 2.0)",
+          "lang": "en",
+          "kind": "community"
+        },
+        {
+          "value": "KnightShield Version 2.0",
+          "lang": "en",
+          "kind": "community"
+        },
+        {
+          "value": "KnightShield 2.0",
+          "lang": "en",
+          "kind": "community"
+        }
+      ],
+      "firstReleaseSet": "BX-53",
+      "products": [
+        "BX-53"
+      ],
+      "source": {
+        "page": "Blade - KnightShield",
+        "url": "https://beyblade.fandom.com/wiki/Blade_-_KnightShield"
+      },
+      "status": "verified",
+      "lastVerified": "2026-12-09",
+      "stats": {
+        "atk": 22,
+        "def": 60,
+        "sta": 28
       }
     },
     {
@@ -4957,7 +5083,8 @@
         "atk": 36,
         "def": 58,
         "sta": 36
-      }
+      },
+      "integratedRatchet": true
     },
     {
       "id": "vanish-lucifer",
@@ -5364,6 +5491,48 @@
         "file": "wizard-arrow.png",
         "wikiFile": "BladeWizardArrow.png",
         "fetchedAt": "2026-08-19"
+      }
+    },
+    {
+      "id": "wizard-arrow-v2",
+      "category": "blade",
+      "line": "bx",
+      "type": "stamina",
+      "names": {
+        "tt": "Wizard Arrow V2",
+        "hasbro": null
+      },
+      "aliases": [
+        {
+          "value": "WizardArrow (Version 2.0)",
+          "lang": "en",
+          "kind": "community"
+        },
+        {
+          "value": "WizardArrow Version 2.0",
+          "lang": "en",
+          "kind": "community"
+        },
+        {
+          "value": "WizardArrow 2.0",
+          "lang": "en",
+          "kind": "community"
+        }
+      ],
+      "firstReleaseSet": "BX-53",
+      "products": [
+        "BX-53"
+      ],
+      "source": {
+        "page": "Blade - WizardArrow",
+        "url": "https://beyblade.fandom.com/wiki/Blade_-_WizardArrow"
+      },
+      "status": "verified",
+      "lastVerified": "2026-12-09",
+      "stats": {
+        "atk": 17,
+        "def": 33,
+        "sta": 60
       }
     },
     {
@@ -5840,7 +6009,8 @@
         "file": "emperor.png",
         "wikiFile": "LockChipEmperor.png",
         "fetchedAt": "2026-08-19"
-      }
+      },
+      "metal": true
     },
     {
       "id": "enlil",
@@ -6193,6 +6363,20 @@
       },
       "lastVerified": "2026-09-10",
       "status": "verified"
+    },
+    {
+      "id": "normal",
+      "category": "lockChip",
+      "line": "cx",
+      "names": {
+        "tt": "Normal",
+        "hasbro": null
+      },
+      "aliases": [],
+      "generic": true,
+      "note": "Non è un prodotto: nelle fonti torneo (WBO) indica un qualsiasi lock chip non di metallo.",
+      "status": "verified",
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "pegasus",
@@ -6586,7 +6770,8 @@
         "file": "valkyrie.png",
         "wikiFile": "LockChipValkyrie.png",
         "fetchedAt": "2026-08-19"
-      }
+      },
+      "metal": true
     },
     {
       "id": "whale",
@@ -8336,7 +8521,8 @@
         "file": "quell.png",
         "wikiFile": "AssistBladeQuell.png",
         "fetchedAt": "2026-08-19"
-      }
+      },
+      "shortName": "Q"
     },
     {
       "id": "round",
@@ -12270,7 +12456,8 @@
         "atk": 45,
         "def": 5,
         "sta": 5
-      }
+      },
+      "shortName": "LC"
     },
     {
       "id": "low-flat",
@@ -12665,7 +12852,8 @@
         "atk": 40,
         "def": 22,
         "sta": 18
-      }
+      },
+      "shortName": "MT"
     },
     {
       "id": "narrow",
