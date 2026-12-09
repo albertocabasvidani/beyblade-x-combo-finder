@@ -500,17 +500,44 @@ export function assembleEvidence(
   sourceUrl: string,
   corrections?: Record<string, string>,
 ): WboEvidence {
+  return assembleNormEvents(threadToNormEvents(events, fetchedAt, sourceUrl), r, corrections);
+}
+
+/**
+ * Evento gia' normalizzato: data, giocatori, stadio, id e url decisi dalla fonte. Il thread li ricava
+ * dal testo dell'header (threadToNormEvents); le pagine evento del sito nuovo li hanno strutturati
+ * (wbo-site-parse.ts). Da qui in poi le due fonti seguono la stessa strada.
+ */
+export interface NormEvent {
+  eventId: string; eventName: string; date: string;
+  players?: number; stadium?: 'xtreme' | 'infinity'; url: string;
+  placements: SegPlacement[];
+}
+
+export function threadToNormEvents(events: SegEvent[], fetchedAt: string, sourceUrl: string): NormEvent[] {
+  return events.map((ev) => {
+    const date = parseDate(ev.headerRaw, fetchedAt);
+    const eventId = parseEventId(ev.headerRaw, ev.eventName || 'wbo-event', date);
+    return {
+      eventId, eventName: ev.eventName || eventId, date,
+      players: parsePlayers(ev.headerRaw), stadium: parseStadium(ev.headerRaw),
+      url: sourceUrl, placements: ev.placements,
+    };
+  });
+}
+
+export function assembleNormEvents(
+  events: NormEvent[],
+  r: Resolver,
+  corrections?: Record<string, string>,
+): WboEvidence {
   const combos = new Map<string, ComboAcc>();
   const unresolved: UnresolvedItem[] = [];
   const placementKeys = new Set<string>();
   let eventsWithPodium = 0;
 
   for (const ev of events) {
-    const date = parseDate(ev.headerRaw, fetchedAt);
-    const players = parsePlayers(ev.headerRaw);
-    const stadium = parseStadium(ev.headerRaw);
-    const eventId = parseEventId(ev.headerRaw, ev.eventName || 'wbo-event', date);
-    const eventName = ev.eventName || eventId;
+    const { date, players, stadium, eventId, eventName } = ev;
 
     // Cutoff condiviso: scarta l'intero evento se più vecchio di 12 mesi (tutti i suoi placement
     // condividono la stessa data). Il backfill storico paginerà oltre, ma l'evidenza si ferma qui.
@@ -549,7 +576,7 @@ export function assembleEvidence(
         placementKeys.add(key);
         acc.placements.push({
           source: SOURCE_ID, tier: 'structured', eventId, eventName, date,
-          placement: p.rank, players, stadium, lang: 'en', url: sourceUrl,
+          placement: p.rank, players, stadium, lang: 'en', url: ev.url,
         });
       }
     }

@@ -2,7 +2,7 @@
  * scrape-arca.ts — Raccoglie i post del canale Beyblade di arca.live (forum coreano pubblico).
  *
  * Riempie il buco di copertura della scena KR (vedi audit 16/06/2026). Stesso pattern di
- * scrape-reddit / fetch-wbo: Playwright col Chrome di sistema e profilo persistente, headless di
+ * scrape-reddit / fetch-wbo-eventi: Playwright col Chrome di sistema e profilo persistente, headless di
  * default con fallback headed (ARCA_HEADED=1) se Cloudflare blocca. NON distruttivo: su
  * blocco/errore/0 risultati preserva la cache; i post nuovi si uniscono per id.
  *

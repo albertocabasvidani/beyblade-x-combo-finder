@@ -13,7 +13,8 @@ derivazione. Solo Beyblade X.
 
 - `npm run collect:sources` ha già prodotto le cache grezze: `data/reddit-cache.json`,
   `data/youtube-cache.json`, `data/youtube-transcripts.json`, `data/sheets-cache.json`,
-  `data/metabeys-cache.json` (eventi + leaderboard), `data/wbo-cache.json` (thread).
+  `data/metabeys-cache.json` (eventi + leaderboard), `data/wbo-cache.json` (thread, archivio fino al 25/10/2026) e
+  `data/wbo-events-cache.json` (pagine evento del sito nuovo, dal 26/10/2026).
 - `data/parts-master.json` è il dizionario nomi multilingua (names.tt/hasbro/ja/romaji + aliases).
 
 ## Flusso
@@ -38,7 +39,7 @@ derivazione. Solo Beyblade X.
      a mano/IA solo la lista `unresolved`, ormai ridotta (typo, righe incomplete, core senza lockChip):
      se è un alias mancante aggiungilo al master ed esegui `build:parts`. **NON aggiungere a mano le CX**
      che il parser già risolve né ri-estrarre ciò che ha già risolto.
-   - WBO (`wbo-cache.json`): esegui `npm run parse:wbo` (parser DETERMINISTICO: segmentazione del
+   - WBO (`wbo-cache.json` + `wbo-events-cache.json`): esegui `npm run parse:wbo` (parser DETERMINISTICO: segmentazione del
      thread + risoluzione **BX e CX**) che scrive i placements in `data/wbo-evidence.json` e aggiorna
      il **ledger** `data/wbo-unresolved.json` (idempotente). Il parser ora risolve da solo la grande
      maggioranza delle CX (~87%): **NON aggiungere a mano le CX** — lo fa `score:combos`. L'IA lavora

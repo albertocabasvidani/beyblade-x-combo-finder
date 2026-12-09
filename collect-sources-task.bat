@@ -15,7 +15,7 @@ REM la raccolta e' isolata in un task suo: se muore, muore da sola e la pipeline
 REM delle 08:00 elabora comunque le cache gia' presenti.
 REM
 REM Fonti che richiedono il browser visibile: Reddit riusa il login del profilo
-REM .playwright-beyblade; WBO usa .playwright-wbo (dedicato, vedi fetch-wbo.ts) e puo'
+REM .playwright-beyblade; WBO usa .playwright-wbo (dedicato, vedi fetch-wbo-eventi.ts) e puo'
 REM chiedere il captcha Cloudflare. Per questo il task e' registrato con /it.
 
 cd /d "%~dp0"

@@ -11,11 +11,11 @@ REM relevant esistono quando si leggono i transcript. I transcript YouTube giran
 REM (fetch-transcripts.bat ogni 5 min, rate-limit) e scaricano solo i video relevant.
 REM /update-parts, /update-combos e /mine-reddit fanno commit/push autonomi su master.
 REM Cutoff fonti: 12 mesi (scripts/lib/freshness.ts). La raccolta giornaliera pagina poche pagine/run
-REM (META_MAX_PAGES/WBO_MAX_PAGES, default 3); il backfill storico avanza in piu' giorni. /update-combos
+REM (META_MAX_PAGES default 3, WBO_EVENTI_MAX default 80); il backfill storico avanza in piu' giorni. /update-combos
 REM esegue prune:combos --apply (archivia le combo senza evidenza fresca in data/combos-archive.json).
 REM Backfill profondo one-off (manuale, fuori da questo task):
 REM   set META_MAX_PAGES=30 ^&^& npm run fetch:metabeys     (MetaBeys, headless ok)
-REM   set WBO_HEADED=1 ^&^& set WBO_MAX_PAGES=30 ^&^& npm run fetch:wbo   (WBO, risolvi captcha Cloudflare)
+REM   set WBO_HEADED=1 ^&^& set WBO_EVENTI_MAX=300 ^&^& npm run fetch:wbo   (WBO, pagine evento del sito nuovo)
 REM
 REM LOGGING: ogni step scrive su logs\pipeline-YYYY-MM-DD.log con marker START/END + exit code, cosi'
 REM un'eventuale interruzione (PC sospeso, browser headed appeso, processo abortito) e' diagnosticabile
@@ -100,7 +100,7 @@ REM MAI (37 log dal 29/06/2026 con "collect:sources START" e nessun "END").
 REM Separandola, un browser che muore ferma al massimo la raccolta: qui si elaborano
 REM comunque le cache presenti. Freschezza: 30 minuti prima, stessa mattina.
 call :log "--- cache disponibili (raccolte dal task delle 07:30) ---"
-for %%f in (reddit-cache.json wbo-cache.json metabeys-cache.json arca-cache.json youtube-cache.json) do (
+for %%f in (reddit-cache.json wbo-events-cache.json metabeys-cache.json arca-cache.json youtube-cache.json) do (
   if exist "data\%%f" (
     for %%d in ("data\%%f") do call :log "    %%f  %%~td"
   ) else (

@@ -1,7 +1,7 @@
 ---
 name: combo-pipeline
 status: active
-updated: 04/12/2026
+updated: 09/12/2026
 health: yellow
 blocked-by: null
 current-plan: plans/pipeline-dati-beyblade-x-combo-da-tornei-db-parti--2026-06-15-1107.md
@@ -28,13 +28,12 @@ Scheduled Task propri ma di **job del dispatcher generale** della macchina
 - 27/07/2026 — Valutare un filtro UI per la coda di combo a evento singolo (3285 attive). *(migrato dal campo `next-step`, rimosso dallo schema)*
 - 27/07/2026 — Rifinire le CX unresolved via `/update-combos`. *(migrato da `next-step`; dipende dalla riattivazione dello step, ora in pausa)*
 - 12/09/2026 — 7 placement su 22.899 hanno ancora il timestamp del post come `eventName`: sono residui del vecchio `combos.json` mai ri-parsati (il fix dell'11/09 vale da lì in avanti), quindi non si deduplicano con la stringa corretta. Effetto trascurabile sul punteggio — si chiudono da soli quando quelle pagine WBO vengono ri-scaricate, o a mano con un `score:combos` su evidenza ri-parsata
-- 23/07/2026 — Le overBlade (`data/parts-master.json`) non hanno `shortName`: WBO/YouTube usano spesso codici a 2 lettere per over+assist incollati prima del ratchet (es. "BahamutBlitz BK1-50I", "BRACHIO BLITZ OD 5-60FF") che `cx-resolve.ts` non sa decodificare (gestisce solo nomi pieni incollati tipo "BreakHeavy"). Il pattern "BK" ricorre 53 volte nel solo ledger WBO. Servirebbe assegnare shortName ufficiali alle overBlade e insegnare a `resolveCoda` i codici a 2 lettere — ma senza conoscenza certa della convenzione WBO non è stato tentato (rischio di risolvere combo sbagliate)
+- 23/07/2026 — Le overBlade (`data/parts-master.json`) non hanno `shortName`: WBO/YouTube usano spesso codici a 2 lettere per over+assist incollati prima del ratchet (es. "BahamutBlitz BK1-50I", "BRACHIO BLITZ OD 5-60FF") che `cx-resolve.ts` non sa decodificare (gestisce solo nomi pieni incollati tipo "BreakHeavy"). Il pattern "BK" ricorre 53 volte nel solo ledger WBO. Servirebbe assegnare shortName ufficiali alle overBlade e insegnare a `resolveCoda` i codici a 2 lettere — ma senza conoscenza certa della convenzione WBO non è stato tentato (rischio di risolvere combo sbagliate). *Aggiornamento 09/12/2026*: il sito WBO nuovo scrive le CX sempre così («EmperorDelta PH3-60LR», «NormalTread FH5-50K»): 219 righe-combo su 2.708 dal 26/10 restano nel ledger, l'8% dei piazzamenti del sito
 - 29/11/2026 — **Post di r/Beyblade persi dal 20 al 26/11 (richieste Bright Data vuote): recupero accantonato dall'utente.** Bright Data non filtra per data, quindi si recuperano solo chiedendo più post «New» in un giro a mano: stimati circa 600 post e 600-660 crediti (52 post al giorno, misurati il 13/11). `REDDIT_BD_LIMIT` arriva già a 1000. Non si sa se «New» scenda così indietro: il massimo chiesto finora è 100 post. Proposta non decisa: dopo un guasto, il primo giro buono chiede da sé 70 post più 52 per ogni giorno perso
 
 ## Known issues
 
 <!-- Bug noti, problemi aperti, debiti tecnici. Formato: `- gg/mm/aaaa — testo` -->
-- 16/06/2026 — WBO bloccato da Cloudflare in headless: serve `WBO_HEADED=1` + captcha manuale; fallback su MetaBeys. *Aggiornamento 26/09/2026*: nei 52 run headed sul server dal 06/08 la challenge non ha mai bloccato il run; il guasto vero era la lettura del documento prima del render (vedi Changelog del 26/09)
 - 16/06/2026 — Reddit blocca l'accesso non autenticato. *Aggiornamento 12/11/2026*: la sessione loggata nel profilo Playwright non è più una via: vedi la voce del 12/11 su Reddit
 - 25/07/2026 — `/mine-reddit` non ha (ancora) un passaggio deterministico di dedup id come `scripts/reddit-merge.ts`: creando a mano due nuove combo da un report Reddit ho duplicato l'`id` di due combo già esistenti (`shark-scale-3-60-low-rush`, `meteor-dragoon-9-60-elevate`), non essendomi accorto che esistevano già sotto un nome pieno del bit invece della sigla che avevo ipotizzato. Prevenzione: prima di creare una combo nuova a mano, cercare sempre `blade+ratchet+bit` (non solo l'id ipotizzato) in `combos.json`. *Aggiornamento 11/09/2026*: è ricapitato tre volte (06/08, 09/09); ora `score:combos` unisce da sé le voci con lo stesso id (vedi Changelog), quindi il difetto residuo è solo il lavoro sprecato dal comando, non il dato
 
@@ -49,6 +48,11 @@ Scheduled Task propri ma di **job del dispatcher generale** della macchina
 
 ## Changelog
 
+- 09/12/2026 — **WBO: i risultati si leggono dalle pagine evento del sito nuovo.**
+  - **Sintomo:** `beyblade-collect` falliva ogni notte dal 02/12 con «BLOCCATO da Cloudflare o thread non renderizzato». Causa: il thread «Winning Combinations» è chiuso dal 03/11/2026 (ultimo post) e il 04/12 il sito è migrato a WordPress + Discourse; Cloudflare non c'entrava.
+  - **Rimedio:** `scripts/fetch-wbo-eventi.ts` legge l'elenco dei tornei X passati di worldbeyblade.org e la pagina di ogni evento concluso (podio con le combo), headed col profilo `.playwright-wbo`, al più 80 per giro; cache `data/wbo-events-cache.json`. `parse-wbo` unisce il thread (archivio fino al 25/10) e il sito (dal 26/10) nello stesso `wbo-evidence.json`. Per ogni posto le combo della fase finale. Golden test `test:wbo-site` (31 controlli). Tolti `fetch-wbo.ts`, `wbo-fetch-utils.ts` e `test:wbo-fetch`.
+  - **Recupero del buco (misurato il 09/12 sul server):** 376 tornei X fra il 27/10 e l'08/12, 371 letti in un giro, 0 errori, 290 con podio. `parse:wbo`: eventi dal sito 298, piazzamenti 15.657 → 18.146, combo 3.329 → 3.599. Delle 2.708 righe-combo del sito, 219 non si risolvono (8%) e vanno nel ledger: quasi tutte CX scritte coi codici a 2 lettere over+assist («EmperorDelta PH3-60LR»), il caso già aperto del 23/07 nelle Known issues, ora frequente perché il sito usa sempre i codici; più «KnightShield (Version 2.0)».
+  - **Differenza col thread su un evento sovrapposto:** «Battle in the Nether», 3° posto, due bit diversi fra thread e sito (Kick contro LR, Low Orb contro LF): non si sa quale sia giusto.
 - 04/12/2026 — **Polish Bladers tolta dalle fonti web lette.**
   - **Sintomo:** `beyblade-collect` usciva 1 dal 02/12: `https://polishbladers.pl/zwyciezcy` rispondeva `HTTP 429`, ultima lettura buona il 28/11. Dal 13/11 al 01/12 si era letta 3 notti su 19 (le altre: testo di 80 caratteri, pagina-filtro).
   - **Rimedio:** tolto il blocco `mine` da `data/sources.json`; la fonte resta nell'elenco, quindi le menzioni già raccolte conservano il peso 0,6. `fetch-web` toglie da sé la pagina da `web-cache.json`.

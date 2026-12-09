@@ -23,7 +23,7 @@
       "urls": [
         "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
       ],
-      "notes": "Primary source: 1°/2°/3° posto con combo esatte per ogni evento WBO. Fetch via Playwright headless (scripts/fetch-wbo.ts, Cloudflare)."
+      "notes": "Primary source: 1°/2°/3° posto con combo esatte per ogni evento WBO. Fino al 25/10/2026 dal thread del forum (chiuso il 03/11/2026); dal 26/10 dalle pagine evento di worldbeyblade.org, Playwright headed per Cloudflare (scripts/fetch-wbo-eventi.ts)."
     },
     {
       "id": "wbo-overseas-note",

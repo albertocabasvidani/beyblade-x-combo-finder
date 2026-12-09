@@ -130,7 +130,8 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - `data/source-candidates.json` — staging dei candidati-fonte scoperti da `/discover-sources` (`status` proposed/accepted/rejected + `knownNegatives`): dedup persistente tra run. NON è una fonte attiva — la promozione a `sources.json` è manuale
 - `data/youtube-cache.json`, `data/youtube-transcripts.json`, `data/reddit-cache.json`, `data/sheets-cache.json` — cache grezze fonti
 - `data/metabeys-cache.json` — cache eventi+leaderboard MetaBeys (Playwright headless); eventi potati per data (entro 12 mesi)
-- `data/wbo-cache.json` — cache thread WBO (Playwright; Cloudflare può bloccare headless); `threads[key].pages` per pagina + `raw` concatenato (entro 12 mesi)
+- `data/wbo-cache.json` — cache del thread WBO, **archivio fermo** (thread chiuso il 03/11/2026; eventi fino al 25/10); `threads[key].pages` per pagina + `raw` concatenato
+- `data/wbo-events-cache.json` — eventi WBO dal sito nuovo (dal 26/10/2026), uno per slug con podio e combo, più `cursor`/`lastRun`; gitignorata, scritta da `fetch:wbo`
 - `data/scan-history.json` — dedup: scannedVideos/Sheets/RedditPosts/Pages(+revid)/Events(+`eventDate`)/Posts; cursori di backfill `metabeysBackfill`/`wboBackfill` (`nextPage`/`done`). Le pagine **wiki** non stanno più qui: `scannedPages` resta solo per le fonti web di `/update-combos` (dedup per `contentHash`)
 - `scannedVideos` di scan-history lo scrive `fetch-youtube.ts` alla **scoperta** del video: non dice quali transcript sono stati letti
 - `data/youtube-mined.json` — video il cui transcript è già stato letto da `/mine-youtube` (`sourceId`, `minedDate`, `combosFound`), scritto solo da `scripts/youtube-mine-batch.ts`
@@ -182,6 +183,7 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - `npm run test:scoring` — golden test dell'algoritmo CAS
 - `npm run test:wbo` — golden test del parser WBO (BX, CX order-agnostic/Western, hardening BX, casi che restano unresolved)
 - `npm run test:wbo-unresolved` — golden test del ledger (idempotenza, preservazione `status`, categorizzazione)
+- `npm run test:wbo-site` — golden test dell'estrazione dalle pagine del sito WBO nuovo (podio, fase finale, elenco tornei)
 - `npm run test:freshness` / `npm run test:prune` — golden test del cutoff condiviso e della partizione del pruning
 - `npm run ig:generate` — caroselli Instagram candidati da `combos.json` in `out/ig/` (gitignorato):
   slide JPEG 1080×1350 (Chrome headless via playwright-core), `caption.txt`, `post.json`, `queue.json`.
@@ -271,16 +273,17 @@ mai via API a pagamento. L'IA non calcola mai lo score né ri-parsa ciò che il 
   `scripts/lib/youtube-relevance.ts` che scarta off-topic/franchise estranei), `fetch:sheets`,
   `fetch:metabeys` (Playwright headless; **paginazione storica** `?page=N`, ~9 eventi/pagina, capped a
   `META_MAX_PAGES`/run, cursore `metabeysBackfill`, stop al cutoff),
-  `fetch:wbo` (Playwright; Cloudflare blocca headless → `WBO_HEADED=1`, oppure ci si affida a MetaBeys
-  che indicizza gli stessi eventi WBO; **paginazione all'indietro** del thread `?page=N`, capped a
-  `WBO_MAX_PAGES`/run, cursore `wboBackfill`, canale `printthread` opzionale via `WBO_PRINTTHREAD=1`).
-  **La pagina si legge solo quando è il thread vero** (`looksLikeThread` in `scripts/lib/wbo-fetch-utils.ts`,
-  marcatore «Subscribe to this thread»): misurato sul server dal 06/08 al 26/09/2026, in 38 run su 52 il
-  documento veniva letto subito dopo la challenge Cloudflare, prima del render, e «ultima pagina = 1»
-  azzerava il cursore in silenzio con exit 0 (cache ferma al 04/09 per tre settimane). Ora un numero di
-  pagina più basso della pagina massima in cache non viene creduto, il run esce 2 senza toccare cache né
-  cursore, e a ogni run buono si **recuperano** da sole le pagine fra l'ultima e la frontiera in cache
-  (`WBO_CATCHUP_MAX`, default 20). Golden test: `npm run test:wbo-fetch`.
+  `fetch:wbo` (`scripts/fetch-wbo-eventi.ts`, Playwright headed `WBO_HEADED=1`: in headless la verifica
+  Cloudflare non passa). Il thread «Winning Combinations» è **chiuso dal 03/11/2026** e il sito è migrato
+  il 04/12/2026 (WordPress + Discourse): `wbo-cache.json` è un archivio fermo, valido fino al 25/10/2026.
+  Dal 26/10 si leggono le **pagine evento** di worldbeyblade.org: elenco filtrato formato X dal cursore
+  (o da oggi-14, il più vecchio: i risultati arrivano anche giorni dopo) a ieri, poi la pagina di ogni
+  evento concluso non ancora letto con podio, al massimo `WBO_EVENTI_MAX` (80) per giro, ~4 s l'una.
+  Cache `data/wbo-events-cache.json` (gitignorata, cursore dentro). Per ogni posto si prendono le combo
+  della fase finale (`t-res-pod-final`), che contengono quelle valide in entrambe le fasi. Estrazione
+  pura in `scripts/lib/wbo-site-parse.ts`, golden test `npm run test:wbo-site` su HTML salvato in
+  `scripts/fixtures/wbo-site/`. Un run che non legge l'elenco o una pagina esce 2; il cursore non supera
+  il primo errore. L'API REST del sito (`/wp-json/wbo/v1/winning-combos`) dà solo aggregati, non eventi.
   **Profilo dedicato `.playwright-wbo`**, non condiviso: quando usava `.playwright-beyblade` insieme a
   Reddit/arca, un Chrome lasciato aperto da Reddit in ETIMEDOUT lo faceva fallire con *"Target page,
   context or browser has been closed"* — in **tutti** i run dal 29/06, mentre da solo completa in ~30s.
@@ -289,7 +292,7 @@ mai via API a pagamento. L'IA non calcola mai lo score né ri-parsa ciò che il 
   scarica solo i video `relevant:true` (giudicati da `/judge-youtube`), nella lingua reale del video
   (`youtube_transcript_api.list()` + `.translate('en')` se non-EN e traducibile).
 - `collect-sources-task.bat` restituisce l'exit code di `collect:sources`: una fonte in errore fa fallire il job `beyblade-collect`. Con `BRIGHTDATA_API_KEY` presente `scrape-reddit.ts` esce 2 solo su un rifiuto nostro (HTTP 4xx tranne 429: chiave, pagamento) o se non arrivano post da più di 7 giorni; un guasto dal lato di Bright Data (richiesta vuota per `proxy`/`rate_limit`, 5xx, rete) esce 0 con la riga «Reddit: AVVISO». Una richiesta finita vuota si ritenta nello stesso giro: un controllo ogni 5 minuti, al più 6, una richiesta per volta (timeout dello script in `collect-sources` 35 minuti); dopo l'ultimo controllo resta lanciata una richiesta per la notte dopo
-- WBO gira headed (lo scheduler headless lo lascia no-op): rieseguire a mano quando serve dato fresco.
+- WBO gira headed (`WBO_HEADED=1` nei bat della raccolta): in headless la verifica Cloudflare non passa e il run esce 2.
 - Bright Data: quota gratuita di 5.000 crediti al mese, un credito per post; lo script si ferma a 4.500 (`TETTO_MENSILE`).
   Non caricare fondi sull'account: senza fondi, a quota finita arriva un errore e nessun addebito.
 - Reddit ha negato l'accesso alla sua API il 12/11/2026 e vieta la raccolta diretta: niente browser pilotato né app OAuth.

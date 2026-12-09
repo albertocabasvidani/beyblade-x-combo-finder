@@ -47,7 +47,7 @@ Richiede inoltre (per la pipeline dati):
 | `npm run typo:candidates` / `npm run typo:apply` | Bordo deterministico del recupero typo dal ledger (dump candidati per il subagent; gate + merge in `wbo-corrections.json`) |
 | `npm run test:scoring` | Golden test dell'algoritmo di scoring |
 | `npm run test:wbo` / `npm run test:wbo-unresolved` | Golden test del parser WBO (BX/CX) e del ledger |
-| `npm run test:wbo-fetch` | Golden test del fetcher WBO: pagina-thread riconosciuta, numero di pagina plausibile rispetto alla cache |
+| `npm run test:wbo-site` | Golden test dell'estrazione dalle pagine evento del sito WBO nuovo: podio, combo della fase finale, elenco tornei |
 | `npm run ig:generate` | Caroselli Instagram candidati (JPEG 1080×1350 + didascalia) in `out/ig/`; li pubblica il progetto contenuti alle 12:00 |
 | `npm run test:ig` | Golden test dei candidati Instagram (settimanali, lama nuova, nuovo ingresso, riempitivi) |
 | `npm run test:freshness` | Golden test del cutoff condiviso (`scripts/lib/freshness.ts`) |
@@ -90,8 +90,10 @@ Le routine le esegue Claude. La parte **non deterministica** (leggere le pagine 
 matchare i nomi delle parti in qualsiasi lingua) la fa l'**IA**; il **codice** fa accesso/fetch grezzo,
 **parsing delle fonti strutturate** (MetaBeys), dedup, derivazione, validazione e il **calcolo dello
 score CAS**. Le pagine wiki si leggono via **API MediaWiki** (`api.php`, la `/wiki/` dà 403);
-MetaBeys e WBO via **Playwright headless** (WBO è dietro Cloudflare: usare `WBO_HEADED=1` o affidarsi a
-MetaBeys, che indicizza gli stessi eventi). Il thread WBO usa un parser **deterministico**
+MetaBeys via **Playwright headless**, WBO via Playwright **headed** (`WBO_HEADED=1`: il sito è dietro una
+verifica Cloudflare che in headless non passa). Il thread WBO è chiuso dal 03/11/2026: `data/wbo-cache.json`
+resta come archivio fino al 25/10/2026, e dal 26/10 si leggono le pagine evento di worldbeyblade.org
+(`scripts/fetch-wbo-eventi.ts`, al più 80 eventi per giro). Il thread WBO usa un parser **deterministico**
 (segmentazione regex + risoluzione parti/sigle/id, dedup, stats); i casi non segmentabili li rifinisce
 l'IA in `/update-combos` (abbonamento Claude Code, mai via API a pagamento). MetaBeys e WBO **paginano
 lo storico fino a un cutoff di 365 giorni** (capped + resumable via cursori in `scan-history.json`); un

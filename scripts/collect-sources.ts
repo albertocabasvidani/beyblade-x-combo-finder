@@ -19,7 +19,9 @@ const scripts = [
   // Paginazione storica (capped a META_MAX_PAGES/WBO_MAX_PAGES per run): timeout più ampi. Il backfill
   // profondo (META_MAX_PAGES/WBO_MAX_PAGES alti) è un run dedicato one-off, NON questa raccolta giornaliera.
   { name: 'MetaBeys fetcher', cmd: 'npx tsx scripts/fetch-metabeys.ts', timeout: 360_000, summary: /^MetaBeys: (\d+ nuovi eventi.*|pagina 1 non leggibile.*)$/im },
-  { name: 'WBO fetcher', cmd: 'npx tsx scripts/fetch-wbo.ts', timeout: 300_000, summary: /^WBO \S+: (ultima pagina = \d+\.|.*intatti\.)$/im },
+  // WBO: il thread BBX è chiuso dal 03/11/2026 (sito migrato il 04/12): si leggono le pagine evento del
+  // sito nuovo, al massimo WBO_EVENTI_MAX (80) per giro, ~4 s l'una con l'elenco: 15 minuti bastano.
+  { name: 'WBO eventi', cmd: 'npx tsx scripts/fetch-wbo-eventi.ts', timeout: 900_000, summary: /^WBO eventi: .*$/im },
   // Fonti web con combo complete (sources.json, campo `mine`): richieste HTTP semplici, niente browser.
   // Esce 1 solo se una pagina non ha una lettura buona da più di 3 giorni.
   { name: 'Web fetcher', cmd: 'npx tsx scripts/fetch-web.ts', timeout: 300_000, summary: /^Web: \d+ pagine lette.*$/im },
