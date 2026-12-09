@@ -31,7 +31,7 @@
  * COMBO_CUTOFF_DAYS (default 365).
  */
 import { chromium } from 'playwright-core';
-import { readFileSync, writeFileSync, existsSync } from 'fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { join } from 'path';
 import { isFresh, CUTOFF_DAYS } from './lib/freshness';
 import { maxPageFrom, newestIso, looksLikeThread, isPlausibleLastPage, cacheFrontier, cacheFloor, pageFromUrl } from './lib/wbo-fetch-utils';
@@ -105,7 +105,7 @@ async function main() {
    * { ok, raw, html, url }: ok=false se bloccato o se entro THREAD_WAIT_MS il documento non è mai
    * diventato una pagina-thread (documento vuoto/intermedio: prima passava per buono).
    */
-  async function load(url: string): Promise<{ ok: boolean; raw: string; html: string; url: string }> {
+  async function load(url: string): Promise<{ ok: boolean; raw: string; html: string; url: string; why: string }> {
     await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60_000 });
     let cleared = !(await challenged());
     if (!cleared) {
@@ -126,7 +126,30 @@ async function main() {
     }
     const html = await page.content().catch(() => '');
     const ok = cleared && !CHALLENGE.test(raw.slice(0, 400)) && looksLikeThread(raw);
-    return { ok, raw, html, url: page.url() };
+    // Le due cause si separano: prima finivano nello stesso messaggio, e dal log non si capiva
+    // se fosse la challenge (attesa piena di maxWaitMs) o il thread mai comparso (THREAD_WAIT_MS).
+    const why = ok ? '' : !cleared
+      ? `verifica Cloudflare non superata in ${Math.round(maxWaitMs / 1000)} s`
+      : CHALLENGE.test(raw.slice(0, 400))
+        ? 'verifica Cloudflare ricomparsa dopo essere stata superata'
+        : `pagina caricata ma il thread non è comparso in ${THREAD_WAIT_MS / 1000} s`;
+    return { ok, raw, html, url: page.url(), why };
+  }
+
+  /** Al fallimento: titolo, URL, inizio del testo e screenshot in logs\, per leggere la causa invece di dedurla. */
+  async function diagnose(key: string): Promise<void> {
+    const title = (await page.title().catch(() => '')) || '(senza titolo)';
+    const head = (await bodyText()).replace(/\s+/g, ' ').slice(0, 300);
+    console.warn(`WBO ${key}: pagina al fallimento: titolo «${title}», URL ${page.url()}`);
+    console.warn(`WBO ${key}: inizio del testo: ${head || '(vuoto)'}`);
+    const shot = join(ROOT, 'logs', `wbo-fallito-${today()}.png`);
+    try {
+      mkdirSync(join(ROOT, 'logs'), { recursive: true });
+      await page.screenshot({ path: shot, fullPage: false });
+      console.warn(`WBO ${key}: screenshot in ${shot}`);
+    } catch (e) {
+      console.warn(`WBO ${key}: screenshot non salvato: ${(e as Error).message}`);
+    }
   }
 
   let invalid = 0;
@@ -147,7 +170,11 @@ async function main() {
       // Landing sull'ultima pagina (clear Cloudflare + scopri il numero di pagine).
       if (!HEADLESS) console.log(`WBO ${t.key}: risolvi l'eventuale captcha Cloudflare nella finestra (attendo fino a 3 min)...`);
       const landing = await load(`${t.base}?action=lastpost`);
-      if (!landing.ok) { keepAsIs('BLOCCATO da Cloudflare o thread non renderizzato (in headless è il caso normale; usa WBO_HEADED=1)'); continue; }
+      if (!landing.ok) {
+        await diagnose(t.key);
+        keepAsIs(`BLOCCATO: ${landing.why}${HEADLESS ? ' (in headless è il caso normale; usa WBO_HEADED=1)' : ''}`);
+        continue;
+      }
       const lastPage = maxPageFrom(landing.html);
       if (!isPlausibleLastPage(lastPage, frontier)) { keepAsIs(`ultima pagina letta = ${lastPage}, ma in cache c'è già la ${frontier}: pagina non attendibile`); continue; }
       console.log(`WBO ${t.key}: ultima pagina = ${lastPage}.`);
