@@ -1,0 +1,188 @@
+{
+  "fonte": "data/products-wiki.json (nomi ufficiali dei bey CX e parti del record wiki)",
+  "generatore": "scripts/build-cx-sigle.ts",
+  "nota": "Sigla CX = lettera dell’over (se c’è) + lettera dell’assist, prima del ratchet.",
+  "over": {
+    "B": {
+      "id": "break",
+      "esempi": [
+        "BahamutBlitz BK1-50I"
+      ]
+    },
+    "F": {
+      "id": "flow",
+      "esempi": [
+        "RagnaRage FE4-55Y",
+        "TigaRage FT3-60T"
+      ]
+    },
+    "G": {
+      "id": "guard",
+      "esempi": [
+        "KnightFortress GV8-70UN"
+      ]
+    },
+    "I": {
+      "id": "i",
+      "esempi": [
+        "Hurricane Enlil IS 7-55T"
+      ]
+    },
+    "O": {
+      "id": "outer",
+      "esempi": [
+        "BrachioWhip OW5-70Nr"
+      ]
+    },
+    "P": {
+      "id": "peak",
+      "esempi": [
+        "UnicornDelta PO3-60GU"
+      ]
+    },
+    "T": {
+      "id": "tough",
+      "esempi": [
+        "CrocoTread TQ5-50GN"
+      ]
+    },
+    "W": {
+      "id": "weight",
+      "esempi": [
+        "PhoenixForce WHM-65MT"
+      ]
+    }
+  },
+  "assist": {
+    "A": {
+      "id": "assault",
+      "esempi": [
+        "EvaBrave A1-70V",
+        "PegasusBlast ATr"
+      ]
+    },
+    "B": {
+      "id": "bumper",
+      "esempi": [
+        "Antler Stag B 2-60HN",
+        "BucksAntlers B2-60D",
+        "EvaArc B0-70E",
+        "PerseusDark B6-80W"
+      ]
+    },
+    "C": {
+      "id": "charge",
+      "esempi": [
+        "RhinoReaper C4-55D"
+      ]
+    },
+    "D": {
+      "id": "dual",
+      "esempi": [
+        "SolEclipse D5-70TK"
+      ]
+    },
+    "E": {
+      "id": "erase",
+      "esempi": [
+        "RagnaRage FE4-55Y"
+      ]
+    },
+    "F": {
+      "id": "free",
+      "esempi": [
+        "WolfHunt F0-60DB"
+      ]
+    },
+    "G": {
+      "id": "gravity",
+      "esempi": [
+        "DrakeBrave G4-70I"
+      ]
+    },
+    "H": {
+      "id": "heavy",
+      "esempi": [
+        "EmperorMight HOp",
+        "PhoenixForce WHM-65MT"
+      ]
+    },
+    "J": {
+      "id": "jaggy",
+      "esempi": [
+        "FoxBrush J9-70GR"
+      ]
+    },
+    "K": {
+      "id": "knuckle",
+      "esempi": [
+        "BahamutBlitz BK1-50I"
+      ]
+    },
+    "M": {
+      "id": "massive",
+      "esempi": [
+        "PegasusBrush M3-85W"
+      ]
+    },
+    "O": {
+      "id": "odd",
+      "esempi": [
+        "UnicornDelta PO3-60GU"
+      ]
+    },
+    "Q": {
+      "id": "quell",
+      "esempi": [
+        "CrocoTread TQ5-50GN"
+      ]
+    },
+    "R": {
+      "id": "round",
+      "esempi": [
+        "Fort Hornet R 7-60T",
+        "WizardArc R4-55LO"
+      ]
+    },
+    "S": {
+      "id": "slash",
+      "esempi": [
+        "DranArc S2-70K",
+        "DranBrave S6-60V",
+        "Hurricane Enlil IS 7-55T",
+        "KrakenWriggle S3-70O",
+        "ValkyrieVolt S4-70V",
+        "Wriggle Kraken S 3-85O"
+      ]
+    },
+    "T": {
+      "id": "turn",
+      "esempi": [
+        "EvaBrush T2-70A",
+        "Fang Leon T 4-60U",
+        "HellsReaper T4-70K",
+        "LeonFang T4-60A",
+        "TigaRage FT3-60T"
+      ]
+    },
+    "V": {
+      "id": "vertical",
+      "esempi": [
+        "KnightFortress GV8-70UN"
+      ]
+    },
+    "W": {
+      "id": "wheel",
+      "esempi": [
+        "BrachioWhip OW5-70Nr",
+        "CerberusFlame W5-80WB"
+      ]
+    },
+    "Z": {
+      "id": "zillion",
+      "esempi": [
+        "PhoenixFlare Z9-80WW"
+      ]
+    }
+  }
+}

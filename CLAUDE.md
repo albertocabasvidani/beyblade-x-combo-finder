@@ -101,6 +101,7 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - `data/arca-cache.json` — cache post arca.live KR (Playwright; estrazione combo via IA in `/update-combos`)
 - `data/bbx-weekly-cache.json` / `data/bbx-weekly-evidence.json` — BBX Weekly: raw + usage per-parte. **Cross-check, NON entra nel CAS**
 - `data/products.json` — catalogo prodotti TT+Hasbro (link Amazon); referenzia gli id parte. **File statico**: nessuno script lo scrive, l'ultima modifica è del 14/08/2026. Chi cerca il catalogo aggiornato guardi `products-wiki.json`
+- `data/cx-sigle.json` — **generato** da `build:cx-sigle`: sigle CX ufficiali, una lettera per l'over e una per l'assist, con i bey da cui sono lette. Non si edita a mano
 - `data/products-wiki.json` — catalogo prodotti **generato** dalle pagine-prodotto del wiki
   (`npm run build:products-wiki`, parser in `scripts/lib/wiki-infobox.ts`). Esiste perché l'infobox
   dichiara i codici ufficiali dei due produttori sulla stessa riga (`ProductCode=BX-03 (Takara
@@ -150,6 +151,7 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - `npm run dev` — server sviluppo
 - `npm run build` — build produzione
 - `npm run build:parts` — rigenera `parts.json` da `parts-master.json` (guardrail: aborta se rompe i riferimenti di combos.json)
+- `npm run build:cx-sigle` — rigenera `data/cx-sigle.json`, la tabella delle sigle CX (lettera → overBlade/assistBlade), dai nomi ufficiali dei bey in `products-wiki.json` («UnicornDelta PO3-60GU» = Peak + Odd). La usa `scripts/lib/cx-resolve.ts` per le righe «EmperorDelta PH3-60LR»; esce 1 se una lettera porta a due parti. Gira anche in coda a `build:products-wiki`
 - `npm run enrich:stats` — stat ATK/DEF/STA dalle pagine dedicate del wiki (Blades, Bits, Ratchets, Main Blades, Metal Blades, Ratchet-Integrated Blades/Bits) nel master; `-- --dry` non scrive e elenca guadagni, cambi, `statsAlt` e i formati non applicati. Gira da `daily-pipeline.bat` prima di `/update-parts`; test `npm run test:enrich-stats`
 - Formati dell'infobox: intero (`25`) → `stats`. Due valori (`50/70`, `30 > 55`) → solo per le parti di `parts-due-stati.json`: primo in `stats`, secondo in `statsAlt`; se sul wiki non sono più due valori lo script esce 1 prima di scrivere. Le altre con due valori restano in «due valori, non in elenco»
 - `55<br>60 (2.0)` sono due prodotti, non due stati: `stats` prende il primo valore, niente `statsAlt`. Decimali e altri formati non si applicano

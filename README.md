@@ -39,6 +39,7 @@ Richiede inoltre (per la pipeline dati):
 | `npm run dev` | Dev server su `localhost:4321` |
 | `npm run build` | Build produzione in `./dist/` |
 | `npm run build:parts` | Rigenera `data/parts.json` da `data/parts-master.json` (con guardrail) |
+| `npm run build:cx-sigle` | Rigenera `data/cx-sigle.json`, le sigle CX ufficiali (una lettera per over e assist, es. «PH» = Peak + Heavy) lette dai nomi dei bey in `data/products-wiki.json` |
 | `npm run collect:sources` | Raccoglie le cache grezze (Reddit, YouTube, Sheets, MetaBeys, WBO) |
 | `npm run parse:metabeys` | Parser deterministico MetaBeys (eventi+leaderboard, **BX e CX**) → `data/metabeys-evidence.json` |
 | `npm run parse:wbo` | Parser deterministico WBO (segmentazione regex + risoluzione **BX e CX**) → `data/wbo-evidence.json`; residuo nel ledger `data/wbo-unresolved.json` |

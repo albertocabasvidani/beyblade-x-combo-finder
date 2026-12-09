@@ -12,11 +12,24 @@
  *   "PegasusBlast J"        → assist come shortName
  *   "Courage Dran"          → core a 2 token spaziati, ordine invertito, nome Western
  *   "ValkyrieBlitz BreakHeavy" → over+assist gluati in coda ("Break"+"Heavy")
+ *   "EmperorDelta PH"       → over+assist in sigla, una lettera ciascuno (Peak + Heavy): tabella
+ *                             data/cx-sigle.json, ricavata dai nomi ufficiali (scripts/build-cx-sigle.ts)
  *   "Beezo PhoenixWing"     → (gestito a monte) prefisso username → NON è CX
  *
  * Niente IA, niente fuzzy. Riusabile da WBO e (in seguito) MetaBeys.
  */
+import { readFileSync, existsSync } from 'fs';
+import { join } from 'path';
 import type { BladeType } from '../../src/lib/types';
+
+const SIGLE_PATH = join(import.meta.dirname, '..', '..', 'data', 'cx-sigle.json');
+
+/** Tabella delle sigle CX: lettera → id della parte. */
+export interface CxSigle { over: Record<string, { id: string }>; assist: Record<string, { id: string }> }
+
+function loadSigle(): CxSigle | null {
+  return existsSync(SIGLE_PATH) ? JSON.parse(readFileSync(SIGLE_PATH, 'utf8')) : null;
+}
 
 const RATCHET_RE = /\d-\d{2}/;
 const norm = (s: string) => s.toLowerCase().normalize('NFKD').replace(/\s+/g, ' ').trim();
@@ -37,6 +50,7 @@ export interface CxResolver {
   assistByCode: Map<string, CxRef>;
   assistByName: Map<string, CxRef>;
   overByName: Map<string, CxRef>;
+  overByCode: Map<string, CxRef>;
 }
 
 function addKey(m: Map<string, CxRef>, key: string, v: CxRef) {
@@ -50,7 +64,7 @@ function assistTtName(name: string): string {
   return name.match(/\(([^)]+)\)/)?.[1] ?? name;
 }
 
-export function buildCxResolver(parts: any): CxResolver {
+export function buildCxResolver(parts: any, sigle: CxSigle | null = loadSigle()): CxResolver {
   const lock = new Map<string, CxRef>();
   const main = new Map<string, CxRef>();
   const assistByCode = new Map<string, CxRef>();
@@ -78,7 +92,27 @@ export function buildCxResolver(parts: any): CxResolver {
     addKey(overByName, p.name, v);
     if (p.nameWestern) addKey(overByName, p.nameWestern, v);
   }
-  return { lock, main, assistByCode, assistByName, overByName };
+  // Sigle dalla tabella: aggiungono le lettere che lo shortName non copre (assist E/K/O/Q/V, tutti gli
+  // over). Una lettera che contraddice uno shortName esistente ferma tutto: meglio un errore che una
+  // combo risolta su una parte sbagliata.
+  const overByCode = new Map<string, CxRef>();
+  if (sigle) {
+    const assistById = new Map((parts.assistBlades ?? []).map((p: any) => [p.id, { id: p.id, name: p.name, shortName: p.shortName }] as const));
+    const overById = new Map((parts.overBlades ?? []).map((p: any) => [p.id, { id: p.id, name: p.name }] as const));
+    for (const [lettera, { id }] of Object.entries(sigle.assist ?? {})) {
+      const k = lettera.toUpperCase();
+      const v = assistById.get(id) as CxRef | undefined;
+      if (!v) continue;                                   // parte non (ancora) in parts.json
+      const gia = assistByCode.get(k);
+      if (gia && gia.id !== id) throw new Error(`cx-sigle: assist "${k}" = ${id}, ma lo shortName dice ${gia.id}`);
+      if (!gia) assistByCode.set(k, v);
+    }
+    for (const [lettera, { id }] of Object.entries(sigle.over ?? {})) {
+      const v = overById.get(id) as CxRef | undefined;
+      if (v) overByCode.set(lettera.toUpperCase(), v);
+    }
+  }
+  return { lock, main, assistByCode, assistByName, overByName, overByCode };
 }
 
 const assistRef = (r: CxResolver, t: string): CxRef | null =>
@@ -131,6 +165,12 @@ function resolveCoda(r: CxResolver, codaTokens: string[]): { over: CxRef | null;
       if (oId && aId) { split = { o: oId, a: aId }; break; }
     }
     if (split && !over && !assist) { over = split.o; assist = split.a; continue; }
+    // over+assist in sigla, due maiuscole ("PH" = Peak + Heavy)
+    if (/^[A-Z]{2}$/.test(tk) && !over && !assist) {
+      const o2 = r.overByCode.get(tk[0]);
+      const a2 = r.assistByCode.get(tk[1]);
+      if (o2 && a2) { over = o2; assist = a2; continue; }
+    }
     return null; // token-coda non interpretabile
   }
   if (!assist) return null;

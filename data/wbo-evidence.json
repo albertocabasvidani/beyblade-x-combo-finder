@@ -20746,6 +20746,60 @@
       ],
       "usage": []
     },
+    "brachio-outer-delta-heavy-1-50-kick": {
+      "id": "brachio-outer-delta-heavy-1-50-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-50",
+      "bit": "kick",
+      "lockChip": "brachio",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "outer",
+      "displayName": "Brachio Delta Outer H 1-50 Kick",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-thread-127365",
+          "eventName": "Portland Trail-Bladers Tournament #29",
+          "date": "2026-08-04",
+          "placement": 2,
+          "players": 16,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "brachio-outer-whip-wheel-9-60-rush": {
+      "id": "brachio-outer-whip-wheel-9-60-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "rush",
+      "lockChip": "brachio",
+      "mainBlade": "whip",
+      "assistBlade": "wheel",
+      "overBlade": "outer",
+      "displayName": "Brachio Whip Outer W 9-60 Rush",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-pid-1932101",
+          "eventName": "Tournament",
+          "date": "2026-10-06",
+          "placement": 1,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
     "brachio-peak-whip-heavy-9-60-free-ball": {
       "id": "brachio-peak-whip-heavy-9-60-free-ball",
       "line": "cx",
@@ -57782,6 +57836,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-12",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #12",
+          "date": "2026-11-22",
+          "placement": 1,
+          "players": 13,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-12/"
         }
       ],
       "usage": []
@@ -57842,6 +57908,34 @@
       ],
       "usage": []
     },
+    "emperor-break-blitz-heavy-4-60-hexa": {
+      "id": "emperor-break-blitz-heavy-4-60-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "4-60",
+      "bit": "hexa",
+      "lockChip": "emperor",
+      "mainBlade": "blitz",
+      "assistBlade": "heavy",
+      "overBlade": "break",
+      "displayName": "Emperor Blitz Break H 4-60 Hexa",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-thread-127068",
+          "eventName": "Portland Trail-Bladers Tournament #27",
+          "date": "2026-07-21",
+          "placement": 1,
+          "players": 22,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
     "emperor-break-blitz-heavy-7-60-rush": {
       "id": "emperor-break-blitz-heavy-7-60-rush",
       "line": "cx",
@@ -57890,6 +57984,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-break-blitz-heavy-9-60-kick": {
+      "id": "emperor-break-blitz-heavy-9-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "kick",
+      "lockChip": "emperor",
+      "mainBlade": "blitz",
+      "assistBlade": "heavy",
+      "overBlade": "break",
+      "displayName": "Emperor Blitz Break H 9-60 Kick",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vortex-grand-prix-anifair-2026",
+          "eventName": "Vortex Grand Prix (Anifair 2026)",
+          "date": "2026-11-07",
+          "placement": 2,
+          "players": 62,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vortex-grand-prix-anifair-2026/"
         }
       ],
       "usage": []
@@ -58002,6 +58124,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-break-fortress-heavy-9-60-under-flat": {
+      "id": "emperor-break-fortress-heavy-9-60-under-flat",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "under-flat",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "heavy",
+      "overBlade": "break",
+      "displayName": "Emperor Fortress Break H 9-60 Under Flat",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-costumed-clash-4-trick-or-treat-gauntlet",
+          "eventName": "Costumed Clash 4: Trick-or-Treat Gauntlet",
+          "date": "2026-10-31",
+          "placement": 3,
+          "players": 8,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/costumed-clash-4-trick-or-treat-gauntlet/"
         }
       ],
       "usage": []
@@ -59224,6 +59374,88 @@
       ],
       "usage": []
     },
+    "emperor-flow-blitz-knuckle-1-50-rush": {
+      "id": "emperor-flow-blitz-knuckle-1-50-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-50",
+      "bit": "rush",
+      "lockChip": "emperor",
+      "mainBlade": "blitz",
+      "assistBlade": "knuckle",
+      "overBlade": "flow",
+      "displayName": "Emperor Blitz Flow K 1-50 Rush",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-pid-1926644",
+          "eventName": "Into The Couve Part 4",
+          "date": "2026-05-16",
+          "placement": 2,
+          "players": 17,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-flow-delta-heavy-1-50-kick": {
+      "id": "emperor-flow-delta-heavy-1-50-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-50",
+      "bit": "kick",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "flow",
+      "displayName": "Emperor Delta Flow H 1-50 Kick",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-imperial-sins-the-9th-ghostcircle-of-hexa-challonge-bracket-2026-05-28",
+          "eventName": "Imperial Sins: The 9th GhostCircle of Hexa | Challonge Bracket",
+          "date": "2026-05-28",
+          "placement": 3,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-flow-delta-heavy-3-60-free-ball": {
+      "id": "emperor-flow-delta-heavy-3-60-free-ball",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "free-ball",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "flow",
+      "displayName": "Emperor Delta Flow H 3-60 Free Ball",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-trentino-alto-adige-prima-ranked-2026",
+          "eventName": "Beyblade X Trentino Alto Adige – Prima ranked 2026",
+          "date": "2026-11-14",
+          "placement": 2,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-trentino-alto-adige-prima-ranked-2026/"
+        }
+      ],
+      "usage": []
+    },
     "emperor-flow-delta-heavy-3-60-low-rush": {
       "id": "emperor-flow-delta-heavy-3-60-low-rush",
       "line": "cx",
@@ -59302,6 +59534,45 @@
           "placement": 1,
           "players": 11,
           "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-thread-129399",
+          "eventName": "The BeyIsland Tour #2",
+          "date": "2026-10-25",
+          "placement": 3,
+          "players": 18,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-flow-fortress-heavy-3-60-orb": {
+      "id": "emperor-flow-fortress-heavy-3-60-orb",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "orb",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "heavy",
+      "overBlade": "flow",
+      "displayName": "Emperor Fortress Flow H 3-60 Orb",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-pid-1936815",
+          "eventName": "X Masters 54",
+          "date": "2026-09-20",
+          "placement": 3,
+          "players": 63,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -59652,6 +59923,89 @@
       ],
       "usage": []
     },
+    "emperor-flow-rage-heavy-9-60-narrow": {
+      "id": "emperor-flow-rage-heavy-9-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "rage",
+      "assistBlade": "heavy",
+      "overBlade": "flow",
+      "displayName": "Emperor Rage Flow H 9-60 Narrow",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-costumed-clash-4-rogueish-potluck",
+          "eventName": "Costumed Clash 4: Rogueish Potluck",
+          "date": "2026-10-31",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/costumed-clash-4-rogueish-potluck/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-flow-tread-heavy-1-70-kick": {
+      "id": "emperor-flow-tread-heavy-1-70-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-70",
+      "bit": "kick",
+      "lockChip": "emperor",
+      "mainBlade": "tread",
+      "assistBlade": "heavy",
+      "overBlade": "flow",
+      "displayName": "Emperor Tread Flow H 1-70 Kick",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-presents-the-blind-box-bonanza",
+          "eventName": "EXL Presents: The Blind Box Bonanza",
+          "date": "2026-11-08",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-presents-the-blind-box-bonanza/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-flow-whip-heavy-1-60-narrow": {
+      "id": "emperor-flow-whip-heavy-1-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "whip",
+      "assistBlade": "heavy",
+      "overBlade": "flow",
+      "displayName": "Emperor Whip Flow H 1-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-thread-128285",
+          "eventName": "X Masters 55",
+          "date": "2026-09-20",
+          "placement": 1,
+          "players": 42,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
     "emperor-flow-whip-wheel-9-60-free-ball": {
       "id": "emperor-flow-whip-wheel-9-60-free-ball",
       "line": "cx",
@@ -59844,6 +60198,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-guard-fortress-wheel-8-70-low-orb": {
+      "id": "emperor-guard-fortress-wheel-8-70-low-orb",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "8-70",
+      "bit": "low-orb",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "wheel",
+      "overBlade": "guard",
+      "displayName": "Emperor Fortress Guard W 8-70 Low Orb",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-11",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #11",
+          "date": "2026-11-15",
+          "placement": 3,
+          "players": 17,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-11/"
         }
       ],
       "usage": []
@@ -60783,6 +61165,62 @@
       ],
       "usage": []
     },
+    "emperor-outer-delta-heavy-9-60-narrow": {
+      "id": "emperor-outer-delta-heavy-9-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "outer",
+      "displayName": "Emperor Delta Outer H 9-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-lapplands-curio-cavern-clash-4",
+          "eventName": "Lappland’s Curio Cavern Clash 4!",
+          "date": "2026-11-17",
+          "placement": 1,
+          "players": 22,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/lapplands-curio-cavern-clash-4/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-outer-fortress-jaggy-3-60-low-rush": {
+      "id": "emperor-outer-fortress-jaggy-3-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "low-rush",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "jaggy",
+      "overBlade": "outer",
+      "displayName": "Emperor Fortress Outer J 3-60 Low Rush",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dragonic-overdrive-the-battle-for-luster",
+          "eventName": "Dragonic Overdrive: The battle for Luster",
+          "date": "2026-11-14",
+          "placement": 2,
+          "players": 44,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dragonic-overdrive-the-battle-for-luster/"
+        }
+      ],
+      "usage": []
+    },
     "emperor-outer-fortress-wheel-8-70-hexa": {
       "id": "emperor-outer-fortress-wheel-8-70-hexa",
       "line": "cx",
@@ -60804,6 +61242,34 @@
           "date": "2026-08-27",
           "placement": 3,
           "players": 37,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-outer-whip-heavy-9-60-free-ball": {
+      "id": "emperor-outer-whip-heavy-9-60-free-ball",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "free-ball",
+      "lockChip": "emperor",
+      "mainBlade": "whip",
+      "assistBlade": "heavy",
+      "overBlade": "outer",
+      "displayName": "Emperor Whip Outer H 9-60 Free Ball",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-the-wyborg-cup-ii-wizardbreaker-s-revenge-2026-08-20",
+          "eventName": "THE WYBORG CUP II: Wizardbreaker's Revenge",
+          "date": "2026-08-20",
+          "placement": 3,
+          "players": 19,
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
@@ -60891,6 +61357,62 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-1-50-trans-point": {
+      "id": "emperor-peak-delta-heavy-1-50-trans-point",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-50",
+      "bit": "trans-point",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 1-50 Trans Point",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-cheese",
+          "eventName": "Beyblade Cheese",
+          "date": "2026-11-14",
+          "placement": 2,
+          "players": 18,
+          "stadium": "infinity",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-cheese/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-1-60-narrow": {
+      "id": "emperor-peak-delta-heavy-1-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 1-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-lapplands-curio-cavern-clash-5",
+          "eventName": "Lappland’s Curio Cavern Clash 5!",
+          "date": "2026-11-24",
+          "placement": 2,
+          "players": 22,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/lapplands-curio-cavern-clash-5/"
         }
       ],
       "usage": []
@@ -61047,6 +61569,46 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-friday-tournament-11-6-26",
+          "eventName": "Curio Cavern Baltimore – Local Friday Tournament 11/6/26",
+          "date": "2026-11-06",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-friday-tournament-11-6-26/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-3-60-narrow": {
+      "id": "emperor-peak-delta-heavy-3-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 3-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-nebbx-side-quest-1-poke-battles",
+          "eventName": "NEBBX Side-Quest #1: Poké-Battles!",
+          "date": "2026-11-08",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/nebbx-side-quest-1-poke-battles/"
         }
       ],
       "usage": []
@@ -61075,6 +61637,158 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-6-60-narrow": {
+      "id": "emperor-peak-delta-heavy-6-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "6-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 6-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-wacky-wednesdays-901-games-10",
+          "eventName": "Beyblade X Wacky Wednesdays @ 901 Games #10",
+          "date": "2026-11-11",
+          "placement": 3,
+          "players": 10,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-wacky-wednesdays-901-games-10/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-6-70-narrow": {
+      "id": "emperor-peak-delta-heavy-6-70-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "6-70",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 6-70 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-wacky-wednesdays-901-games-8",
+          "eventName": "Beyblade X Wacky Wednesdays @ 901 Games #8",
+          "date": "2026-10-28",
+          "placement": 1,
+          "players": 6,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-wacky-wednesdays-901-games-8/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-7-60-low-rush": {
+      "id": "emperor-peak-delta-heavy-7-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "low-rush",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 7-60 Low Rush",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-across-the-river-3",
+          "eventName": "Across The River #3",
+          "date": "2026-11-28",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/across-the-river-3/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-7-60-rush": {
+      "id": "emperor-peak-delta-heavy-7-60-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "rush",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 7-60 Rush",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-super-so-spooky-beyblade-year-one",
+          "eventName": "Super So Spooky Beyblade Year One",
+          "date": "2026-10-28",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/super-so-spooky-beyblade-year-one/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-9-60-free-ball": {
+      "id": "emperor-peak-delta-heavy-9-60-free-ball",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "free-ball",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 9-60 Free Ball",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-9",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #9",
+          "date": "2026-11-01",
+          "placement": 1,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-9/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-10",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #10",
+          "date": "2026-11-08",
+          "placement": 1,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-10/"
         }
       ],
       "usage": []
@@ -61201,6 +61915,178 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-tallahassee-beyblade-monthly-tournament-toasty-taiyaki-8",
+          "eventName": "Tallahassee Beyblade Monthly Tournament @ Toasty Taiyaki 8",
+          "date": "2026-11-15",
+          "placement": 3,
+          "players": 22,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/tallahassee-beyblade-monthly-tournament-toasty-taiyaki-8/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-charlottesville-fight-club-11-venue-has-changedagain",
+          "eventName": "Charlottesville Fight Club 11. VENUE HAS CHANGED(Again)!",
+          "date": "2026-11-24",
+          "placement": 3,
+          "players": 37,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/charlottesville-fight-club-11-venue-has-changedagain/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-peak-delta-heavy-9-60-narrow": {
+      "id": "emperor-peak-delta-heavy-9-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 9-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-super-so-spooky-beyblade-year-one",
+          "eventName": "Super So Spooky Beyblade Year One",
+          "date": "2026-10-28",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/super-so-spooky-beyblade-year-one/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-super-so-spooky-beyblade-year-one",
+          "eventName": "Super So Spooky Beyblade Year One",
+          "date": "2026-10-28",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/super-so-spooky-beyblade-year-one/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-community-game-night-60-halloween-event",
+          "eventName": "DFW Beyblades Community Game Night #60 – Halloween Event",
+          "date": "2026-10-30",
+          "placement": 3,
+          "players": 63,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-community-game-night-60-halloween-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-into-the-zone-wbo-ranked-weekly-7",
+          "eventName": "Into The Zone WBO ranked weekly #7",
+          "date": "2026-10-30",
+          "placement": 1,
+          "players": 25,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/into-the-zone-wbo-ranked-weekly-7/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-bi-weekly-4",
+          "eventName": "Dave and Busters Bi-Weekly #4",
+          "date": "2026-11-05",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-bi-weekly-4/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-cheese",
+          "eventName": "Beyblade Cheese",
+          "date": "2026-11-14",
+          "placement": 3,
+          "players": 18,
+          "stadium": "infinity",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-cheese/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-blading-at-the-villas-wbo-ranked-1",
+          "eventName": "Blading at the Villas, WBO ranked #1",
+          "date": "2026-11-18",
+          "placement": 2,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/blading-at-the-villas-wbo-ranked-1/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-neophoenix-qacl-3",
+          "eventName": "Neophoenix @ QACL #3",
+          "date": "2026-11-28",
+          "placement": 1,
+          "players": 75,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/neophoenix-qacl-3/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-vanguard-monthly-ranked",
+          "eventName": "Beyblade  X Vanguard -Monthly Ranked",
+          "date": "2026-11-29",
+          "placement": 1,
+          "players": 17,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-vanguard-monthly-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-cc-bladers-beys-n-beaches-not-freeelo-3",
+          "eventName": "CC BLADER’S BEYS N BEACHES NOT-FREEELO #3",
+          "date": "2026-11-29",
+          "placement": 2,
+          "players": 9,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/cc-bladers-beys-n-beaches-not-freeelo-3/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-cc-bladers-beys-n-beaches-4",
+          "eventName": "CC BLADER’S BEYS N BEACHES #4",
+          "date": "2026-12-05",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/cc-bladers-beys-n-beaches-4/"
         }
       ],
       "usage": []
@@ -61261,6 +62147,174 @@
       ],
       "usage": []
     },
+    "emperor-tough-fortress-heavy-7-60-hexa": {
+      "id": "emperor-tough-fortress-heavy-7-60-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "hexa",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "heavy",
+      "overBlade": "tough",
+      "displayName": "Emperor Fortress Tough H 7-60 Hexa",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-lapplands-curio-cavern-clash-2",
+          "eventName": "Lappland’s Curio Cavern Clash 2!",
+          "date": "2026-11-03",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/lapplands-curio-cavern-clash-2/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-tough-fortress-wheel-9-60-hexa": {
+      "id": "emperor-tough-fortress-wheel-9-60-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "hexa",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "wheel",
+      "overBlade": "tough",
+      "displayName": "Emperor Fortress Tough W 9-60 Hexa",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-thanksgiving-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Thanksgiving 2026 Edition)",
+          "date": "2026-11-24",
+          "placement": 2,
+          "players": 22,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-thanksgiving-2026-edition/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-tough-tread-gravity-8-70-yielding": {
+      "id": "emperor-tough-tread-gravity-8-70-yielding",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "8-70",
+      "bit": "yielding",
+      "lockChip": "emperor",
+      "mainBlade": "tread",
+      "assistBlade": "gravity",
+      "overBlade": "tough",
+      "displayName": "Emperor Tread Tough G 8-70 Yielding",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-cheese",
+          "eventName": "Beyblade Cheese",
+          "date": "2026-11-14",
+          "placement": 3,
+          "players": 18,
+          "stadium": "infinity",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-cheese/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-tough-tread-heavy-5-60-low-orb": {
+      "id": "emperor-tough-tread-heavy-5-60-low-orb",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-60",
+      "bit": "low-orb",
+      "lockChip": "emperor",
+      "mainBlade": "tread",
+      "assistBlade": "heavy",
+      "overBlade": "tough",
+      "displayName": "Emperor Tread Tough H 5-60 Low Orb",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-cosmic-hearth-games-biweekly-3-b5b2",
+          "eventName": "Cosmic Hearth Games – BiWeekly #3 – B5B2",
+          "date": "2026-11-24",
+          "placement": 3,
+          "players": 22,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/cosmic-hearth-games-biweekly-3-b5b2/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-tough-tread-heavy-9-60-hexa": {
+      "id": "emperor-tough-tread-heavy-9-60-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "hexa",
+      "lockChip": "emperor",
+      "mainBlade": "tread",
+      "assistBlade": "heavy",
+      "overBlade": "tough",
+      "displayName": "Emperor Tread Tough H 9-60 Hexa",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-southwest-showdown-2",
+          "eventName": "Southwest SHOWDOWN #2",
+          "date": "2026-11-15",
+          "placement": 3,
+          "players": 16,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/southwest-showdown-2/"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-tough-tread-heavy-9-70-hexa": {
+      "id": "emperor-tough-tread-heavy-9-70-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-70",
+      "bit": "hexa",
+      "lockChip": "emperor",
+      "mainBlade": "tread",
+      "assistBlade": "heavy",
+      "overBlade": "tough",
+      "displayName": "Emperor Tread Tough H 9-70 Hexa",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-mcb-bbx-s3-ranked-event-3",
+          "eventName": "RCB & MCB BBX S3 RANKED EVENT #3",
+          "date": "2026-11-01",
+          "placement": 3,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-mcb-bbx-s3-ranked-event-3/"
+        }
+      ],
+      "usage": []
+    },
     "emperor-tough-whip-heavy-4-50-wall-wedge": {
       "id": "emperor-tough-whip-heavy-4-50-wall-wedge",
       "line": "cx",
@@ -61285,6 +62339,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "emperor-weight-delta-heavy-9-60-narrow": {
+      "id": "emperor-weight-delta-heavy-9-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "weight",
+      "displayName": "Emperor Delta Weight H 9-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-lapplands-curio-cavern-clash-6",
+          "eventName": "Lappland’s Curio Cavern Clash 6!",
+          "date": "2026-12-01",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/lapplands-curio-cavern-clash-6/"
         }
       ],
       "usage": []
@@ -61624,6 +62706,32 @@
           "eventId": "wbo-challonge-2op28muv",
           "eventName": "DFW Beyblades Community Game Night #19 Results",
           "date": "2025-12-14",
+          "placement": 3,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "fox-break-hurricane-heavy-9-60-low-rush": {
+      "id": "fox-break-hurricane-heavy-9-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-rush",
+      "lockChip": "fox",
+      "mainBlade": "hurricane",
+      "assistBlade": "heavy",
+      "overBlade": "break",
+      "displayName": "Fox Hurricane Break H 9-60 Low Rush",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-pid-1938122",
+          "eventName": "Dark depths games beyblade x tournament",
+          "date": "2026-10-09",
           "placement": 3,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
@@ -76207,6 +77315,59 @@
           "placement": 2,
           "players": 36,
           "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "hells-flow-rage-heavy-1-60-kick": {
+      "id": "hells-flow-rage-heavy-1-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "kick",
+      "lockChip": "hells",
+      "mainBlade": "rage",
+      "assistBlade": "heavy",
+      "overBlade": "flow",
+      "displayName": "Hells Rage Flow H 1-60 Kick",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-thread-125372",
+          "eventName": "X Masters 47",
+          "date": "2026-05-10",
+          "placement": 3,
+          "players": 26,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "hells-flow-rage-wheel-7-60-level": {
+      "id": "hells-flow-rage-wheel-7-60-level",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "level",
+      "lockChip": "hells",
+      "mainBlade": "rage",
+      "assistBlade": "wheel",
+      "overBlade": "flow",
+      "displayName": "Hells Rage Flow W 7-60 Level",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-pid-1938122",
+          "eventName": "Dark depths games beyblade x tournament",
+          "date": "2026-10-09",
+          "placement": 3,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -138760,6 +139921,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-thread-125225",
+          "eventName": "Bey Battle at The Fort #2",
+          "date": "2026-04-26",
+          "placement": 2,
+          "players": 13,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-thread-125552",
           "eventName": "DFW Beyblades Community Game Night #36",
           "date": "2026-05-08",
@@ -138882,6 +140055,32 @@
           "placement": 2,
           "players": 35,
           "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "ragna-flow-rage-heavy-9-60-point": {
+      "id": "ragna-flow-rage-heavy-9-60-point",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "point",
+      "lockChip": "ragna",
+      "mainBlade": "rage",
+      "assistBlade": "heavy",
+      "overBlade": "flow",
+      "displayName": "Ragna Rage Flow H 9-60 Point",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-pid-1922078",
+          "eventName": "Dark DepthsGames back From the Depths",
+          "date": "2026-04-24",
+          "placement": 1,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -219271,6 +220470,34 @@
       ],
       "usage": []
     },
+    "unicorn-peak-delta-heavy-3-60-rush": {
+      "id": "unicorn-peak-delta-heavy-3-60-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "rush",
+      "lockChip": "unicorn",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Unicorn Delta Peak H 3-60 Rush",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-thread-126951",
+          "eventName": "Hodag Cup 1",
+          "date": "2026-07-22",
+          "placement": 3,
+          "players": 5,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
     "unicorn-peak-delta-heavy-4-50-jolt": {
       "id": "unicorn-peak-delta-heavy-4-50-jolt",
       "line": "cx",
@@ -223256,6 +224483,62 @@
       ],
       "usage": []
     },
+    "valkyrie-peak-delta-heavy-1-60-free-flat": {
+      "id": "valkyrie-peak-delta-heavy-1-60-free-flat",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "free-flat",
+      "lockChip": "valkyrie",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Valkyrie Delta Peak H 1-60 Free Flat",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly-november-30th",
+          "eventName": "InBEYsion Weekly November 30th",
+          "date": "2026-11-30",
+          "placement": 1,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly-november-30th/"
+        }
+      ],
+      "usage": []
+    },
+    "valkyrie-peak-delta-heavy-1-60-narrow": {
+      "id": "valkyrie-peak-delta-heavy-1-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "narrow",
+      "lockChip": "valkyrie",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Valkyrie Delta Peak H 1-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-bird-is-cooked-a-beyblade-x-thanksgiving-special",
+          "eventName": "THE BIRD IS COOKED: A Beyblade X Thanksgiving Special",
+          "date": "2026-11-22",
+          "placement": 3,
+          "players": 22,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-bird-is-cooked-a-beyblade-x-thanksgiving-special/"
+        }
+      ],
+      "usage": []
+    },
     "valkyrie-peak-delta-heavy-3-60-kick": {
       "id": "valkyrie-peak-delta-heavy-3-60-kick",
       "line": "cx",
@@ -223308,6 +224591,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "valkyrie-peak-delta-heavy-9-60-free-ball": {
+      "id": "valkyrie-peak-delta-heavy-9-60-free-ball",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "free-ball",
+      "lockChip": "valkyrie",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Valkyrie Delta Peak H 9-60 Free Ball",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-12",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #12",
+          "date": "2026-11-22",
+          "placement": 2,
+          "players": 13,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-12/"
         }
       ],
       "usage": []
@@ -223372,6 +224683,74 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-brayans-domain",
+          "eventName": "Brayan’s Domain",
+          "date": "2026-12-03",
+          "placement": 1,
+          "players": 16,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/brayans-domain/"
+        }
+      ],
+      "usage": []
+    },
+    "valkyrie-peak-delta-heavy-9-60-narrow": {
+      "id": "valkyrie-peak-delta-heavy-9-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "narrow",
+      "lockChip": "valkyrie",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Valkyrie Delta Peak H 9-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-hit-zone-s1e17-ft-t-wrecks-extinction-event",
+          "eventName": "HIT ZONE S1E17 ft T-Wrecks: EXTINCTION EVENT!",
+          "date": "2026-11-28",
+          "placement": 2,
+          "players": 85,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/hit-zone-s1e17-ft-t-wrecks-extinction-event/"
+        }
+      ],
+      "usage": []
+    },
+    "valkyrie-peak-delta-wheel-9-60-kick": {
+      "id": "valkyrie-peak-delta-wheel-9-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "kick",
+      "lockChip": "valkyrie",
+      "mainBlade": "delta",
+      "assistBlade": "wheel",
+      "overBlade": "peak",
+      "displayName": "Valkyrie Delta Peak W 9-60 Kick",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-191",
+          "eventName": "DFW Beyblades Weekly Tournament #191",
+          "date": "2026-12-03",
+          "placement": 3,
+          "players": 13,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-191/"
         }
       ],
       "usage": []
@@ -272999,11 +274378,6 @@
       "ctx": "wbo-thread-124722"
     },
     {
-      "line": "RagnaRage FH9-60P (first and second)",
-      "reason": "blade non risolto: \"RagnaRage FH\" (CX o nome ignoto)",
-      "ctx": "wbo-pid-1922078 1°"
-    },
-    {
       "line": "BahametBlitz BH1-50J (first and second)",
       "reason": "blade non risolto: \"BahametBlitz BH\" (CX o nome ignoto)",
       "ctx": "wbo-pid-1922078 3°"
@@ -273012,16 +274386,6 @@
       "line": "SilverWolf 9-60Wide Ball (First Stage & Final Stage)",
       "reason": "bit/sigla non risolto: \"Wide Ball\"",
       "ctx": "wbo-thread-125370 2°"
-    },
-    {
-      "line": "RagnaRage FH4-50K (Swiss & Final)",
-      "reason": "blade non risolto: \"RagnaRage FH\" (CX o nome ignoto)",
-      "ctx": "wbo-thread-125225 2°"
-    },
-    {
-      "line": "HellsRage FH1-60K (First Stage & Final Stage)",
-      "reason": "blade non risolto: \"HellsRage FH\" (CX o nome ignoto)",
-      "ctx": "wbo-thread-125372 3°"
     },
     {
       "line": "Impulse Events - Firered Saga 2",
@@ -273039,19 +274403,9 @@
       "ctx": "wbo-dallas-beyblade-association-hasbro-s-animal-planet-cx-4-2026-05-16 1°"
     },
     {
-      "line": "EmperorBlitz FK1-50R (First & Final Stage)",
-      "reason": "blade non risolto: \"EmperorBlitz FK\" (CX o nome ignoto)",
-      "ctx": "wbo-pid-1926644 2°"
-    },
-    {
       "line": "Fun Format Friday: Swap Deck",
       "reason": "nessun marcatore di piazzamento (deck list senza podio)",
       "ctx": "wbo-thread-125303"
-    },
-    {
-      "line": "EmperorDelta FH1-50K",
-      "reason": "blade non risolto: \"EmperorDelta FH\" (CX o nome ignoto)",
-      "ctx": "wbo-imperial-sins-the-9th-ghostcircle-of-hexa-challonge-bracket-2026-05-28 3°"
     },
     {
       "line": "SilverWolf 1-80 (First Stage & Final Stage)",
@@ -273114,16 +274468,6 @@
       "ctx": "wbo-thread-126964 2°"
     },
     {
-      "line": "UnicornDelta PH3-60R (First Stage)",
-      "reason": "blade non risolto: \"UnicornDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-thread-126951 3°"
-    },
-    {
-      "line": "EmperorBlitz BH4-60H (First & Final Stage)",
-      "reason": "blade non risolto: \"EmperorBlitz BH\" (CX o nome ignoto)",
-      "ctx": "wbo-thread-127068 1°"
-    },
-    {
       "line": "Requiem of Fire - Blading in heat",
       "reason": "oltre-cutoff (0026-07-26)",
       "ctx": "wbo-thread-127042"
@@ -273139,11 +274483,6 @@
       "ctx": "wbo-thread-127115 3°"
     },
     {
-      "line": "BrachioDelta OH1-50K (First & Final Stage)",
-      "reason": "blade non risolto: \"BrachioDelta OH\" (CX o nome ignoto)",
-      "ctx": "wbo-thread-127365 2°"
-    },
-    {
       "line": "DrakeBlast Heavy9-60 (First Stage & Final Stage)",
       "reason": "bit mancante dopo il ratchet",
       "ctx": "wbo-thread-127393 2°"
@@ -273154,24 +274493,9 @@
       "ctx": "wbo-thread-127187"
     },
     {
-      "line": "EmperorWhip OH9-60Fb",
-      "reason": "blade non risolto: \"EmperorWhip OH\" (CX o nome ignoto)",
-      "ctx": "wbo-the-wyborg-cup-ii-wizardbreaker-s-revenge-2026-08-20 3°"
-    },
-    {
       "line": "Guruda 6-60K (First Stage & Final Stage)",
       "reason": "blade non risolto: \"Guruda\" (CX o nome ignoto)",
       "ctx": "wbo-pid-1936339 3°"
-    },
-    {
-      "line": "- EmperorFortress FH3-60O (First Stage & Final Stage)",
-      "reason": "blade non risolto: \"EmperorFortress FH\" (CX o nome ignoto)",
-      "ctx": "wbo-pid-1936815 3°"
-    },
-    {
-      "line": "- EmperorWhip FH1-60Nr (First Stage & Final Stage)",
-      "reason": "blade non risolto: \"EmperorWhip FH\" (CX o nome ignoto)",
-      "ctx": "wbo-thread-128285 1°"
     },
     {
       "line": "BlastHeavy 9-60Kick",
@@ -273182,11 +274506,6 @@
       "line": "Blast Eclipse H 9-60 Kick",
       "reason": "blade non risolto: \"Blast Eclipse H\" (CX o nome ignoto)",
       "ctx": "wbo-thread-128444 2°"
-    },
-    {
-      "line": "BrachioWhip OW9-60R",
-      "reason": "blade non risolto: \"BrachioWhip OW\" (CX o nome ignoto)",
-      "ctx": "wbo-pid-1932101 1°"
     },
     {
       "line": "Winning combos for UBX Layton Utah warehouse #3",
@@ -273224,21 +274543,6 @@
       "ctx": "wbo-pid-1937986 3°"
     },
     {
-      "line": "Hurricane Fox BH9-60LR",
-      "reason": "blade non risolto: \"Hurricane Fox BH\" (CX o nome ignoto)",
-      "ctx": "wbo-pid-1938122 3°"
-    },
-    {
-      "line": "HellsRage FW7-60L",
-      "reason": "blade non risolto: \"HellsRage FW\" (CX o nome ignoto)",
-      "ctx": "wbo-pid-1938122 3°"
-    },
-    {
-      "line": "EmperorDelta FH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta FH\" (CX o nome ignoto)",
-      "ctx": "wbo-thread-129399 3°"
-    },
-    {
       "line": "Supress Superion 3-60K",
       "reason": "blade non risolto: \"Supress Superion\" (CX o nome ignoto)",
       "ctx": "wbo-pid-1942198 2°"
@@ -273269,26 +274573,6 @@
       "ctx": "wbo-site-beyblade-x-wacky-wednesdays-901-games-8 1°"
     },
     {
-      "line": "EmperorDelta PH6-70Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-wacky-wednesdays-901-games-8 1°"
-    },
-    {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-super-so-spooky-beyblade-year-one 1°"
-    },
-    {
-      "line": "EmperorDelta PH7-60R",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-super-so-spooky-beyblade-year-one 2°"
-    },
-    {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-super-so-spooky-beyblade-year-one 3°"
-    },
-    {
       "line": "KnightShield (Version 2.0) 1-60H",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-swcbl-hop-vine-cup-3-monthly-tournament 2°"
@@ -273302,16 +274586,6 @@
       "line": "NormalDelta PH9-60K",
       "reason": "blade non risolto: \"NormalDelta PH\" (CX o nome ignoto)",
       "ctx": "wbo-site-gambits-arena-5 3°"
-    },
-    {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-dfw-beyblades-community-game-night-60-halloween-event 3°"
-    },
-    {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-into-the-zone-wbo-ranked-weekly-7 1°"
     },
     {
       "line": "NormalBlitz BH1-50R",
@@ -273339,19 +274613,9 @@
       "ctx": "wbo-site-beyknights-fall-2026-4 2°"
     },
     {
-      "line": "EmperorRage FH9-60Nr",
-      "reason": "blade non risolto: \"EmperorRage FH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-costumed-clash-4-rogueish-potluck 2°"
-    },
-    {
       "line": "NormalBlast H9-60LR",
       "reason": "blade non risolto: \"NormalBlast H\" (CX o nome ignoto)",
       "ctx": "wbo-site-costumed-clash-4-trick-or-treat-gauntlet 2°"
-    },
-    {
-      "line": "EmperorFortress BH9-60UF",
-      "reason": "blade non risolto: \"EmperorFortress BH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-costumed-clash-4-trick-or-treat-gauntlet 3°"
     },
     {
       "line": "BisonValor R",
@@ -273367,11 +274631,6 @@
       "line": "KnightShield (Version 2.0) 9-60K",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-shark-adventures-8 3°"
-    },
-    {
-      "line": "EmperorDelta PH9-60FB",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-sweaty-sundays-901-games-9 1°"
     },
     {
       "line": "NormalWhip BK1-50LF",
@@ -273392,11 +274651,6 @@
       "line": "HeavensRing M-85FB",
       "reason": "nessun ratchet e nessuna parte integrata riconosciuta (riga non-combo?)",
       "ctx": "wbo-site-exl-i-solstice-week-3 2°"
-    },
-    {
-      "line": "EmperorTread TH9-70H",
-      "reason": "blade non risolto: \"EmperorTread TH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-rcb-mcb-bbx-s3-ranked-event-3 3°"
     },
     {
       "line": "KnightShield (Version 2.0) 1-60FB",
@@ -273427,11 +274681,6 @@
       "line": "BisonValor FB",
       "reason": "nessun ratchet e nessuna parte integrata riconosciuta (riga non-combo?)",
       "ctx": "wbo-site-benbale-x-brawl10 3°"
-    },
-    {
-      "line": "EmperorFortress TH7-60H",
-      "reason": "blade non risolto: \"EmperorFortress TH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-lapplands-curio-cavern-clash-2 3°"
     },
     {
       "line": "KnightShield (Version 2.0) 1-60FB",
@@ -273499,11 +274748,6 @@
       "ctx": "wbo-site-bricks-heroes-weekly-beyblade-x-november-5th 1°"
     },
     {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-dave-and-busters-bi-weekly-4 3°"
-    },
-    {
       "line": "KnightShield (Version 2.0) 1-60Nr",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-pyrolumes-bbx-13 1°"
@@ -273512,11 +274756,6 @@
       "line": "BisonValor FB",
       "reason": "nessun ratchet e nessuna parte integrata riconosciuta (riga non-combo?)",
       "ctx": "wbo-site-pyrolumes-bbx-13 1°"
-    },
-    {
-      "line": "EmperorDelta PH3-60LR",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-curio-cavern-baltimore-local-friday-tournament-11-6-26 2°"
     },
     {
       "line": "BisonValor FB",
@@ -273554,19 +274793,9 @@
       "ctx": "wbo-site-no-limit-blading-25 2°"
     },
     {
-      "line": "EmperorBlitz BH9-60K",
-      "reason": "blade non risolto: \"EmperorBlitz BH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-vortex-grand-prix-anifair-2026 2°"
-    },
-    {
       "line": "NormalBlitz BH1-50LR",
       "reason": "blade non risolto: \"NormalBlitz BH\" (CX o nome ignoto)",
       "ctx": "wbo-site-beyblade-x-bad-machines-11-the-superion-spider-man-and-hulk 1°"
-    },
-    {
-      "line": "EmperorDelta PH9-60FB",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-sweaty-sundays-901-games-10 1°"
     },
     {
       "line": "KnightShield (Version 2.0) 3-60LR",
@@ -273574,19 +274803,9 @@
       "ctx": "wbo-site-boba-beys-ranked-11-08-26 2°"
     },
     {
-      "line": "EmperorTread FH1-70K",
-      "reason": "blade non risolto: \"EmperorTread FH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-exl-presents-the-blind-box-bonanza 1°"
-    },
-    {
       "line": "NormalBlast F5-60L",
       "reason": "blade non risolto: \"NormalBlast F\" (CX o nome ignoto)",
       "ctx": "wbo-site-exl-presents-the-blind-box-bonanza 2°"
-    },
-    {
-      "line": "EmperorDelta PH3-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-nebbx-side-quest-1-poke-battles 1°"
     },
     {
       "line": "HorusShatter Op",
@@ -273679,11 +274898,6 @@
       "ctx": "wbo-site-beyblade-x-wacky-wednesdays-901-games-10 1°"
     },
     {
-      "line": "EmperorDelta PH6-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-wacky-wednesdays-901-games-10 3°"
-    },
-    {
       "line": "NormalEclipse D5-80K",
       "reason": "blade non risolto: \"NormalEclipse D\" (CX o nome ignoto)",
       "ctx": "wbo-site-beyblade-x-wacky-wednesdays-901-games-10 3°"
@@ -273729,33 +274943,13 @@
       "ctx": "wbo-site-curio-cavern-baltimore-local-friday-tournament-11-13-26 3°"
     },
     {
-      "line": "EmperorDelta PH1-50TP",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-cheese 2°"
-    },
-    {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-cheese 3°"
-    },
-    {
       "line": "KnightShield (Version 2.0) 1-60FB",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-beyblade-cheese 3°"
     },
     {
-      "line": "EmperorTread TG8-70Y",
-      "reason": "blade non risolto: \"EmperorTread TG\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-cheese 3°"
-    },
-    {
       "line": "NormalBrush F4-50FF",
       "reason": "blade non risolto: \"NormalBrush F\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-trentino-alto-adige-prima-ranked-2026 2°"
-    },
-    {
-      "line": "EmperorDelta FH3-60FB",
-      "reason": "blade non risolto: \"EmperorDelta FH\" (CX o nome ignoto)",
       "ctx": "wbo-site-beyblade-x-trentino-alto-adige-prima-ranked-2026 2°"
     },
     {
@@ -273767,11 +274961,6 @@
       "line": "KnightShield (Version 2.0) 9-60Nr",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-11-14-26 3°"
-    },
-    {
-      "line": "EmperorFortress OJ3-60LR",
-      "reason": "blade non risolto: \"EmperorFortress OJ\" (CX o nome ignoto)",
-      "ctx": "wbo-site-dragonic-overdrive-the-battle-for-luster 2°"
     },
     {
       "line": "NormalBlitz BK9-60LF",
@@ -273819,11 +275008,6 @@
       "ctx": "wbo-site-beyblade-x-sweaty-sundays-901-games-11 1°"
     },
     {
-      "line": "EmperorFortress GW8-70LO",
-      "reason": "blade non risolto: \"EmperorFortress GW\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-sweaty-sundays-901-games-11 3°"
-    },
-    {
       "line": "BisonValor K",
       "reason": "nessun ratchet e nessuna parte integrata riconosciuta (riga non-combo?)",
       "ctx": "wbo-site-exl-i-solstice-week-4 2°"
@@ -273854,16 +275038,6 @@
       "ctx": "wbo-site-southwest-showdown-2 2°"
     },
     {
-      "line": "EmperorTread TH9-60H",
-      "reason": "blade non risolto: \"EmperorTread TH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-southwest-showdown-2 3°"
-    },
-    {
-      "line": "EmperorDelta PH9-60K",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-tallahassee-beyblade-monthly-tournament-toasty-taiyaki-8 3°"
-    },
-    {
       "line": "NormalBlast W9-60L",
       "reason": "blade non risolto: \"NormalBlast W\" (CX o nome ignoto)",
       "ctx": "wbo-site-vinbowl-1 1°"
@@ -273877,11 +275051,6 @@
       "line": "NormalBlast W0-70H",
       "reason": "blade non risolto: \"NormalBlast W\" (CX o nome ignoto)",
       "ctx": "wbo-site-casual-tuesday-infinity-hp-tcg-3 1°"
-    },
-    {
-      "line": "EmperorDelta OH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta OH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-lapplands-curio-cavern-clash-4 1°"
     },
     {
       "line": "KnightShield (Version 2.0) 1-60FB",
@@ -273912,11 +275081,6 @@
       "line": "NormalBlast H9-60FB",
       "reason": "blade non risolto: \"NormalBlast H\" (CX o nome ignoto)",
       "ctx": "wbo-site-blading-at-the-villas-wbo-ranked-1 1°"
-    },
-    {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-blading-at-the-villas-wbo-ranked-1 2°"
     },
     {
       "line": "NormalBrush H7-70LR",
@@ -273964,16 +275128,6 @@
       "ctx": "wbo-site-superstar-card-gaming-local-tournament-11-21-26 1°"
     },
     {
-      "line": "EmperorBlitz BH1-50LR",
-      "reason": "blade non risolto: \"EmperorBlitz BH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-sweaty-sundays-901-games-12 1°"
-    },
-    {
-      "line": "ValkyrieDelta PH9-60FB",
-      "reason": "blade non risolto: \"ValkyrieDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-sweaty-sundays-901-games-12 2°"
-    },
-    {
       "line": "KnightShield (Version 2.0) 3-60Nr",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-cc-bladers-beys-n-beaches-freeelo-1 1°"
@@ -274014,11 +275168,6 @@
       "ctx": "wbo-site-the-bird-is-cooked-a-beyblade-x-thanksgiving-special 3°"
     },
     {
-      "line": "ValkyrieDelta PH1-60Nr",
-      "reason": "blade non risolto: \"ValkyrieDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-the-bird-is-cooked-a-beyblade-x-thanksgiving-special 3°"
-    },
-    {
       "line": "BisonValor RA",
       "reason": "nessun ratchet e nessuna parte integrata riconosciuta (riga non-combo?)",
       "ctx": "wbo-site-xbl3-cs19-%e2%9c%a6-back-to-beysics 2°"
@@ -274034,16 +275183,6 @@
       "ctx": "wbo-site-inbeysion-weekly-november-23rd 3°"
     },
     {
-      "line": "EmperorDelta PH9-60K",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-charlottesville-fight-club-11-venue-has-changedagain 3°"
-    },
-    {
-      "line": "EmperorTread TH5-60LO",
-      "reason": "blade non risolto: \"EmperorTread TH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-cosmic-hearth-games-biweekly-3-b5b2 3°"
-    },
-    {
       "line": "KnightShield (Version 2.0) 9-60B",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-cosmic-hearth-games-biweekly-3-b5b2 3°"
@@ -274054,19 +275193,9 @@
       "ctx": "wbo-site-dave-and-busters-rdu-week-night-ranked-3-whale-of-a-good-time 1°"
     },
     {
-      "line": "EmperorDelta PH1-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-lapplands-curio-cavern-clash-5 2°"
-    },
-    {
       "line": "KnightShield (Version 2.0) 3-60FB",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-lapplands-curio-cavern-clash-5 2°"
-    },
-    {
-      "line": "EmperorFortress TW9-60H",
-      "reason": "blade non risolto: \"EmperorFortress TW\" (CX o nome ignoto)",
-      "ctx": "wbo-site-rocket-city-bladers-weekly-beyjam-thanksgiving-2026-edition 2°"
     },
     {
       "line": "NormalTread TQ5-50W",
@@ -274104,11 +275233,6 @@
       "ctx": "wbo-site-goblins-gauntlet-1 2°"
     },
     {
-      "line": "EmperorDelta PH7-60LR",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-across-the-river-3 2°"
-    },
-    {
       "line": "KnightShield (Version 2.0) 9-60FB",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-11-28-26 2°"
@@ -274124,19 +275248,9 @@
       "ctx": "wbo-site-hit-zone-s1e17-ft-t-wrecks-extinction-event 2°"
     },
     {
-      "line": "ValkyrieDelta PH9-60Nr",
-      "reason": "blade non risolto: \"ValkyrieDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-hit-zone-s1e17-ft-t-wrecks-extinction-event 2°"
-    },
-    {
       "line": "NormalTread TH5-60FB",
       "reason": "blade non risolto: \"NormalTread TH\" (CX o nome ignoto)",
       "ctx": "wbo-site-llt-open-locals-3v3 3°"
-    },
-    {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-neophoenix-qacl-3 1°"
     },
     {
       "line": "KnightShield (Version 2.0) 1-60Nr",
@@ -274169,11 +275283,6 @@
       "ctx": "wbo-site-yknow-i-really-appreciate-the-nuance-and-work-that-went-into-curating-this-format 3°"
     },
     {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-beyblade-x-vanguard-monthly-ranked 1°"
-    },
-    {
       "line": "NormalDelta PH4-50K",
       "reason": "blade non risolto: \"NormalDelta PH\" (CX o nome ignoto)",
       "ctx": "wbo-site-beyblade-x-vanguard-monthly-ranked 2°"
@@ -274189,11 +275298,6 @@
       "ctx": "wbo-site-blading-in-the-grid-zone 2°"
     },
     {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-cc-bladers-beys-n-beaches-not-freeelo-3 2°"
-    },
-    {
       "line": "MeteorDragoon M-65E",
       "reason": "nessun ratchet e nessuna parte integrata riconosciuta (riga non-combo?)",
       "ctx": "wbo-site-dfw-beyblades-weekly-tournament-189 1°"
@@ -274202,16 +275306,6 @@
       "line": "KnightShield (Version 2.0) 9-60H",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-ptl-beyblade-x-vol-13 1°"
-    },
-    {
-      "line": "ValkyrieDelta PH1-60FF",
-      "reason": "blade non risolto: \"ValkyrieDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-inbeysion-weekly-november-30th 1°"
-    },
-    {
-      "line": "EmperorDelta WH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta WH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-lapplands-curio-cavern-clash-6 3°"
     },
     {
       "line": "KnightShield (Version 2.0) 9-60Nr",
@@ -274259,16 +275353,6 @@
       "ctx": "wbo-site-bursting-blades-at-the-conclave-51 2°"
     },
     {
-      "line": "ValkyrieDelta PH9-60K",
-      "reason": "blade non risolto: \"ValkyrieDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-brayans-domain 1°"
-    },
-    {
-      "line": "ValkyrieDelta PW9-60K",
-      "reason": "blade non risolto: \"ValkyrieDelta PW\" (CX o nome ignoto)",
-      "ctx": "wbo-site-dfw-beyblades-weekly-tournament-191 3°"
-    },
-    {
       "line": "SiegSuperion 7-60MT",
       "reason": "bit/sigla non risolto: \"MT\"",
       "ctx": "wbo-site-curio-cavern-baltimore-local-friday-tournament-12-4-26 1°"
@@ -274287,11 +275371,6 @@
       "line": "KnightShield (Version 2.0) 3-60Nr",
       "reason": "blade non risolto: \"KnightShield (Version 2.0)\" (CX o nome ignoto)",
       "ctx": "wbo-site-cc-bladers-beys-n-beaches-4 1°"
-    },
-    {
-      "line": "EmperorDelta PH9-60Nr",
-      "reason": "blade non risolto: \"EmperorDelta PH\" (CX o nome ignoto)",
-      "ctx": "wbo-site-cc-bladers-beys-n-beaches-4 3°"
     },
     {
       "line": "KnightShield (Version 2.0) 9-60FB",
@@ -274352,8 +275431,8 @@
   "stats": {
     "events": 2095,
     "eventsWithPodium": 1715,
-    "combosResolved": 3599,
-    "placements": 18146,
-    "unresolved": 643
+    "combosResolved": 3641,
+    "placements": 18206,
+    "unresolved": 583
   }
 }

@@ -47,6 +47,12 @@ check('CX "PegasusBlast Wheel1-50Hexa"', comboId(r, 'PegasusBlast Wheel1-50Hexa'
 check('CX assist a nome intero "KrakenWriggle Heavy9-60Orb"', comboId(r, 'KrakenWriggle Heavy9-60Orb') === 'kraken-wriggle-heavy-9-60-orb');
 check('CX Expand over+assist gluati "BahamutBlitz FlowKnuckle1-50Bound Spike"',
   comboId(r, 'BahamutBlitz FlowKnuckle1-50Bound Spike') === 'bahamut-flow-blitz-knuckle-1-50-bound-spike');
+// Sigla over+assist (data/cx-sigle.json, dai nomi ufficiali): "BK" = Break + Knuckle, nome del prodotto CX-13.
+check('CX sigla over+assist "BahamutBlitz BK1-50I" = BahamutBlitz FlowKnuckle con Break',
+  comboId(r, 'BahamutBlitz BK1-50I') === comboId(r, 'BahamutBlitz BreakKnuckle1-50I') && comboId(r, 'BahamutBlitz BK1-50I') !== null);
+check('CX sigla over+assist "EmperorDelta PH3-60LR" = EmperorDelta PeakHeavy',
+  comboId(r, 'EmperorDelta PH3-60LR') !== null && comboId(r, 'EmperorDelta PH3-60LR') === comboId(r, 'EmperorDelta PeakHeavy3-60LR'));
+check('CX sigla con lettera fuori tabella "EmperorDelta PX3-60LR" → unresolved', isUnresolved(r, 'EmperorDelta PX3-60LR'));
 check('CX Expand over+assist gluati "ValkyrieBlitz BreakHeavy 9-60 Orb"',
   comboId(r, 'ValkyrieBlitz BreakHeavy 9-60 Orb') === 'valkyrie-break-blitz-heavy-9-60-orb');
 check('CX order-agnostic: "Dran Brave S" e "Courage Dran S" (Western) → stesso id',
@@ -78,7 +84,7 @@ check('BX prefisso-username "Beezo PhoenixWing 3-60 Rush" → phoenix-wing', com
 
 // --- Devono restare unresolved (conservativo: niente combo inventate) ---
 check('Refuso "SliverWolf 9-60 Hexa" → unresolved', isUnresolved(r, 'SliverWolf 9-60 Hexa'));
-check('CX senza assist "BahamutBlitz BK1-50I" → unresolved', isUnresolved(r, 'BahamutBlitz BK1-50I'));
+
 check('BX ambiguo per variante "Lightning L-Drago 5-60 Rush" → unresolved', isUnresolved(r, 'Lightning L-Drago 5-60 Rush'));
 check('Dato mancante "Courage Dran ?3-60Low Flat" → unresolved', isUnresolved(r, 'Courage Dran ?3-60Low Flat'));
 const bgTk = parseComboLine(r, 'BulletGriffon TK (Both Stages)');
