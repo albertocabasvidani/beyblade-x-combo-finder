@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T03:03:42.076Z",
+  "lastUpdated": "2026-12-10T03:03:19.476Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -225,50 +225,6 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-10-25"
-    },
-    {
-      "id": "aero-pegasus-7-60-rubber-accel",
-      "line": "bx",
-      "blade": "aero-pegasus",
-      "ratchet": "7-60",
-      "bit": "rubber-accel",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Aero Pegasus 7-60 Rubber Accel",
-      "type": "attack",
-      "score": 0,
-      "scoreBreakdown": {
-        "performance": 0,
-        "presence": 0,
-        "corroboration": 0,
-        "tournamentEvents": 0,
-        "wins": 0,
-        "topCutAppearances": 0
-      },
-      "tags": [
-        "theory-only"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "MetaBeys — LGHS Ranked Invitational",
-          "url": "https://www.metabeys.com/events/1765914657782",
-          "weight": 1,
-          "date": "2025-11-30"
-        }
-      ],
-      "dateAdded": "2026-06-18",
-      "dateUpdated": "2026-12-01",
-      "evidence": {
-        "placements": [],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {},
-      "archivedReason": "no-fresh-evidence (cutoff 365d)",
-      "archivedDate": "2026-12-01"
     },
     {
       "id": "aero-pegasus-7-70-point",
@@ -2174,50 +2130,6 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-16"
-    },
-    {
-      "id": "cobalt-drake-6-60-rush",
-      "line": "bx",
-      "blade": "cobalt-drake",
-      "ratchet": "6-60",
-      "bit": "rush",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Cobalt Drake 6-60 Rush",
-      "type": "attack",
-      "score": 0,
-      "scoreBreakdown": {
-        "performance": 0,
-        "presence": 0,
-        "corroboration": 0,
-        "tournamentEvents": 0,
-        "wins": 0,
-        "topCutAppearances": 0
-      },
-      "tags": [
-        "theory-only"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Aug. 17, 2025  2:20 AM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-08-16"
-        }
-      ],
-      "dateAdded": "2026-06-17",
-      "dateUpdated": "2026-09-12",
-      "evidence": {
-        "placements": [],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {},
-      "archivedReason": "no-fresh-evidence (cutoff 12m)",
-      "archivedDate": "2026-09-12"
     },
     {
       "id": "cobalt-drake-9-70-level",
@@ -11751,50 +11663,6 @@
       "archivedDate": "2026-06-17"
     },
     {
-      "id": "hells-scythe-5-60-ball",
-      "line": "bx",
-      "blade": "hells-scythe",
-      "ratchet": "5-60",
-      "bit": "ball",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Hells Scythe 5-60 Ball",
-      "type": "balance",
-      "score": 0,
-      "scoreBreakdown": {
-        "performance": 0,
-        "presence": 0,
-        "corroboration": 0,
-        "tournamentEvents": 0,
-        "wins": 0,
-        "topCutAppearances": 0
-      },
-      "tags": [
-        "theory-only"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Oct. 29, 2025  6:13 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-10-25"
-        }
-      ],
-      "dateAdded": "2026-06-17",
-      "dateUpdated": "2026-10-30",
-      "evidence": {
-        "placements": [],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {},
-      "archivedReason": "no-fresh-evidence (cutoff 365d)",
-      "archivedDate": "2026-10-30"
-    },
-    {
       "id": "hells-scythe-9-60-rush",
       "line": "bx",
       "blade": "hells-scythe",
@@ -14868,6 +14736,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-01"
+    },
+    {
+      "id": "normal-eclipse-free-5-60-rubber-accel",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-60",
+      "bit": "rubber-accel",
+      "lockChip": "normal",
+      "mainBlade": "eclipse",
+      "assistBlade": "free",
+      "overBlade": null,
+      "displayName": "Normal Eclipse F 5-60 Rubber Accel",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 09, 2025  6:07 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-09"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-10",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-10"
     },
     {
       "id": "optimus-primal-3-80-under-needle",
@@ -22767,6 +22679,50 @@
       "archivedDate": "2026-11-18"
     },
     {
+      "id": "phoenix-wing-0-60-kick",
+      "line": "bx",
+      "blade": "phoenix-wing",
+      "ratchet": "0-60",
+      "bit": "kick",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Phoenix Wing 0-60 Kick",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 09, 2025  9:05 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-08"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-10",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-10"
+    },
+    {
       "id": "phoenix-wing-1-70-level",
       "line": "bx",
       "blade": "phoenix-wing",
@@ -25707,50 +25663,6 @@
       },
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-08-06"
-    },
-    {
-      "id": "shark-edge-1-60-wedge",
-      "line": "bx",
-      "blade": "shark-edge",
-      "ratchet": "1-60",
-      "bit": "wedge",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Shark Edge 1-60 Wedge",
-      "type": "attack",
-      "score": 0,
-      "scoreBreakdown": {
-        "performance": 0,
-        "presence": 0,
-        "corroboration": 0,
-        "tournamentEvents": 0,
-        "wins": 0,
-        "topCutAppearances": 0
-      },
-      "tags": [
-        "theory-only"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Sep. 15, 2025  7:09 AM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-09-15"
-        }
-      ],
-      "dateAdded": "2026-06-17",
-      "dateUpdated": "2026-09-16",
-      "evidence": {
-        "placements": [],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {},
-      "archivedReason": "no-fresh-evidence (cutoff 12m)",
-      "archivedDate": "2026-09-16"
     },
     {
       "id": "shark-edge-1-80-hexa",
@@ -31027,50 +30939,6 @@
       },
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-07-18"
-    },
-    {
-      "id": "unicorn-sting-5-60-hexa",
-      "line": "bx",
-      "blade": "unicorn-sting",
-      "ratchet": "5-60",
-      "bit": "hexa",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Unicorn Sting 5-60 Hexa",
-      "type": "balance",
-      "score": 0,
-      "scoreBreakdown": {
-        "performance": 0,
-        "presence": 0,
-        "corroboration": 0,
-        "tournamentEvents": 0,
-        "wins": 0,
-        "topCutAppearances": 0
-      },
-      "tags": [
-        "theory-only"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Aug. 21, 2025  6:44 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-08-21"
-        }
-      ],
-      "dateAdded": "2026-06-17",
-      "dateUpdated": "2026-09-12",
-      "evidence": {
-        "placements": [],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {},
-      "archivedReason": "no-fresh-evidence (cutoff 12m)",
-      "archivedDate": "2026-09-12"
     },
     {
       "id": "unicorn-sting-5-60-level",
