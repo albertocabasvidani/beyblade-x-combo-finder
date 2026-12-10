@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T03:03:19.177Z",
+  "lastUpdated": "2026-12-10T03:04:53.631Z",
   "combos": [
     {
       "id": "wizard-rod-1-60-hexa",
@@ -124189,7 +124189,7 @@
             "xtreme"
           ],
           "usageTrend": "stable",
-          "score": 2.85,
+          "score": 2.84,
           "tags": [
             "tournament-proven"
           ]
@@ -259897,290 +259897,6 @@
       }
     },
     {
-      "id": "wizard-rod-3-60-low-orb",
-      "line": "bx",
-      "blade": "wizard-rod",
-      "ratchet": "3-60",
-      "bit": "low-orb",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Wizard Rod 3-60 Low Orb",
-      "type": "stamina",
-      "score": 1.57,
-      "scoreBreakdown": {
-        "performance": 0.144,
-        "presence": 0,
-        "corroboration": 0.778,
-        "tournamentEvents": 6,
-        "wins": 2,
-        "topCutAppearances": 6,
-        "lastPlacementDate": "2026-08-29",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — View All Faces",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-06-29"
-        },
-        {
-          "name": "WBO — Nov. 26, 2025  6:36 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-09-12"
-        },
-        {
-          "name": "WBO — Jan. 09, 2026  7:46 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-18-10"
-        },
-        {
-          "name": "WBO — Aug. 25, 2025  12:15 AM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        },
-        {
-          "name": "WBO — Aug. 28, 2025  5:00 AM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        },
-        {
-          "name": "WBO — Dec. 08, 2025  11:32 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        },
-        {
-          "name": "WBO — Dec. 16, 2025  4:15 AM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        },
-        {
-          "name": "WBO — Dec. 22, 2025  11:27 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        },
-        {
-          "name": "WBO — Jan. 26, 2026  5:09 AM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        },
-        {
-          "name": "WBO — Sep. 13, 2025  10:24 AM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        },
-        {
-          "name": "WBO — Jul. 08, 2025  3:54 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        },
-        {
-          "name": "WBO — Aug. 10, 2025  7:59 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-06-17"
-        }
-      ],
-      "dateAdded": "2026-06-17",
-      "dateUpdated": "2026-12-10",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-victory-for-valkyrie-sponsored-by-mall-of-toys-12-14-25-unra-2025-12-16",
-            "eventName": "Victory for Valkyrie (Sponsored by Mall of Toys) 12/14/25 Unranked",
-            "date": "2025-12-16",
-            "placement": 3,
-            "players": 36,
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-jingle-all-the-bey-12-21-2025-12-22",
-            "eventName": "Jingle All the Bey 12/21",
-            "date": "2025-12-22",
-            "placement": 3,
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-nebbx08-beyblade-south-2026-qualifier-2026-01-26",
-            "eventName": "NEBBX08 - Beyblade South 2026 Qualifier",
-            "date": "2026-01-26",
-            "placement": 2,
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1931604",
-            "eventName": "Kev G",
-            "date": "2026-07-17",
-            "placement": 1,
-            "players": 28,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-pid-1931737",
-            "eventName": "Four Horsemen Fayeblade",
-            "date": "2026-07-18",
-            "placement": 1,
-            "players": 40,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-127252",
-            "eventName": "Heavenly Clash (Erie 2026)",
-            "date": "2026-08-29",
-            "placement": 3,
-            "players": 16,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ],
-        "usage": [],
-        "mentions": [
-          {
-            "source": "wbo-jan-09-2026-7-46-pm",
-            "date": "2025-18-10",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-aug-25-2025-12-15-am",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-aug-28-2025-5-00-am",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-dec-08-2025-11-32-pm",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-dec-16-2025-4-15-am",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-dec-22-2025-11-27-pm",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-jan-26-2026-5-09-am",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-sep-13-2025-10-24-am",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-jul-08-2025-3-54-pm",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "source": "wbo-aug-10-2025-7-59-pm",
-            "date": "2026-06-17",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ]
-      },
-      "windows": {
-        "180": {
-          "performance": 0.134,
-          "presence": 0,
-          "corroboration": 0.762,
-          "tournamentEvents": 3,
-          "wins": 2,
-          "topCutAppearances": 3,
-          "lastPlacementDate": "2026-08-29",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.34,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.144,
-          "presence": 0,
-          "corroboration": 0.778,
-          "tournamentEvents": 6,
-          "wins": 2,
-          "topCutAppearances": 6,
-          "lastPlacementDate": "2026-08-29",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "normal-blast-heavy-1-50-low-rush",
       "line": "cx",
       "blade": null,
@@ -260473,6 +260189,290 @@
             "infinity"
           ],
           "score": 1.57,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wizard-rod-3-60-low-orb",
+      "line": "bx",
+      "blade": "wizard-rod",
+      "ratchet": "3-60",
+      "bit": "low-orb",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Wizard Rod 3-60 Low Orb",
+      "type": "stamina",
+      "score": 1.56,
+      "scoreBreakdown": {
+        "performance": 0.144,
+        "presence": 0,
+        "corroboration": 0.778,
+        "tournamentEvents": 6,
+        "wins": 2,
+        "topCutAppearances": 6,
+        "lastPlacementDate": "2026-08-29",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — View All Faces",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-06-29"
+        },
+        {
+          "name": "WBO — Nov. 26, 2025  6:36 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-09-12"
+        },
+        {
+          "name": "WBO — Jan. 09, 2026  7:46 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-18-10"
+        },
+        {
+          "name": "WBO — Aug. 25, 2025  12:15 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        },
+        {
+          "name": "WBO — Aug. 28, 2025  5:00 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        },
+        {
+          "name": "WBO — Dec. 08, 2025  11:32 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        },
+        {
+          "name": "WBO — Dec. 16, 2025  4:15 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        },
+        {
+          "name": "WBO — Dec. 22, 2025  11:27 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        },
+        {
+          "name": "WBO — Jan. 26, 2026  5:09 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        },
+        {
+          "name": "WBO — Sep. 13, 2025  10:24 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        },
+        {
+          "name": "WBO — Jul. 08, 2025  3:54 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        },
+        {
+          "name": "WBO — Aug. 10, 2025  7:59 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-06-17"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-10",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-victory-for-valkyrie-sponsored-by-mall-of-toys-12-14-25-unra-2025-12-16",
+            "eventName": "Victory for Valkyrie (Sponsored by Mall of Toys) 12/14/25 Unranked",
+            "date": "2025-12-16",
+            "placement": 3,
+            "players": 36,
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-jingle-all-the-bey-12-21-2025-12-22",
+            "eventName": "Jingle All the Bey 12/21",
+            "date": "2025-12-22",
+            "placement": 3,
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-nebbx08-beyblade-south-2026-qualifier-2026-01-26",
+            "eventName": "NEBBX08 - Beyblade South 2026 Qualifier",
+            "date": "2026-01-26",
+            "placement": 2,
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1931604",
+            "eventName": "Kev G",
+            "date": "2026-07-17",
+            "placement": 1,
+            "players": 28,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-pid-1931737",
+            "eventName": "Four Horsemen Fayeblade",
+            "date": "2026-07-18",
+            "placement": 1,
+            "players": 40,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-127252",
+            "eventName": "Heavenly Clash (Erie 2026)",
+            "date": "2026-08-29",
+            "placement": 3,
+            "players": 16,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-jan-09-2026-7-46-pm",
+            "date": "2025-18-10",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-aug-25-2025-12-15-am",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-aug-28-2025-5-00-am",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-dec-08-2025-11-32-pm",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-dec-16-2025-4-15-am",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-dec-22-2025-11-27-pm",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-jan-26-2026-5-09-am",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-sep-13-2025-10-24-am",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-jul-08-2025-3-54-pm",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "source": "wbo-aug-10-2025-7-59-pm",
+            "date": "2026-06-17",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ]
+      },
+      "windows": {
+        "180": {
+          "performance": 0.134,
+          "presence": 0,
+          "corroboration": 0.762,
+          "tournamentEvents": 3,
+          "wins": 2,
+          "topCutAppearances": 3,
+          "lastPlacementDate": "2026-08-29",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.34,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.144,
+          "presence": 0,
+          "corroboration": 0.778,
+          "tournamentEvents": 6,
+          "wins": 2,
+          "topCutAppearances": 6,
+          "lastPlacementDate": "2026-08-29",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.56,
           "tags": [
             "tournament-proven"
           ]
@@ -287499,7 +287499,7 @@
       },
       "windows": {
         "30": {
-          "performance": 0.045,
+          "performance": 0.044,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -347872,7 +347872,7 @@
       },
       "windows": {
         "30": {
-          "performance": 0.045,
+          "performance": 0.044,
           "presence": 0,
           "corroboration": 0.333,
           "tournamentEvents": 1,
@@ -347888,7 +347888,7 @@
           ]
         },
         "90": {
-          "performance": 0.045,
+          "performance": 0.044,
           "presence": 0,
           "corroboration": 0.333,
           "tournamentEvents": 1,
@@ -347904,7 +347904,7 @@
           ]
         },
         "180": {
-          "performance": 0.045,
+          "performance": 0.044,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -355293,6 +355293,138 @@
           "wins": 1,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-11-15",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.82,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "scorpio-spear-7-60-metal-taper",
+      "line": "bx",
+      "blade": "scorpio-spear",
+      "ratchet": "7-60",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Scorpio Spear 7-60 Metal Taper",
+      "type": "balance",
+      "score": 0.82,
+      "scoreBreakdown": {
+        "performance": 0.128,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-08",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Cosmic Hearth Games – BiWeekly #4 – Pokémon Format!",
+          "url": "https://worldbeyblade.org/tournaments/cosmic-hearth-games-biweekly-4-pokemon-format/",
+          "weight": 0.95,
+          "date": "2026-12-08"
+        }
+      ],
+      "dateAdded": "2026-12-10",
+      "dateUpdated": "2026-12-10",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-cosmic-hearth-games-biweekly-4-pokemon-format",
+            "eventName": "Cosmic Hearth Games – BiWeekly #4 – Pokémon Format!",
+            "date": "2026-12-08",
+            "placement": 1,
+            "players": 13,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/cosmic-hearth-games-biweekly-4-pokemon-format/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-cosmic-hearth-games-biweekly-4-pok-mon-format",
+            "date": "2026-12-08",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/cosmic-hearth-games-biweekly-4-pokemon-format/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.128,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-08",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.82,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.128,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-08",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.82,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.128,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-08",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.82,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.128,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-08",
           "stadiums": [
             "xtreme"
           ],
@@ -381678,7 +381810,7 @@
       "type": "balance",
       "score": 0.73,
       "scoreBreakdown": {
-        "performance": 0.026,
+        "performance": 0.025,
         "presence": 0,
         "corroboration": 0.583,
         "tournamentEvents": 3,
@@ -381780,7 +381912,7 @@
       },
       "windows": {
         "365": {
-          "performance": 0.026,
+          "performance": 0.025,
           "presence": 0,
           "corroboration": 0.583,
           "tournamentEvents": 3,
@@ -387360,130 +387492,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-12-06",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "scorpio-spear-7-60-metal-taper",
-      "line": "bx",
-      "blade": "scorpio-spear",
-      "ratchet": "7-60",
-      "bit": "metal-taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Scorpio Spear 7-60 Metal Taper",
-      "type": "balance",
-      "score": 0.72,
-      "scoreBreakdown": {
-        "performance": 0.128,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-08",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Cosmic Hearth Games – BiWeekly #4 – Pokémon Format!",
-          "url": "https://worldbeyblade.org/tournaments/cosmic-hearth-games-biweekly-4-pokemon-format/",
-          "weight": 0.95,
-          "date": "2026-12-08"
-        }
-      ],
-      "dateAdded": "2026-12-10",
-      "dateUpdated": "2026-12-10",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-cosmic-hearth-games-biweekly-4-pokemon-format",
-            "eventName": "Cosmic Hearth Games – BiWeekly #4 – Pokémon Format!",
-            "date": "2026-12-08",
-            "placement": 1,
-            "players": 13,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/cosmic-hearth-games-biweekly-4-pokemon-format/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.128,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-08",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.128,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-08",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.128,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-08",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.128,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-08",
           "stadiums": [
             "xtreme"
           ],
@@ -418699,6 +418707,138 @@
       }
     },
     {
+      "id": "dran-buster-7-60-zap",
+      "line": "bx",
+      "blade": "dran-buster",
+      "ratchet": "7-60",
+      "bit": "zap",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Dran Buster 7-60 Zap",
+      "type": "attack",
+      "score": 0.65,
+      "scoreBreakdown": {
+        "performance": 0.074,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-06",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — BusterOverlord",
+          "url": "https://worldbeyblade.org/tournaments/busteroverlord/",
+          "weight": 0.95,
+          "date": "2026-12-06"
+        }
+      ],
+      "dateAdded": "2026-12-10",
+      "dateUpdated": "2026-12-10",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-busteroverlord",
+            "eventName": "BusterOverlord",
+            "date": "2026-12-06",
+            "placement": 1,
+            "players": 4,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/busteroverlord/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-busteroverlord",
+            "date": "2026-12-06",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/busteroverlord/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.074,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-06",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.65,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.074,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-06",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.65,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.074,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-06",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.65,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.074,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-06",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.65,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "shark-scale-0-70-free-ball",
       "line": "bx",
       "blade": "shark-scale",
@@ -447150,7 +447290,7 @@
       "type": "stamina",
       "score": 0.59,
       "scoreBreakdown": {
-        "performance": 0.057,
+        "performance": 0.056,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -447203,7 +447343,7 @@
       },
       "windows": {
         "180": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -447219,7 +447359,7 @@
           ]
         },
         "365": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -479574,130 +479714,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-11-02",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.55,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "dran-buster-7-60-zap",
-      "line": "bx",
-      "blade": "dran-buster",
-      "ratchet": "7-60",
-      "bit": "zap",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Dran Buster 7-60 Zap",
-      "type": "attack",
-      "score": 0.55,
-      "scoreBreakdown": {
-        "performance": 0.074,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-06",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — BusterOverlord",
-          "url": "https://worldbeyblade.org/tournaments/busteroverlord/",
-          "weight": 0.95,
-          "date": "2026-12-06"
-        }
-      ],
-      "dateAdded": "2026-12-10",
-      "dateUpdated": "2026-12-10",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-busteroverlord",
-            "eventName": "BusterOverlord",
-            "date": "2026-12-06",
-            "placement": 1,
-            "players": 4,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/busteroverlord/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.074,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-06",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.55,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.074,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-06",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.55,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.074,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-06",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.55,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.074,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-06",
           "stadiums": [
             "xtreme"
           ],
@@ -756526,5 +756542,5 @@
       "solid": 5.5
     }
   },
-  "windowsRef": "2026-12-10T03:03:07.524Z"
+  "windowsRef": "2026-12-10T03:04:52.770Z"
 }
