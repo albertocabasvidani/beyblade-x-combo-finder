@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T03:04:12.104Z",
+  "lastUpdated": "2026-12-13T03:04:19.658Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -12457,6 +12457,51 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-12"
+    },
+    {
+      "id": "hover-wyvern-4-50-hexa",
+      "line": "ux",
+      "blade": "hover-wyvern",
+      "ratchet": "4-50",
+      "bit": "hexa",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Wyvern Hover 4-50 Hexa",
+      "type": "defense",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=grNc9UAsCng",
+          "weight": 0.6,
+          "date": "2025-12-12"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-13",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-13"
     },
     {
       "id": "hover-wyvern-4-50-under-flat",
@@ -26539,6 +26584,50 @@
       "archivedDate": "2026-09-28"
     },
     {
+      "id": "shark-scale-1-60-cyclone",
+      "line": "bx",
+      "blade": "shark-scale",
+      "ratchet": "1-60",
+      "bit": "cyclone",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Scale 1-60 Cyclone",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — New Realm Games League Week 8",
+          "url": "https://www.metabeys.com/events/1765912033209",
+          "weight": 1,
+          "date": "2025-12-12"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-13",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-13"
+    },
+    {
       "id": "shark-scale-1-70-trans-kick",
       "line": "bx",
       "blade": "shark-scale",
@@ -26669,50 +26758,6 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-19"
-    },
-    {
-      "id": "shark-scale-3-60-under-flat",
-      "line": "bx",
-      "blade": "shark-scale",
-      "ratchet": "3-60",
-      "bit": "under-flat",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Shark Scale 3-60 Under Flat",
-      "type": "attack",
-      "score": 0,
-      "scoreBreakdown": {
-        "performance": 0,
-        "presence": 0,
-        "corroboration": 0,
-        "tournamentEvents": 0,
-        "wins": 0,
-        "topCutAppearances": 0
-      },
-      "tags": [
-        "theory-only"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Jan. 25, 2026  10:24 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-12-11"
-        }
-      ],
-      "dateAdded": "2026-06-17",
-      "dateUpdated": "2026-12-12",
-      "evidence": {
-        "placements": [],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {},
-      "archivedReason": "no-fresh-evidence (cutoff 365d)",
-      "archivedDate": "2026-12-12"
     },
     {
       "id": "shark-scale-4-50-free-ball",
