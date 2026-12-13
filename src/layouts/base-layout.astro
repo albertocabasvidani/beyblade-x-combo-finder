@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Header from '../components/layout/header.astro';
 import Footer from '../components/layout/footer.astro';
+import AppPromo from '../components/app-promo.astro';
 import { getLocaleFromUrl, t } from '../i18n/ui';
 import { ADSENSE_CLIENT } from '../lib/ads-config';
 
@@ -77,6 +78,7 @@ const adsEnabled = import.meta.env.PROD && !!ADSENSE_CLIENT;
     <main class="mx-auto max-w-[1180px] px-4 py-6 lg:px-10">
       <slot />
     </main>
+    <AppPromo locale={locale} />
     <Footer locale={locale} />
   </body>
 </html>

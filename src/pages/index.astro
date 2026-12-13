@@ -11,22 +11,21 @@ import amazonConfig from '../../data/amazon-config.json';
 import amazonAsins from '../../data/amazon-asins.json';
 import { buildPartLookup, type AmazonConfigFile, type AsinIndex } from '../lib/amazon';
 import en from '../i18n/en.json';
-import { getCollection } from 'astro:content';
+import { getPartGuides } from '../lib/part-guides';
 import { t } from '../i18n/ui';
 
 const locale = 'en';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 // Guide pubblicate delle lame (Blade e Main Blade CX): link statici nell'HTML, così Google le trova
 // dalla home invece che solo dal footer, e le card dell'isola linkano le stesse pagine.
-const bladeEntries = (await getCollection('parts', (e) => !e.data.draft))
-  .filter((e) => e.data.category === 'blade' || e.data.category === 'mainBlade');
-const nameOf = (category: string, id: string): string => {
-  const list = (category === 'mainBlade' ? partsData.mainBlades : partsData.blades) as Array<{ id: string; name: string }>;
-  return list.find((p) => p.id === id)?.name ?? id;
-};
-const bladeGuides = bladeEntries
-  .map((e) => ({ id: e.data.partId, name: nameOf(e.data.category, e.data.partId) }))
-  .sort((a, b) => a.name.localeCompare(b.name));
+// Il blocco statico mostra le prime BLADE_GUIDES_SHOWN per classifica a 365 giorni, poi un link all'indice
+// /parts/; le card dell'isola ricevono invece gli id di tutte (pochi byte), così ogni lama con una guida
+// resta linkata dalla sua card.
+const BLADE_GUIDES_SHOWN = 12;
+const bladeGuides = (await getPartGuides())
+  .filter((g) => g.category === 'blade' || g.category === 'mainBlade')
+  .map((g) => ({ id: g.id, name: g.name }));
+const bladeGuidesShown = bladeGuides.slice(0, BLADE_GUIDES_SHOWN);
 // Il dataset intero NON passa come prop dell'isola (Astro lo serializzerebbe in un attributo HTML,
 // raddoppiandolo): l'isola parte con le prime combo inline e fetcha /combos.json per il resto.
 const slim = toSlim(combosData as unknown as CombosDatabase);
@@ -36,7 +35,11 @@ const initial = {
   ...slim,
   combos: slim.combos.slice(0, INITIAL_COMBOS).map((c) => ({ ...c, windows: { '365': c.windows['365'] } })),
 };
-const dataUrl = `${import.meta.env.BASE_URL.replace(/\/$/, '')}/combos.json`;
+// L'isola riceve le traduzioni come prop, cioè serializzate nell'HTML della home (tetto 400 KB nel test
+// e2e): le chiavi dell'indice e delle pagine parte (`parts.*`) e il link «All N blade guides» sono
+// resi dal server e l'isola non li usa, quindi non viaggiano.
+const islandTranslations = Object.fromEntries(Object.entries(en).filter(([k]) => !k.startsWith('parts.') && k !== 'home.bladeGuidesAll'));
+const dataUrl =`${import.meta.env.BASE_URL.replace(/\/$/, '')}/combos.json`;
 // Link affiliati Amazon (src/lib/amazon.ts): tag per marketplace in data/amazon-config.json, ASIN per
 // codice set in data/amazon-asins.json (npm run sync:amazon-asins), lookup parte → set da products.json.
 // `amazon` viene serializzato nell'HTML per il componente client, campo per campo:
@@ -64,13 +67,20 @@ const amazon = {
       <nav aria-label={t(locale, 'home.bladeGuides')} data-testid="home-blade-guides" class="mt-3">
         <h2 class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-muted-2">{t(locale, 'home.bladeGuides')}</h2>
         <ul class="mt-1.5 flex flex-wrap gap-1.5">
-          {bladeGuides.map((g) => (
+          {bladeGuidesShown.map((g) => (
             <li>
               <a href={`${base}/parts/${g.id}/`} class="inline-block rounded-md border border-border bg-surface-2 px-2 py-1 text-[12px] font-semibold text-text hover:text-gold">
                 {t(locale, 'home.bladeGuideLink', { name: g.name })}
               </a>
             </li>
           ))}
+          {bladeGuides.length > bladeGuidesShown.length && (
+            <li>
+              <a href={`${base}/parts/`} data-testid="home-blade-guides-all" class="inline-block rounded-md border border-border px-2 py-1 text-[12px] font-semibold text-gold hover:underline">
+                {t(locale, 'home.bladeGuidesAll', { n: String(bladeGuides.length) })}
+              </a>
+            </li>
+          )}
         </ul>
       </nav>
     )}
@@ -83,7 +93,7 @@ const amazon = {
     dataUrl={dataUrl}
     amazon={amazon}
     locale={locale}
-    translations={en}
+    translations={islandTranslations}
     bladeGuides={{ base, ids: bladeGuides.map((g) => g.id) }}
   />
   <AdSlot name="bottom" />

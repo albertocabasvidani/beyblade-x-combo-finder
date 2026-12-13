@@ -35,9 +35,16 @@ function htmlFiles(dir: string): string[] {
   });
 }
 
+/** Valore di un attributo in un tag `<a …>` già estratto (null se manca). */
+function attr(tag: string, name: string): string | null {
+  return tag.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1] ?? null;
+}
+
 const files = htmlFiles(DIST);
 let links = 0;
 let buyBlocks = 0;
+let inlineLinks = 0;
+let inlinePages = 0;
 for (const file of files) {
   const rel = relative(DIST, file).replace(/\\/g, '/');
   const html = readFileSync(file, 'utf8');
@@ -63,9 +70,46 @@ for (const file of files) {
       if (!m[1].includes(`www.${mk.tld}/`)) ko(`${rel}: una riga Where to buy non ha il negozio ${market}`);
     }
   }
+
+  // 4. Link Amazon dentro il testo (`<AmazonLink>`, data-testid="buy-inline"). Accanto a un link nella
+  // frase non c'è l'elenco dei negozi: i tag di ogni negozio e le garanzie di conformità li porta il
+  // riquadro «Where to buy» della stessa pagina, quindi una pagina con un link inline che non lo ha
+  // (la rotta lo rende solo in certi casi) non va online.
+  const inlineTags = [...html.matchAll(/<a\b[^>]*data-testid="buy-inline"[^>]*>/g)].map((m) => m[0]);
+  if (inlineTags.length > 0) {
+    inlinePages++;
+    inlineLinks += inlineTags.length;
+    for (const tag of inlineTags) {
+      const href = (attr(tag, 'href') ?? '').replace(/&amp;/g, '&');
+      const label = `${rel}: link inline ${href || '(senza href)'}`;
+      // Il link deve essere fra quelli già controllati dai punti 1-2: se non lo fosse (href che non
+      // comincia per https://www.amazon.), quei controlli lo salterebbero senza dire niente.
+      if (!hrefs.some((h) => h.href === href)) ko(`${label}: non è un URL Amazon https://www.amazon.*, i controlli sui tag lo salterebbero`);
+      const rels = (attr(tag, 'rel') ?? '').split(/\s+/);
+      for (const token of ['sponsored', 'nofollow', 'noopener']) {
+        if (!rels.includes(token)) ko(`${label}: rel senza ${token} (${attr(tag, 'rel') ?? 'assente'})`);
+      }
+      if (attr(tag, 'target') !== '_blank') ko(`${label}: target diverso da _blank (${attr(tag, 'target') ?? 'assente'})`);
+      for (const a of ['data-part-id', 'data-part-name', 'data-category']) {
+        if (!attr(tag, a)) ko(`${label}: manca ${a}, lo script non saprebbe riscriverlo per il negozio del visitatore`);
+      }
+    }
+    const main = html.match(/<main\b[\s\S]*?<\/main>/)?.[0] ?? '';
+    if (!main) ko(`${rel}: ${inlineTags.length} link inline ma la pagina non ha <main>`);
+    const richiesti: [string, string][] = [
+      ['data-testid="amazon-disclosure"', 'la disclosure affiliata dentro main (affiliate-disclosure.astro)'],
+      ['data-testid="buy-market"', 'il selettore del negozio (MarketPicker)'],
+      ['data-testid="market-note"', 'la nota «Product links go to…» (MarketPicker)'],
+      ['data-testid="buy-part-stores"', 'almeno un blocco con i link a tutti i negozi (riquadro Where to buy)'],
+    ];
+    for (const [needle, cosa] of richiesti) {
+      if (!main.includes(needle)) ko(`${rel}: ${inlineTags.length} link inline ma manca ${cosa}`);
+    }
+  }
 }
 
 console.log(`${files.length} pagine, ${links} link Amazon, ${buyBlocks} righe Where to buy, ${markets.length} negozi`);
+console.log(`${inlineLinks} link nel testo (buy-inline) in ${inlinePages} pagine`);
 if (files.length === 0) ko('nessuna pagina HTML in dist/');
 if (buyBlocks === 0) ko('nessuna riga Where to buy: il selettore data-testid="buy-part-stores" non trova più niente');
 if (failed) { console.error(`${failed} controlli falliti`); process.exit(1); }

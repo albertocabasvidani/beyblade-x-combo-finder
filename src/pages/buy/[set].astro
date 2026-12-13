@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import EditorialLayout from '../../layouts/editorial-layout.astro';
 import BuyRow from '../../components/buy/buy-row.astro';
+import AmazonLink from '../../components/buy/amazon-link.astro';
 import AffiliateDisclosure from '../../components/buy/affiliate-disclosure.astro';
 import { releaseByCode, partExists, partMasterById } from '../../lib/build-data';
 
@@ -57,7 +58,7 @@ const buyParts = products
   publishedAt={publishedAt}
   updatedAt={updatedAt}
 >
-  <Content />
+  <Content components={{ AmazonLink }} />
 
   {products.length > 0 && (
     <>

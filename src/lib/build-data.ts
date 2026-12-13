@@ -12,6 +12,8 @@ import combosData from '../../data/combos.json';
 import partsMasterData from '../../data/parts-master.json';
 import releasesData from '../../data/releases.json';
 import type { Combo, CombosDatabase, PlacementEvidence } from './types';
+import { bladeStats, partStats, isoDate, type TopCutCombo } from './top-cut';
+import { windowCutoff } from './scoring';
 
 const db = combosData as unknown as CombosDatabase;
 const releases = releasesData as {
@@ -107,6 +109,30 @@ for (const [key, cat] of [
       max.sta = Math.max(max.sta, st.sta);
       statMaxByCategory.set(cat, max);
     }
+  }
+}
+
+/**
+ * Posizione in classifica a 365 giorni, per `${categoria}:${id}`: la stessa dei caroselli e delle pagine
+ * parte (top-cut.ts, finestra di scoring.ts con data di riferimento = windowsRef di combos.json), cioe'
+ * piazzamenti nei top cut e, a parita', vittorie. Lame (BX/UX) e Main Blade CX stanno in un'unica
+ * classifica, come nella vista lame della home; ratchet e bit ciascuno nella sua. Le parti senza
+ * piazzamenti nella finestra non compaiono: chi ordina le mette in coda.
+ */
+export const RANK_WINDOW_DAYS = 365;
+export const partRank365 = new Map<string, { position: number; topCut: number }>();
+{
+  const ref = new Date(db.windowsRef ?? db.lastUpdated ?? Date.now());
+  const from = windowCutoff(ref, RANK_WINDOW_DAYS);
+  const to = isoDate(ref);
+  const tc = db.combos as unknown as TopCutCombo[];
+  bladeStats(tc, from, to).forEach((b, i) => {
+    partRank365.set(`${b.line === 'cx' ? 'mainBlade' : 'blade'}:${b.blade}`, { position: i + 1, topCut: b.topCut });
+  });
+  for (const cat of ['ratchet', 'bit'] as const) {
+    partStats(tc, cat, from, to).forEach((p, i) => {
+      partRank365.set(`${cat}:${p.part}`, { position: i + 1, topCut: p.topCut });
+    });
   }
 }
 

@@ -56,11 +56,17 @@ Richiede inoltre (per la pipeline dati):
 | `npm run test:amazon` | Golden test dei link affiliati e della scelta del marketplace |
 | `npm run test:e2e` | Percorso utente nel browser (Chrome headless) sulla preview: `npm run build && npm run preview` prima |
 | `npm run sync:amazon-asins` | Aggiorna `data/amazon-asins.json` dallo stato di bbxdealmonitor (`BBX_SEEN_PATH`) |
+| `npm run test:app-promo` | Verifica che ogni pagina di `dist/` abbia il blocco che invita a scaricare l'app BeyMate, coi due link agli store |
+| `npm run editorial:coverage` | Classifica delle parti a 365 e 30 giorni con «ha pagina» e uscite recenti: da qui si sceglie quali pagine scrivere |
+| `npm run editorial:dossier -- <id...>` | Scheda di fatti per pagina in `tmp/editorial/dossier/`, unica fonte di chi scrive |
+| `npm run editorial:lint -- <file...>` | Controlli sul testo di una pagina parte (frasi vietate, numeri che invecchiano, lunghezze, link, somiglianza); `--all` per tutte |
+| `npm run test:editorial` | Test degli strumenti editoriali |
 
 Comandi Claude Code (in `.claude/commands/`):
 - `/scrape-parts-master` — import iniziale del database parti da Beyblade Fandom Wiki (one-shot)
 - `/update-parts` — aggiornamento giornaliero parti (diff per revisione)
 - `/update-combos` — estrae e aggiorna le combo dalle cache, riconoscendo i nomi parte multilingua
+- `/write-articles [partId ...] | --next N` — scrive pagine «Best <lama> combos» con quattro agenti separati (scrittura, editing, SEO, verifica dei fatti); processo in `docs/editorial-workflow.md`
 
 ## Architettura dati
 

@@ -85,33 +85,9 @@ const rows = parts.map((p) => ({
 </div>
 
 <script>
-  import { subscribeMarket, type MarketSource } from '../../lib/marketplace';
-  import amazonConfig from '../../../data/amazon-config.json';
-  import productsData from '../../../data/products.json';
-  import amazonAsins from '../../../data/amazon-asins.json';
-  import { buildPartLookup, buildAmazonUrl } from '../../lib/amazon';
+  // La riscrittura degli href (e il click sui link dentro il testo) sta in un modulo condiviso con
+  // amazon-link.astro: i due componenti non possono divergere sulle regole del negozio.
+  import { avviaLinkAmazon } from '../../lib/amazon-links-client';
 
-  const available = Object.keys(amazonConfig.marketplaces);
-  const lookup = buildPartLookup(productsData);
-
-  /** Riscrive i link di ogni blocco: in pagina possono essercene più d'uno. */
-  function applica(market: string, source: MarketSource) {
-    document.querySelectorAll<HTMLUListElement>('[data-buy-row]').forEach((row) => {
-      row.dataset.market = market;
-      row.querySelectorAll<HTMLAnchorElement>('a[data-testid=buy-part]').forEach((a) => {
-        const category = a.dataset.category!;
-        const partId = a.dataset.partId!;
-        // Il nome da un attributo, non dal testo del link: il testo porta gli spazi e l'a capo del
-        // markup, la regex che toglieva « — Buy on Amazon» non combaciava più, e le ricerche partivano
-        // per « Cobalt Dragoon — Buy on Amazon» (visto il 23/09/2026 da un visitatore US).
-        const name = a.dataset.partName || partId;
-        const { href } = buildAmazonUrl(
-          category, partId, name, lookup, amazonAsins as any, market, amazonConfig as any, source === 'user',
-        );
-        a.href = href;
-      });
-    });
-  }
-
-  subscribeMarket(available, amazonConfig.defaultMarketplace, applica);
+  avviaLinkAmazon();
 </script>

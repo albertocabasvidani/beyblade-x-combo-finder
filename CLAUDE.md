@@ -205,6 +205,10 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - Cosa controlla: peso della home (< 400 KB), fetch di `/combos.json`, foto delle parti nella prima card, ricerca parti come filtro, periodo 30/90/180/365, filtri, Show more, Buy parts, marketplace, tema, about/privacy, `/guides/` e menu, mobile 390 px senza scroll orizzontale; screenshot in `tmp/e2e/`
 - Blocco [16]: le casistiche d'uso del ranking (Sort by, vista lame, click su una lama anche CX, ricerca per lama + ratchet + bit, assenza dei filtri linea/stadio e dei suggeriti, nomi UX). Blocco [17]: dataset in arrivo (controlli disabilitati) e dataset bloccato
 - `npm run test:i18n` — inglese e italiano con le stesse chiavi, nessun valore vuoto, ogni chiave usata nei sorgenti presente; gira nel workflow di deploy prima della build
+- `npm run editorial:coverage [-- --category bit|ratchet]` — classifica delle parti a 365 e 30 giorni con «ha pagina», uscita e parti recenti: da qui si sceglie cosa scrivere. Scrive `tmp/editorial/coverage*.json`
+- `npm run editorial:dossier -- <id...> [--also <id,id>] [--offline]` — scheda di fatti per pagina in `tmp/editorial/dossier/<id>.md` (identità, prodotti, risultati, estratti dal wiki, link interni possibili): è l'unica fonte dei fatti di chi scrive. `--also` elenca le pagine dello stesso lotto, collegabili fra loro
+- `npm run editorial:lint -- <file...> | --all` — controlli sul testo di una pagina parte: frasi vietate (`scripts/lib/editorial-blacklist.json`), numeri che invecchiano, lunghezze, frontmatter, link interni, `<AmazonLink>`, somiglianza fra pagine. I file di uno stesso lotto si passano insieme, così i link fra loro contano come esistenti
+- `npm run test:editorial` — test dei tre strumenti sopra (offline, dalla cache del wiki); `npm run test:app-promo` — blocco dell'app su ogni pagina di `dist/`
 
 ## Pipeline Dati
 
@@ -575,9 +579,28 @@ perché ogni 5 min altrimenti compariva una finestra cmd nella sessione utente. 
 - Pagine lama («Best <Nome> Combos»): sono le pagine parte `/parts/<id>/`, anche per le Main Blade CX
   (`category: "mainBlade"`, raggruppate per Main Blade come `blast`). Title 50-60 caratteri che comincia con
   «Best <Nome> Combos» e prosegue con un angolo diverso per ogni lama. La home le linka da un blocco statico sotto
-  l'H1 e dalle card dell'isola (prop `bladeGuides`); nella vista lame no, perché la riga è un `<button>`. Le prime
-  10 sono le lame con più piazzamenti a 365 giorni (03/11/2026); allargare solo dopo aver visto in Search Console
-  come vanno queste. Ricerca keyword e metodo: `C:\Users\cinqu\.claude\references\seo-standards\seo-google-search-central.md` §11
+  l'H1 e dalle card dell'isola (prop `bladeGuides`); nella vista lame no, perché la riga è un `<button>`.
+  Ricerca keyword e metodo: `C:\Users\cinqu\.claude\references\seo-standards\seo-google-search-central.md` §11
+- Quali lame hanno una pagina: quelle senza pagina fra le prime 30 a 365 giorni, quelle fra le prime 15 a 30 giorni
+  (la finestra dei caroselli Instagram) e le uscite degli ultimi 150 giorni con almeno 10 piazzamenti. L'elenco lo
+  dà `npm run editorial:coverage`; sotto i 10 piazzamenti una pagina non ha tabelle da mostrare e non si scrive
+- Una pagina parte si scrive con `/write-articles` (`.claude/commands/write-articles.md`), mai a mano in un colpo:
+  scheda di fatti dal codice (`npm run editorial:dossier`), poi quattro agenti separati (`.claude/agents/editorial-*`:
+  scrittura, editing, SEO, verifica dei fatti), poi `npm run editorial:lint`. Processo e fonti in
+  `docs/editorial-workflow.md`, voce e formato in `docs/editorial-style.md`
+- Un nome proprio nel testo (evento, prodotto, build) resta come nei dati, numero progressivo compreso
+  («Neophoenix @ QACL #3»): il lint lo distingue da una posizione in classifica dall'iniziale maiuscola che lo precede
+- L'indice `/parts/` raggruppa le pagine parte per tipo del registro (Attack, Stamina, Defense, Balance; senza tipo
+  e altre categorie in gruppi a parte) e in ogni gruppo ordina per la classifica a 365 giorni (`partRank365` in
+  `src/lib/build-data.ts`). Lista, gruppi e blocco «More … blades» in fondo a ogni pagina parte vengono da
+  `src/lib/part-guides.ts`: una pagina nuova in `src/content/parts/` entra da sola in indice, ItemList, blocchi e home
+- La home mostra le prime 12 guide lama per classifica più «All N blade guides» verso `/parts/`
+  (`BLADE_GUIDES_SHOWN` in `src/pages/index.astro`); le card dell'isola linkano comunque tutte. Una chiave i18n usata
+  solo lato server va tolta dalle traduzioni passate all'isola: la prop finisce nell'HTML della home e pesa sul
+  tetto di 400.000 byte controllato da `test:e2e`
+- Invito a scaricare l'app BeyMate: `src/components/app-promo.astro`, montato in `base-layout.astro` fra `</main>` e
+  footer, quindi su ogni pagina. Link degli store in `src/lib/app-links.ts`, evento PostHog `app_store_click`;
+  `npm run test:app-promo` (nel workflow di deploy) fallisce se una pagina di `dist/` non ha il blocco coi due link
 
 ## Amazon Affiliate (riattivato l'11/09/2026)
 
@@ -649,6 +672,12 @@ Disclosure nel footer e sezione «Affiliate links» in `/about/`.
   non contiene un tag, se un link ha il tag di un altro negozio o se una riga «Where to buy» non ha tutti i
   negozi; gira nel workflow di deploy fra build e pubblicazione. Con un argomento controlla un'altra
   cartella, per esempio pagine scaricate dal sito pubblicato.
+- **Un link Amazon dentro il testo di una pagina editoriale si scrive solo con `<AmazonLink part="<id>">testo</AmazonLink>`**
+  (`src/components/buy/amazon-link.astro`, senza import: lo forniscono le rotte parts, combos e buy), al massimo due
+  per pagina. Usa tag, negozio, attributi e riscrittura lato browser del riquadro «Where to buy»
+  (`src/lib/amazon-links-client.ts`) ed emette `amazon_click` con `source: 'inline'`. Un id inesistente ferma la build;
+  `test:content` rifiuta un URL Amazon scritto a mano e il componente nei meta report; `test:amazon-tags` pretende
+  nella stessa pagina riquadro, disclosure e selettore del negozio
 - **Quando il negozio lo sceglie l'utente, i link portano `creatorsDisableRedirect=true`** (`KEEP_STORE_PARAM`
   in `src/lib/amazon.ts`): senza, OneLink lo sposterebbe da sé sul negozio del suo paese e la scelta appena
   fatta non varrebbe nulla. Sui link scelti dal sito il parametro non si mette, così Amazon resta libero di

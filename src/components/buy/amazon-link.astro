@@ -1,0 +1,59 @@
+---
+/**
+ * amazon-link.astro — un link Amazon dentro il testo di un articolo MDX, senza import:
+ *
+ *   <AmazonLink part="shark-scale">UX-15 SharkScale Deck Set</AmazonLink>
+ *
+ * Si comporta come un link del riquadro «Where to buy» (buy-row.astro): stesso href lato server
+ * (`buildAmazonUrl` sul `defaultMarketplace`), stessi attributi `data-*`, e lo script condiviso
+ * (`src/lib/amazon-links-client.ts`) lo riscrive col negozio del visitatore. Lo script lo monta
+ * buy-row.astro, non questo componente: uno `<script>` qui finirebbe in mezzo alla frase, e la pagina
+ * che ha un link inline ha sempre il riquadro (lo garantisce check-amazon-tags). Il nome della parte per
+ * la ricerca viene dal registro, non dal testo dello slot: l'autore scrive una frase, e la frase non
+ * deve finire nella query di Amazon.
+ *
+ * Accanto al link non c'è l'elenco di tutti i negozi, che dentro una frase sarebbe illeggibile: i tag
+ * di ogni negozio restano garantiti dal riquadro «Where to buy» della stessa pagina, e
+ * `scripts/check-amazon-tags.ts` fallisce se una pagina con un link inline non lo ha (con selettore del
+ * negozio e disclosure). Un id sbagliato fa fallire la build: un link Amazon senza parte vera non va online.
+ *
+ * Nessuna classe sul link: nel testo ha l'aspetto degli altri link dell'articolo (editorial-layout).
+ * Lo slot sta attaccato ai tag, senza a capo: uno spazio in più sporgerebbe prima della punteggiatura.
+ */
+import productsData from '../../../data/products.json';
+import amazonConfig from '../../../data/amazon-config.json';
+import amazonAsins from '../../../data/amazon-asins.json';
+import { buildPartLookup, buildAmazonUrl, PART_KEYS, type AmazonConfigFile, type AsinIndex } from '../../lib/amazon';
+import { partExists, partMasterById } from '../../lib/build-data';
+
+interface Props {
+  /** id della parte nel registro (data/parts-master.json), per esempio `shark-scale` */
+  part: string;
+  /** categoria della parte: serve solo se lo stesso id esiste in più categorie */
+  category?: string;
+}
+const { part, category } = Astro.props;
+const pagina = Astro.url.pathname;
+
+if (typeof part !== 'string' || !part) {
+  throw new Error(`<AmazonLink> senza l'attributo part (pagina ${pagina}). Serve l'id di una parte del registro, per esempio part="shark-scale".`);
+}
+const categorie = PART_KEYS.filter((k) => partExists(k, part));
+if (categorie.length === 0) {
+  throw new Error(`<AmazonLink part="${part}"> nella pagina ${pagina}: l'id "${part}" non esiste in data/parts-master.json, in nessuna categoria.`);
+}
+if (category && !categorie.includes(category as (typeof PART_KEYS)[number])) {
+  throw new Error(`<AmazonLink part="${part}" category="${category}"> nella pagina ${pagina}: "${part}" non esiste come ${category} (esiste come: ${categorie.join(', ')}).`);
+}
+if (!category && categorie.length > 1) {
+  throw new Error(`<AmazonLink part="${part}"> nella pagina ${pagina}: l'id "${part}" esiste in più categorie (${categorie.join(', ')}); aggiungere category="...".`);
+}
+const cat = category ?? categorie[0];
+
+const partName: string = partMasterById.get(`${cat}:${part}`)?.names?.tt ?? part;
+const config = amazonConfig as AmazonConfigFile;
+const { href } = buildAmazonUrl(
+  cat, part, partName, buildPartLookup(productsData), amazonAsins as AsinIndex, config.defaultMarketplace, config,
+);
+---
+<a href={href} data-part-id={part} data-part-name={partName} data-category={cat} data-testid="buy-inline" target="_blank" rel="sponsored noopener nofollow"><slot /></a>

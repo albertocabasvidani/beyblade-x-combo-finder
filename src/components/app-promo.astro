@@ -1,0 +1,102 @@
+---
+/**
+ * app-promo.astro — invito a scaricare l'app mobile BeyMate, montato da base-layout.astro fra
+ * <main> e il footer: compare su ogni pagina. HTML statico, nessun JavaScript per mostrarlo; lo
+ * script in fondo serve solo a contare i click sui due badge (evento PostHog `app_store_click`).
+ *
+ * I badge sono quelli ufficiali dei due store, non vanno alterati (forma, colori, proporzioni).
+ * Entrambi a 40 px di altezza, distanziati di almeno un quarto della loro altezza (10 px).
+ * I link sono costruiti in src/lib/app-links.ts, che scripts/test-app-promo.ts confronta con l'HTML.
+ */
+import { t } from '../i18n/ui';
+import { appLinks } from '../lib/app-links';
+import type { Locale } from '../lib/types';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const placement = 'footer';
+const links = appLinks(placement);
+---
+
+<section class="mx-auto max-w-[1180px] px-4 pb-8 pt-2 lg:px-10" aria-label={t(locale, 'appPromo.label')} data-testid="app-promo" data-placement={placement}>
+  <div
+    class="relative overflow-hidden rounded-lg border p-4 sm:p-5"
+    style="background: var(--card1-bg); border-color: var(--card1-border); box-shadow: var(--shadow-card1)"
+  >
+    {/* Filetto d'accento in alto, lo stesso gradiente delle barre «ranking» del sito. */}
+    <span class="absolute inset-x-0 top-0 h-0.5" style="background: var(--grad-ranking)" aria-hidden="true"></span>
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+      {/* L'icona è disegnata per fondo chiaro: sta su una mattonella bianca in entrambi i temi. */}
+      <div class="flex h-[72px] w-[72px] shrink-0 items-center justify-center rounded-2xl border border-border-strong bg-white">
+        <img
+          src={`${base}/images/app/beymate-icon.png`}
+          width="56"
+          height="56"
+          alt=""
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="min-w-0 flex-1">
+        <p class="mb-1 font-mono text-[11px] uppercase tracking-[0.06em] text-muted">{t(locale, 'appPromo.eyebrow')}</p>
+        <h2 class="mb-1.5 font-display text-xl uppercase text-text">{t(locale, 'appPromo.title')}</h2>
+        <p class="max-w-[62ch] text-sm text-text-2">{t(locale, 'appPromo.text')}</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-3 sm:shrink-0 sm:justify-end">
+        <a
+          href={links.play}
+          target="_blank"
+          rel="noopener"
+          data-testid="app-promo-play"
+          data-store="play"
+          class="inline-flex"
+        >
+          <img
+            src={`${base}/images/app/google-play-badge.png`}
+            width="134"
+            height="40"
+            alt={t(locale, 'appPromo.playAlt')}
+            loading="lazy"
+            decoding="async"
+            class="h-10 w-auto"
+          />
+        </a>
+        <a
+          href={links.appStore}
+          target="_blank"
+          rel="noopener"
+          data-testid="app-promo-appstore"
+          data-store="appstore"
+          class="inline-flex"
+        >
+          <img
+            src={`${base}/images/app/app-store-badge.svg`}
+            width="120"
+            height="40"
+            alt={t(locale, 'appPromo.appStoreAlt')}
+            loading="lazy"
+            decoding="async"
+            class="h-10 w-auto"
+          />
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { track } from '../lib/analytics';
+
+  document.querySelectorAll<HTMLAnchorElement>('[data-testid="app-promo"] a[data-store]').forEach((a) => {
+    a.addEventListener('click', () => {
+      track('app_store_click', {
+        store: a.dataset.store,
+        placement: a.closest<HTMLElement>('[data-placement]')?.dataset.placement,
+        path: location.pathname,
+      });
+    });
+  });
+</script>
