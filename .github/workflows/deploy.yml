@@ -32,6 +32,8 @@ jobs:
       - run: npm run test:amazon-tags
       # Ogni pagina ha un solo invito all'app BeyMate, coi link a Google Play e App Store attesi.
       - run: npm run test:app-promo
+      # Ogni link interno porta a una pagina o a un file della build: un 404 non va pubblicato.
+      - run: npm run test:links
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/

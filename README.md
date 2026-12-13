@@ -56,6 +56,7 @@ Richiede inoltre (per la pipeline dati):
 | `npm run test:amazon` | Golden test dei link affiliati e della scelta del marketplace |
 | `npm run test:e2e` | Percorso utente nel browser (Chrome headless) sulla preview: `npm run build && npm run preview` prima |
 | `npm run sync:amazon-asins` | Aggiorna `data/amazon-asins.json` dallo stato di bbxdealmonitor (`BBX_SEEN_PATH`) |
+| `npm run test:links` | Verifica che ogni link e risorsa interna delle pagine di `dist/` esista nella build (gira nel deploy) |
 | `npm run test:app-promo` | Verifica che ogni pagina di `dist/` abbia il blocco che invita a scaricare l'app BeyMate, coi due link agli store |
 | `npm run editorial:coverage` | Classifica delle parti a 365 e 30 giorni con «ha pagina» e uscite recenti: da qui si sceglie quali pagine scrivere |
 | `npm run editorial:dossier -- <id...>` | Scheda di fatti per pagina in `tmp/editorial/dossier/`, unica fonte di chi scrive |

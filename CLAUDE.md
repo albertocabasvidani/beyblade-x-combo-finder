@@ -208,6 +208,7 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - `npm run editorial:coverage [-- --category bit|ratchet]` — classifica delle parti a 365 e 30 giorni con «ha pagina», uscita e parti recenti: da qui si sceglie cosa scrivere. Scrive `tmp/editorial/coverage*.json`
 - `npm run editorial:dossier -- <id...> [--also <id,id>] [--offline]` — scheda di fatti per pagina in `tmp/editorial/dossier/<id>.md` (identità, prodotti, risultati, estratti dal wiki, link interni possibili): è l'unica fonte dei fatti di chi scrive. `--also` elenca le pagine dello stesso lotto, collegabili fra loro
 - `npm run editorial:lint -- <file...> | --all` — controlli sul testo di una pagina parte: frasi vietate (`scripts/lib/editorial-blacklist.json`), numeri che invecchiano, lunghezze, frontmatter, link interni, `<AmazonLink>`, somiglianza fra pagine. I file di uno stesso lotto si passano insieme, così i link fra loro contano come esistenti
+- `npm run test:links [cartella]` — ogni href e src interno delle pagine di `dist/` porta a un file della build; gira nel deploy. Una tabella delle pagine parte linka una build solo se ha una pagina `/combos/<id>/` scritta: stare in `combos.json` non basta
 - `npm run test:editorial` — test dei tre strumenti sopra (offline, dalla cache del wiki); `npm run test:app-promo` — blocco dell'app su ogni pagina di `dist/`
 
 ## Pipeline Dati

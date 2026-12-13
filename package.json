@@ -51,6 +51,7 @@
     "test:amazon": "npx tsx scripts/test-amazon.ts",
     "test:amazon-tags": "npx tsx scripts/check-amazon-tags.ts",
     "test:app-promo": "npx tsx scripts/test-app-promo.ts",
+    "test:links": "npx tsx scripts/check-links.ts",
     "test:content": "npx tsx scripts/test-content.ts",
     "editorial:coverage": "npx tsx scripts/editorial-coverage.ts",
     "editorial:dossier": "npx tsx scripts/editorial-dossier.ts",
