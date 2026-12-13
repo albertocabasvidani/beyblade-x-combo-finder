@@ -1,0 +1,21 @@
+{
+  "phrases": [
+    "delve", "testament to", "it's worth noting", "it is worth noting", "worth noting that", "when it comes to",
+    "in the world of", "in the realm of", "game-changer", "game changer", "let's dive", "dive into", "deep dive",
+    "look no further", "whether you're", "elevate your", "unleash", "unlock the", "the landscape", "navigate the",
+    "stands out as", "this matters", "here's the thing", "here's why", "the bottom line", "in conclusion",
+    "in summary", "to sum up", "ultimately,", "at the end of the day", "it's important to note", "earns its place",
+    "earns its keep", "earns its spot", "a force to be reckoned with", "packs a punch", "rest assured",
+    "needless to say", "the truth is", "simply put", "make no mistake", "studies show", "experts agree",
+    "many players say", "seamless", "robust", "crucial", "pivotal", "boasts", "powerhouse", "tapestry",
+    "treasure trove"
+  ],
+  "patterns": [
+    { "id": "em-dash", "regex": "\\u2014", "flags": "", "why": "trattino lungo: usare punto, virgola o due punti" },
+    { "id": "double-hyphen", "regex": " -- ", "flags": "", "why": "doppio trattino al posto del trattino lungo" },
+    { "id": "bold-lead-bullet", "regex": "^\\s*(?:[-*+]|\\d+[.)])\\s+\\*\\*[^*\\n]+?[:.]\\*\\*|^\\s*(?:[-*+]|\\d+[.)])\\s+\\*\\*[^*\\n]+?\\*\\*\\s*[:.]", "flags": "", "why": "elenco che comincia con un grassetto seguito da due punti o punto" },
+    { "id": "not-just", "regex": "\\bnot\\s+just\\b|\\bnot\\s+only\\b[^.!?\\n]{0,120}?\\bbut\\b|\\b(?:isn't|is not|aren't|are not|wasn't|was not)\\s+just\\b|\\bmore\\s+than\\s+just\\b", "flags": "i", "why": "costruzione «not just X, but Y»" },
+    { "id": "closing-recap", "regex": "^\\s*(?:Overall|All in all|In short|So),?\\s", "flags": "", "why": "paragrafo finale che riassume" },
+    { "id": "exclamation", "regex": "(?<!!)!(?!\\[)", "flags": "", "why": "punto esclamativo" }
+  ]
+}
