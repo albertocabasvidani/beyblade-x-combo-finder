@@ -1,37 +1,83 @@
 ---
-import { getCollection } from 'astro:content';
+/**
+ * parts/index.astro — indice delle pagine parte, raggruppate per tipo.
+ *
+ * Il tipo, la linea e i nomi vengono dal registro (parts-master.json) attraverso src/lib/part-guides.ts,
+ * lo stesso che alimenta il blocco «More …» in fondo a ogni pagina parte e la home. Dentro ogni gruppo
+ * l'ordine è la classifica a 365 giorni (top-cut.ts): la più piazzata in testa. Bit, ratchet e le altre
+ * categorie, quando avranno una pagina, compaiono in sezioni loro; un gruppo vuoto non si mostra.
+ */
 import BaseLayout from '../../layouts/base-layout.astro';
 import Breadcrumb from '../../components/seo/breadcrumb.astro';
 import JsonLd from '../../components/seo/json-ld.astro';
+import { t } from '../../i18n/ui';
+import { getPartGuides, GROUP_ORDER } from '../../lib/part-guides';
 
-const entries = (await getCollection('parts', (e) => import.meta.env.DEV || !e.data.draft))
-  .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime());
+const locale = 'en';
+const guides = await getPartGuides();
+const groups = GROUP_ORDER
+  .map((key) => ({ key, items: guides.filter((g) => g.group === key) }))
+  .filter((g) => g.items.length > 0);
+
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const site = Astro.site?.href.replace(/\/$/, '') ?? '';
 
+// Stesso ordine che si vede a schermo: gruppo per gruppo, ciascuno in classifica.
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  itemListElement: entries.map((e, i) => ({
+  itemListElement: groups.flatMap((g) => g.items).map((e, i) => ({
     '@type': 'ListItem',
     position: i + 1,
-    url: `${site}${base}/parts/${e.data.partId}/`,
-    name: e.data.title,
+    url: `${site}${base}/parts/${e.id}/`,
+    name: e.title,
   })),
 };
 ---
 
-<BaseLayout title="Beyblade X Parts Guide" description="Blades, ratchets and bits explained: what they do, which sets have them, and how they perform in tournaments.">
-  <Breadcrumb items={[{ name: 'Guides', href: `${base}/guides/` }, { name: 'Parts', href: `${base}/parts/` }]} />
+<BaseLayout title={t(locale, 'parts.index.title')} description={t(locale, 'parts.index.description')}>
+  <Breadcrumb items={[{ name: t(locale, 'nav.guides'), href: `${base}/guides/` }, { name: t(locale, 'nav.parts'), href: `${base}/parts/` }]} />
   <JsonLd data={jsonLd} />
-  <h1 class="mb-4 font-display text-2xl uppercase text-text lg:text-3xl">Parts Guide</h1>
-  <p class="mb-6 text-muted">Individual write-ups on the parts that show up most in tournament-winning combos.</p>
-  <ul class="flex flex-col gap-3">
-    {entries.map((e) => (
-      <li class="border-b border-border pb-3">
-        <a href={`${base}/parts/${e.data.partId}/`} class="font-medium text-gold hover:underline">{e.data.title}</a>
-        <p class="text-sm text-muted">{e.data.description}</p>
-      </li>
-    ))}
-  </ul>
+  <h1 class="mb-4 font-display text-2xl uppercase text-text lg:text-3xl">{t(locale, 'parts.index.h1')}</h1>
+  <p class="mb-5 max-w-[70ch] text-muted">{t(locale, 'parts.index.intro')}</p>
+
+  {groups.length > 1 && (
+    <nav aria-label={t(locale, 'parts.index.jump')} data-testid="parts-jump" class="mb-8">
+      <ul class="flex flex-wrap gap-1.5">
+        {groups.map((g) => (
+          <li>
+            <a href={`#${g.key}`} class="inline-block rounded-md border border-border bg-surface-2 px-2 py-1 text-[12px] font-semibold text-text hover:text-gold">
+              {t(locale, `parts.group.${g.key}`)} <span class="font-mono text-muted-2">{g.items.length}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )}
+
+  {groups.map((g) => (
+    <section id={g.key} class="mb-10" data-testid={`parts-group-${g.key}`}>
+      <div class="mb-3 flex items-baseline gap-3">
+        <h2 class="font-display text-xl uppercase text-text">{t(locale, `parts.group.${g.key}`)}</h2>
+        <span class="h-0.5 flex-1 rounded-full" style="background: var(--grad-ranking)" aria-hidden="true"></span>
+        <span class="shrink-0 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">{g.items.length}</span>
+      </div>
+      <ul class="flex flex-col gap-3">
+        {g.items.map((e) => (
+          <li class="border-b border-border pb-3">
+            <div class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+              <a href={`${base}/parts/${e.id}/`} class="font-medium text-gold hover:underline">{e.name}</a>
+              {e.line && (
+                <span class="rounded border border-border px-1.5 font-mono text-[10.5px] uppercase tracking-[0.08em] text-muted-2">{e.line}</span>
+              )}
+              {e.hasbroName && (
+                <span class="text-xs text-muted">{t(locale, 'parts.index.hasbro', { name: e.hasbroName })}</span>
+              )}
+            </div>
+            <p class="text-sm text-muted">{e.description}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
 </BaseLayout>

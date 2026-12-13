@@ -2,9 +2,12 @@
 import { getCollection, render } from 'astro:content';
 import EditorialLayout from '../../layouts/editorial-layout.astro';
 import BuyRow from '../../components/buy/buy-row.astro';
+import AmazonLink from '../../components/buy/amazon-link.astro';
 import AffiliateDisclosure from '../../components/buy/affiliate-disclosure.astro';
 import PartStats from '../../components/parts/part-stats.astro';
-import { combosByBlade, combosByMainBlade, combosByRatchet, combosByBit, placementsByBlade, placementsByMainBlade, placementsByRatchet, placementsByBit, partMasterById, statMaxByCategory, comboExists } from '../../lib/build-data';
+import { getPartGuides, moreFor, hasbroNameOf } from '../../lib/part-guides';
+import { t } from '../../i18n/ui';
+import { combosByBlade,combosByMainBlade, combosByRatchet, combosByBit, placementsByBlade, placementsByMainBlade, placementsByRatchet, placementsByBit, partMasterById, statMaxByCategory, comboExists } from '../../lib/build-data';
 
 export async function getStaticPaths() {
   // Solo le entry non-draft: una pagina nasce dal testo scritto, non dal dataset (4.925 combo,
@@ -31,9 +34,10 @@ const agg = placementsByCat?.get(partId);
 const relatedCombosLive = (await getCollection('combos', (e) => !e.data.draft))
   .filter((c) => relatedCombos.includes(c.data.comboId));
 
+const locale = 'en';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const site = Astro.site?.href.replace(/\/$/, '') ?? '';
-const url = `${site}${base}/parts/${partId}/`;
+const url =`${site}${base}/parts/${partId}/`;
 
 const jsonLd = [
   {
@@ -53,10 +57,14 @@ const jsonLd = [
 // «Best <Nome> Combos» e darebbe «Best combos using Best … Combos». Il nome Hasbro, se diverso,
 // compare una volta nel paragrafo dati: è il nome sulla scatola fuori dal Giappone.
 const partLabel: string = master?.names?.tt ?? title.split(':')[0].trim();
-// Alcuni nomi Hasbro del registro portano in coda la combo del prodotto («Meteoroid Dragoon 3-70J»):
-// qui serve solo il nome della lama.
-const hasbroRaw: string | undefined = master?.names?.hasbro?.replace(/\s+\d-\d{2}\S*$/, '');
-const hasbroName: string | undefined = hasbroRaw && hasbroRaw !== partLabel ? hasbroRaw : undefined;
+const hasbroName: string | undefined = hasbroNameOf(master, partLabel);
+
+// Altre pagine parte dello stesso tipo, in ordine di classifica a 365 giorni (src/lib/part-guides.ts);
+// con meno di 3 pagine dello stesso tipo si completa con le più piazzate degli altri e il titolo cambia.
+const allGuides = await getPartGuides();
+const currentGuide = allGuides.find((g) => g.id === partId && g.category === category);
+const more = currentGuide ? moreFor(currentGuide, allGuides) : { items: [], mixed: false };
+const moreTitle = t(locale, more.mixed ? 'parts.more.mixed' : `parts.more.${currentGuide?.group ?? 'mixed'}`);
 
 // Link "Buy" per il set d'uscita, se conosciuto e presente nei dati.
 const buyParts = master?.firstReleaseSet
@@ -73,7 +81,7 @@ const buyParts = master?.firstReleaseSet
   publishedAt={publishedAt}
   updatedAt={updatedAt}
 >
-  <Content />
+  <Content components={{ AmazonLink }} />
 
   {master?.stats && statScale && (
     <PartStats name={partLabel} stats={master.stats} statsAlt={master.statsAlt} scale={statScale} />
@@ -125,5 +133,18 @@ const buyParts = master?.firstReleaseSet
       <AffiliateDisclosure />
       <BuyRow parts={buyParts} />
     </>
+  )}
+
+  {/* Altre pagine parte: ultimo blocco dell'articolo, subito prima del blocco dell'app (nel layout). */}
+  {more.items.length > 0 && (
+    <section data-testid="parts-more">
+      <h2>{moreTitle}</h2>
+      <ul>
+        {more.items.map((g) => (
+          <li><a href={`${base}/parts/${g.id}/`}>{t(locale, 'parts.more.link', { name: g.name })}</a></li>
+        ))}
+      </ul>
+      <p><a href={`${base}/parts/`}>{t(locale, 'parts.more.all', { n: String(allGuides.length) })}</a></p>
+    </section>
   )}
 </EditorialLayout>
