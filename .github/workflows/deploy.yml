@@ -30,6 +30,8 @@ jobs:
       # Ogni tracking ID Amazon nell'HTML di ogni pagina: senza, un revisore Associates fuori da quel
       # paese non vede il tag e respinge l'account (Francia, 21/09/2026).
       - run: npm run test:amazon-tags
+      # Ogni pagina ha un solo invito all'app BeyMate, coi link a Google Play e App Store attesi.
+      - run: npm run test:app-promo
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/

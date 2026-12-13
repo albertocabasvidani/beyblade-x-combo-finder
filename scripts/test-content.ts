@@ -178,5 +178,47 @@ for (const e of all) {
   check(`${e.collection}/${e.file}: almeno 2 link interni nel body`, (outboundCounts.get(e.file) ?? 0) >= 2, `(${outboundCounts.get(e.file)})`);
 }
 
+console.log('\n7. Link Amazon nel testo: solo con <AmazonLink part="…">, mai un URL scritto a mano');
+// Un URL Amazon scritto a mano non ha il tag del negozio, non cambia col paese del visitatore e non è
+// tracciato: è il difetto per cui Amazon ha già chiuso account Associates (CLAUDE.md, «Amazon Affiliate»).
+// «amazon.» seguito da una lettera (amazon.com, amazon.co.uk) e non «Amazon.» a fine frase.
+const AMAZON_URL = /amazon\.[a-z]|amzn\.[a-z]|\ba\.co\//i;
+const OPEN_TAG = /<AmazonLink\b[^>]*>/g;
+const COLLECTIONS_WITH_BUY_ROW = new Set(['parts', 'combos', 'buying-guides']);
+const AMAZON_PART_CATEGORIES = Object.keys(partIdsByCategory);
+for (const e of all) {
+  const nome = `${e.collection}/${e.file}`;
+  const fuoriTag = e.body.replace(OPEN_TAG, '');
+  const righe = fuoriTag.split(/\r?\n/).map((l, i) => ({ l, n: i + 1 })).filter(({ l }) => AMAZON_URL.test(l));
+  // Il pezzo di riga che combacia, non l'inizio della riga: in un paragrafo lungo l'URL sta lontano.
+  const dove = ({ l, n }: { l: string; n: number }) => {
+    const i = l.search(AMAZON_URL);
+    return `riga ${n} del corpo: «…${l.slice(Math.max(0, i - 30), i + 50).trim()}…»`;
+  };
+  check(`${nome}: nessun URL Amazon scritto a mano`, righe.length === 0, righe.map(dove).join('; '));
+
+  const tags = [...e.body.matchAll(OPEN_TAG)].map((m) => m[0]);
+  const chiusure = (e.body.match(/<\/AmazonLink>/g) ?? []).length;
+  check(`${nome}: ${tags.length} <AmazonLink> aperti, ${chiusure} chiusi`, tags.length === chiusure);
+  if (tags.length > 0) {
+    check(`${nome}: <AmazonLink> solo dove la pagina ha il riquadro Where to buy`, COLLECTIONS_WITH_BUY_ROW.has(e.collection),
+      `la rotta di ${e.collection} non rende BuyRow: il link inline non avrebbe selettore del negozio né disclosure`);
+  }
+  for (const tag of tags) {
+    if (/\spart=\{/.test(tag)) { check(`${nome}: ${tag} usa part={…}`, false, 'serve una stringa letterale, che qui si può verificare'); continue; }
+    const part = tag.match(/\spart=(?:"([^"]*)"|'([^']*)')/);
+    const id = part?.[1] ?? part?.[2];
+    if (!id) { check(`${nome}: ${tag} ha l'attributo part`, false, 'manca part="…"'); continue; }
+    const cat = tag.match(/\scategory=(?:"([^"]*)"|'([^']*)')/);
+    const categoria = cat?.[1] ?? cat?.[2];
+    const categorie = AMAZON_PART_CATEGORIES.filter((c) => partIdsByCategory[c].has(id));
+    check(`${nome}: part="${id}" esiste in data/parts-master.json`, categorie.length > 0, 'nessuna categoria ha questo id');
+    if (categorie.length > 0) {
+      if (categoria) check(`${nome}: part="${id}" esiste come ${categoria}`, categorie.includes(categoria), `esiste come: ${categorie.join(', ')}`);
+      else check(`${nome}: part="${id}" ha una sola categoria (${categorie.join(', ')})`, categorie.length === 1, 'aggiungere category="…"');
+    }
+  }
+}
+
 console.log(failed === 0 ? '\nTutti i controlli passati.' : `\n${failed} controlli FALLITI.`);
 process.exit(failed === 0 ? 0 : 1);

@@ -435,6 +435,24 @@ async function countryFlow(browser: Browser) {
   hrefs = await linkAmazon(page2);
   check('dopo un reload con paese DE: la scelta manuale IT resiste', hrefs.every((h) => h.includes('www.amazon.it/')), hrefs[0] ?? '');
   await page2.close();
+
+  // --- Link Amazon dentro il testo (<AmazonLink>): stesso negozio, stesso tag e stessi parametri del
+  // riquadro «Where to buy» della stessa pagina. Qui la scelta IT salvata sopra vale ancora.
+  const page2b = await fr.newPage();
+  await page2b.goto(BASE + '/parts/shark-scale/', { waitUntil: 'networkidle' });
+  await risolto(page2b);
+  const inlineHrefs: string[] = await page2b.locator('a[data-testid=buy-inline]').evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).href));
+  if (inlineHrefs.length === 0) skipped('link nel testo', 'nessun <AmazonLink> in /parts/shark-scale/');
+  else {
+    const riquadro = await linkAmazon(page2b);
+    check('link nel testo: stesso negozio del riquadro (amazon.it, scelta salvata)',
+      riquadro.length > 0 && [...inlineHrefs, ...riquadro].every((h) => h.includes('www.amazon.it/')), inlineHrefs[0]);
+    check('link nel testo: stesso tag del riquadro',
+      inlineHrefs.every((h) => h.includes(`tag=${tagDi('it')}`)) && riquadro.every((h) => h.includes(`tag=${tagDi('it')}`)), inlineHrefs[0]);
+    check('link nel testo: negozio scelto dal visitatore → creatorsDisableRedirect, come il riquadro',
+      [...inlineHrefs, ...riquadro].every((h) => h.includes('creatorsDisableRedirect=true')), inlineHrefs[0]);
+  }
+  await page2b.close();
   await fr.close();
 
   // --- Sonda irraggiungibile (ad blocker, rete): si scende alla lingua, mai a un link senza tag.

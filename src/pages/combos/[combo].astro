@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import EditorialLayout from '../../layouts/editorial-layout.astro';
 import BuyRow from '../../components/buy/buy-row.astro';
+import AmazonLink from '../../components/buy/amazon-link.astro';
 import AffiliateDisclosure from '../../components/buy/affiliate-disclosure.astro';
 import { comboById, partMasterById, partExists } from '../../lib/build-data';
 
@@ -61,7 +62,7 @@ if (combo?.bit && partExists('bit', combo.bit)) {
   publishedAt={publishedAt}
   updatedAt={updatedAt}
 >
-  <Content />
+  <Content components={{ AmazonLink }} />
 
   {combo && (
     <h2>Tournament record</h2>
