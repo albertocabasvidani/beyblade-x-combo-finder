@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-11",
+  "version": "2026-12-14",
   "blades": [
     {
       "id": "aero-pegasus",
@@ -384,7 +384,6 @@
       "name": "Dran Sword V2",
       "aliases": [
         "DranSword (Version 2.0)",
-        "DranSword Version 2.0",
         "DranSword 2.0"
       ],
       "type": "attack",
@@ -635,7 +634,6 @@
       "name": "Hells Scythe V2",
       "aliases": [
         "HellsScythe (Version 2.0)",
-        "HellsScythe Version 2.0",
         "HellsScythe 2.0"
       ],
       "type": "balance",
@@ -783,7 +781,6 @@
       "name": "Knight Shield V2",
       "aliases": [
         "KnightShield (Version 2.0)",
-        "KnightShield Version 2.0",
         "KnightShield 2.0"
       ],
       "type": "defense",
@@ -1878,7 +1875,6 @@
       "name": "Wizard Arrow V2",
       "aliases": [
         "WizardArrow (Version 2.0)",
-        "WizardArrow Version 2.0",
         "WizardArrow 2.0"
       ],
       "type": "stamina",
