@@ -93,6 +93,17 @@ set "RC=!errorlevel!"
 call :log "--- 1/4 update-parts END exit=!RC! ---"
 call :conta "!RC!" "update-parts"
 
+REM Foto delle parti: ogni giorno, in codice, dopo update-parts che puo' aver aggiunto parti e prima
+REM di update-combos che genera i caroselli Instagram. Dentro /update-parts non partivano nei giorni
+REM senza novita' sul wiki: 20 parti senza foto e un carosello uscito col riquadro vuoto, dicembre 2026.
+REM Una parte ancora senza foto non fa fallire lo step: la elenca il log, e il carosello che la
+REM mostrerebbe non esce. Il commit lo fa lo script, il push la guardia in fondo.
+call :log "--- 1b/4 foto-parti START ---"
+call npx tsx scripts\foto-parti.ts >> "%LOG%" 2>&1
+set "RC=!errorlevel!"
+call :log "--- 1b/4 foto-parti END exit=!RC! ---"
+call :conta "!RC!" "foto-parti"
+
 REM La raccolta fonti NON sta piu' qui: e' il job `beyblade-collect` del dispatcher
 REM generale, soglia 07:30 (collect-sources-task.bat). Motivo: i browser headed di collect:sources,
 REM chiudendosi male, si portavano dietro questo bat e gli step sotto non partivano

@@ -193,7 +193,9 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
   template in `scripts/lib/ig-render.ts`, golden test `npm run test:ig`. I conteggi top cut
   (`src/lib/top-cut.ts`) usano le finestre della home da `windowsRef`: `top-build` = home a `30D · Top
   cuts`, `top-lame` = `30D · Top cuts · Blades` (BX e CX insieme, lama di una CX = Main Blade); il run
-  stampa la parità con `windows["30"]`. Chi sceglie e pubblica il post
+  stampa la parità con `windows["30"]`. Ogni post porta `immaginiMancanti`: le parti mostrate nelle slide
+  senza foto su disco (le generiche come il lock chip «Normal» escluse). Un post con l'elenco non vuoto non
+  si pubblica: `caroselli.py` lo salta e avvisa su WhatsApp. Chi sceglie e pubblica il post
   del giorno è `tools/caroselli.py` del progetto **contenuti** (job `contenuti-caroselli`, 12:00 sul
   server): un contenuto al giorno, mai nei giorni con un Reel; `top-build` il lunedì e `top-lame` il
   giovedì con scarto massimo di un giorno; poi eventi (`build-lama-nuova` a 40 piazzamenti,
@@ -266,16 +268,21 @@ mai via API a pagamento. L'IA non calcola mai lo score né ri-parsa ciò che il 
 - `/scrape-parts-master` (one-shot, subagent) popola `parts-master.json`; `scripts/build-parts.ts`
   deriva `parts.json` e valida i riferimenti (guardrail combos: aborta se rotti). `/update-parts`
   aggiorna via diff `revid`. Script deterministici: `bootstrap-master.ts`, `merge-master.ts`, `build-parts.ts`.
-- **Immagini dei componenti**: `scripts/sync-part-images.ts` (`npm run sync:part-images`, dentro
-  `/update-parts` punto 4, prima di `build:parts`) scarica da Fandom l'immagine di ogni parte in
-  `public/images/parts/<id>.png` (idempotente, mai un blocco della pipeline: le parti senza immagine
-  restano nel report a stampa). Match parte→pagina per prefisso titolo (`Blade - `, `Bit - `, ecc. +
+- **Immagini dei componenti**: `scripts/sync-part-images.ts` (`npm run sync:part-images`) scarica da
+  Fandom l'immagine di ogni parte in `public/images/parts/<id>.png` (idempotente, mai un blocco della
+  pipeline: le parti senza immagine restano nel report a stampa). Lo lancia **ogni giorno, in codice**,
+  lo step `foto-parti` di `daily-pipeline.bat` (`scripts/foto-parti.ts`: sync, miniature, `build:parts`
+  se il master cambia, commit per path), dopo `/update-parts` e prima di `/update-combos`. Non sta più
+  dentro `/update-parts`: nei giorni senza novità sul wiki il comando si ferma prima e le foto non partivano.
+- Una **variante senza pagina propria** (le versioni 2.0) ha come `source.page` la pagina della parte base: la
+  sua foto è fra le immagini di quella pagina col nome della variante nel file («KnightShield (BX-53;
+  KnightShield V2).png»). Se non c'è, la parte resta senza foto: mai la foto principale, che è della parte base. Match parte→pagina per prefisso titolo (`Blade - `, `Bit - `, ecc. +
   varianti `Ratchet-Integrated`) e chiavi normalizzate (nome TT/Hasbro/id/alias); catena di fallback
   sull'URL immagine (pageimages → infobox wikitext → lista immagini pagina → pagina prodotto →
   `data/image-overrides.json`, che vince su tutto). Il campo immagine dell'infobox compare anche come
   `|Image=` (maiuscolo), non solo `|image=`: il parsing va fatto case-insensitive, altrimenti si perdono
   pagine che hanno comunque il file. Foto reali del prodotto (non stile comic), una
-  sola per parte. `npm run build:thumbs` (dentro `/update-parts`, dopo `sync:part-images`) ne ricava le miniature
+  sola per parte. `npm run build:thumbs` (step `foto-parti`, dopo `sync:part-images`) ne ricava le miniature
   160 px a sfondo trasparente in `public/images/parts/160/` con `manifest.json` di hash: le usa sia il sito
   (`src/components/search/part-thumb.tsx`: card, ricerca parti, vista lame) sia l'app mobile, che le scarica
   a runtime via raw.githubusercontent senza metterle nell'APK — vedi `beyblade-x-score`.
@@ -379,7 +386,7 @@ cache grezze, con Reddit/WBO/arca **headed** (`REDDIT_HEADED=1`/`WBO_HEADED=1`/`
 Weekly headless). Reddit riusa il login del profilo `.playwright-beyblade`; WBO ha il **profilo
 dedicato** `.playwright-wbo` (vedi sotto) e può chiedere il captcha Cloudflare.
 
-**Soglia 08:00 — `daily-pipeline.bat`** (job `beyblade-pipeline`): `/update-parts` →
+**Soglia 08:00 — `daily-pipeline.bat`** (job `beyblade-pipeline`): `/update-parts` → `foto-parti` (codice) →
 `/judge-youtube` → `/mine-youtube` → `/mine-web` → `/update-combos` → `/mine-reddit`. **Nessuno di questi step apre browser**: lavorano
 sulle cache raccolte poco prima, di cui il log riporta la data di ultima scrittura.
 `/mine-youtube` gira fino a `YT_BLOCCHI` volte per giro (8 nella pipeline, 4 nel recupero), un blocco da

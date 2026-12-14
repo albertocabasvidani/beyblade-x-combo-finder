@@ -34,15 +34,24 @@ const dry = args.includes('--dry');
 async function main() {
   const db = JSON.parse(readFileSync(join(ROOT, 'data', 'combos.json'), 'utf8')) as { lastUpdated?: string; windowsRef?: string; combos: Combo[] };
   const parts = JSON.parse(readFileSync(join(ROOT, 'data', 'parts.json'), 'utf8')) as Registry;
-  const byId: Record<string, { name: string; image?: string }> = {};
+  const byId: Record<string, { name: string; image?: string; generic?: boolean }> = {};
   for (const k of REGISTRY_KEYS) for (const p of parts[k] ?? []) byId[p.id] = p;
   const dataUri: Record<string, string> = {};
+  // Parti che una slide vorrebbe mostrare e di cui non c'e' la foto. Finiscono in post.json e in
+  // queue.json come `immaginiMancanti`: tools/caroselli.py di contenuti non pubblica quel post e
+  // avvisa. Le parti generiche (lock chip «Normal») la foto non ce l'hanno per scelta e non contano.
+  let mancanti = new Set<string>();
   const ctx: RenderCtx = {
     name: (id) => byId[id]?.name ?? id,
     img: (id) => {
-      if (id in dataUri) return dataUri[id];
-      const file = byId[id]?.image ? join(IMAGES, byId[id].image!) : '';
-      dataUri[id] = file && existsSync(file) ? `data:image/png;base64,${readFileSync(file).toString('base64')}` : '';
+      if (!id) { mancanti.add('(parte senza id)'); return ''; }
+      if (!(id in dataUri)) {
+        // Il file su disco vale anche se parts.json non ha ancora il campo `image`: sync:part-images
+        // lo salva sempre come <id>.png, e il campo arriva solo col build:parts successivo.
+        const file = join(IMAGES, byId[id]?.image ?? `${id}.png`);
+        dataUri[id] = existsSync(file) ? `data:image/png;base64,${readFileSync(file).toString('base64')}` : '';
+      }
+      if (!dataUri[id] && !byId[id]?.generic) mancanti.add(id);
       return dataUri[id];
     },
     asOf: (db.lastUpdated ?? new Date().toISOString()).slice(0, 10).split('-').reverse().join('/'),
@@ -70,7 +79,9 @@ async function main() {
     for (const c of candidates) {
       const dir = join(OUT, c.id);
       mkdirSync(dir, { recursive: true });
+      mancanti = new Set<string>();
       const slides = renderSlides(ctx, c);
+      const immaginiMancanti = [...mancanti].sort();
       if (page) {
         for (let i = 0; i < slides.length; i++) {
           await page.setContent(slides[i], { waitUntil: 'load' });
@@ -80,10 +91,11 @@ async function main() {
       }
       const caption = renderCaption(ctx, c);
       writeFileSync(join(dir, 'caption.txt'), caption, 'utf8');
-      const post = { id: c.id, type: c.type, week: c.week ?? null, blade: c.blade ?? null, priority: c.priority, slides: slides.length, generatedAt: isoDate(new Date()), dataAsOf: ctx.asOf, dir };
+      const post = { id: c.id, type: c.type, week: c.week ?? null, blade: c.blade ?? null, priority: c.priority, slides: slides.length, immaginiMancanti, generatedAt: isoDate(new Date()), dataAsOf: ctx.asOf, dir };
       writeFileSync(join(dir, 'post.json'), JSON.stringify({ ...post, data: c.data }, null, 2) + '\n', 'utf8');
       queue.push(post);
-      console.log(`ig: ${c.id} (${slides.length} slide${page ? '' : ', solo testo'})`);
+      const senzaFoto = immaginiMancanti.length ? `, SENZA FOTO: ${immaginiMancanti.join(', ')}` : '';
+      console.log(`ig: ${c.id} (${slides.length} slide${page ? '' : ', solo testo'}${senzaFoto})`);
     }
   } finally {
     await browser?.close();

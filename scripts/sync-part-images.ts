@@ -81,6 +81,10 @@ const CATEGORY_LABEL: Record<Category, string> = {
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '');
 
+/** Pagina di un componente («Blade - X», «Bit - Y»…), non di un prodotto («Yell Kong 3-60GB»). */
+const isComponentPage = (title: string) =>
+  Object.values(CATEGORY_PREFIXES).some((prefixes) => prefixes.some((p) => title.startsWith(p)));
+
 // ---------- CLI ----------
 const argv = process.argv.slice(2);
 const forceFlagIdx = argv.indexOf('--force');
@@ -265,8 +269,18 @@ async function resolveImage(
     if (u3) return { url: u3, wikiFile: extractFilename(u3) };
   }
 
-  // Fallback pagina prodotto: unico modo per i main blade senza pagina componente dedicata.
   const productPage = part.source?.page;
+  // Variante senza pagina propria: la sua `source.page` e' la pagina componente della parte base
+  // (Knight Shield V2 su «Blade - KnightShield»). La foto della variante sta fra le immagini di
+  // quella pagina, col nome della variante nel file («KnightShield (BX-53; KnightShield V2).png»).
+  // La foto principale della pagina e' invece quella della parte base: mai come ripiego, meglio
+  // nessuna foto (il report la elenca e i caroselli non escono) che la foto di un'altra parte.
+  if (!pageTitle && productPage && isComponentPage(productPage)) {
+    const u = await fromImagesList(productPage, part.names?.tt || part.id);
+    return u ? { url: u, wikiFile: extractFilename(u) } : null;
+  }
+
+  // Fallback pagina prodotto: unico modo per i main blade senza pagina componente dedicata.
   if (productPage) {
     const u4 = await fromPageimages(productPage);
     if (u4) return { url: u4, wikiFile: extractFilename(u4) };
