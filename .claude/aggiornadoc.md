@@ -14,6 +14,8 @@
 | docs/scoring-algorithm.md | cambia l'algoritmo CAS, i pesi, le costanti o le finestre temporali | 01/10/2026 | 4 |
 | docs/redesign-arena.md | cambia il design system (token, tipografia, componenti dell'interfaccia) | 03/10/2026 | 3 |
 | AGENTS.md | cambia il rapporto con `../beyblade-detector/` o gli alias condivisi del master | — | 3 |
+| docs/editorial-workflow.md | cambia il processo di scrittura delle pagine parte: dossier, agenti di `/write-articles`, lint, fonti | — | 0 |
+| docs/editorial-style.md | cambiano voce, formato o regole di contenuto delle pagine editoriali | — | 0 |
 | data/foto-caricate/README.md | cambia il modo di caricare le foto delle parti (nomi, formati, verifica del modello) | 15/12/2026 | 0 |
 
 ## Esclusi
