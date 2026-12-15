@@ -120,6 +120,8 @@ never written by hand. The "Where to buy" box under the article is added by the 
 ## Title and description
 
 - Blade and Main Blade pages: the title starts with "Best <Name> Combos" and continues with the angle
-  of the page, 50 to 60 characters, different from every other title. It is also the H1.
+  of the page, 50 to 60 characters, different from every other title. It is also the H1. When the Hasbro
+  name differs, it goes in brackets right after "Combos": "Best Wizard Rod Combos (Wand Wizard): Why
+  1-60 Hexa Rules". Many searches use the Hasbro name ("hover wyvern", "soar phoenix", "rock golem").
 - Description: 120 to 155 characters, with the Hasbro name when it differs, and no number that ages.
 - Ratchet and bit pages: the title starts with the name and what the part is ("Low Rush Bit: ...").

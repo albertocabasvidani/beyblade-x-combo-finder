@@ -381,7 +381,8 @@ export async function buildDossier(db: Db, partId: string, opts: DossierOptions 
   out.push(`- partId: ${p.id}`);
   out.push(`- category: ${p.category}`);
   if (isBlade) {
-    out.push(`- title: deve cominciare con "Best ${p.names.tt} Combos" (50-60 caratteri)`);
+    const hbTitle = p.names.hasbro && p.names.hasbro !== p.names.tt ? `, seguito dal nome Hasbro fra parentesi: "Best ${p.names.tt} Combos (${p.names.hasbro}): ..."` : '';
+    out.push(`- title: deve cominciare con "Best ${p.names.tt} Combos"${hbTitle} (50-60 caratteri)`);
     out.push(`- description: 120-155 caratteri${p.names.hasbro && p.names.hasbro !== p.names.tt ? `, deve contenere il nome Hasbro "${p.names.hasbro}"` : ''}`);
   }
   return out.join('\n') + '\n';

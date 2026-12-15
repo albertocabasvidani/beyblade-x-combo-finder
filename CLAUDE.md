@@ -595,7 +595,8 @@ perché ogni 5 min altrimenti compariva una finestra cmd nella sessione utente. 
 - La scheda parte mostra le statistiche in una sezione «Stats» (`src/components/parts/part-stats.astro`, dati da `parts-master.json`): scala = massimo del catalogo per categoria, due righe per statistica se la parte ha `statsAlt`, nessuna sezione se manca `stats`
 - Pagine lama («Best <Nome> Combos»): sono le pagine parte `/parts/<id>/`, anche per le Main Blade CX
   (`category: "mainBlade"`, raggruppate per Main Blade come `blast`). Title 50-60 caratteri che comincia con
-  «Best <Nome> Combos» e prosegue con un angolo diverso per ogni lama. La home le linka da un blocco statico sotto
+  «Best <Nome> Combos» e prosegue con un angolo diverso per ogni lama; se il nome Hasbro è diverso va fra
+  parentesi subito dopo («Best Wizard Rod Combos (Wand Wizard): …»), perché molte ricerche usano quello. La home le linka da un blocco statico sotto
   l'H1 e dalle card dell'isola (prop `bladeGuides`); nella vista lame no, perché la riga è un `<button>`.
   Ricerca keyword e metodo: `C:\Users\cinqu\.claude\references\seo-standards\seo-google-search-central.md` §11
 - Quali lame hanno una pagina: quelle senza pagina fra le prime 30 a 365 giorni, quelle fra le prime 15 a 30 giorni
