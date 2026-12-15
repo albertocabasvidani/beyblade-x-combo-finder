@@ -42,6 +42,11 @@ Soglie (40 / 15 / 60 giorni / ×2 / 6 settimane) stimate sui dati di luglio-sett
 4. Altrimenti il riempitivo `build-lama` successivo nella rotazione.
 Un solo post al giorno; chi non esce resta in coda e ricompare il giorno libero dopo.
 
+**Mai un post con foto mancanti** (dal 14/12/2026): un post il cui `immaginiMancanti` non è vuoto non
+esce, si passa al candidato successivo e parte un avviso WhatsApp (`tools/avviso.py`, uno ogni 24 ore
+per post). `--forza` rifiuta un post incompleto. Le foto mancanti le recupera lo step `foto-parti` della
+pipeline (`projects/parts-database.md`).
+
 ## Interventi
 
 ### A. Generatore (repo beyblade-combos, gira sul server nel giro notturno)
@@ -54,7 +59,8 @@ Un solo post al giorno; chi non esce resta in coda e ricompare il giorno libero 
     1080×1350, `deviceScaleFactor: 1`) in **JPEG** (l'API Instagram accetta solo JPEG per le immagini);
   - scrive in `out/ig/` (gitignorato, sul server): una cartella per post `<id>/` con `1.jpg…n.jpg`,
     `caption.txt` (italiano sopra, inglese sotto, hashtag in coda) e `post.json` (`id`, `type`,
-    `blade`, `week` per i settimanali, `generatedAt`, `slides`), più `queue.json` con l'elenco.
+    `blade`, `week` per i settimanali, `generatedAt`, `slides`, `immaginiMancanti`: le parti mostrate
+    nelle slide senza foto su disco, generiche escluse), più `queue.json` con l'elenco.
   - Id stabili: `top-build-2026-W40`, `top-lame-2026-W40`, `nuovo-ingresso-heavens-ring`,
     `build-lama-nuova-hellsnether`, `build-lama-shark-scale`. Rigenerare ogni notte è idempotente: i
     numeri si aggiornano, l'id no, e il pubblicatore decide con il suo registro.

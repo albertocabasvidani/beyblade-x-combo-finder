@@ -4,16 +4,17 @@
 
 | Documento | Quando aggiornarlo | Ultimo aggiornamento | Chiusure senza modifiche |
 |---|---|---|---|
-| CLAUDE.md | architettura, comandi npm, vincoli verificati sul campo, scheduling dei job, trappole di API e servizi esterni, convenzioni editoriali e SEO | 29/11/2026 | 0 |
-| README.md | utilizzo, installazione, comandi, cosa vede chi apre il sito | 03/10/2026 | 2 |
-| projects/combo-pipeline.md | ogni run o modifica di raccolta, parser, scoring, pruning, automazione | 29/11/2026 | 0 |
-| projects/web-frontend.md | ogni modifica al sito Astro/Preact, ad analytics, affiliazione e annunci, contenuti editoriali e SEO | 04/11/2026 | 1 |
-| projects/parts-database.md | modifiche a parts-master, derivazione, verify:wiki, immagini delle parti, difetti del registro | 04/11/2026 | 1 |
-| projects/instagram-caroselli.md | generatore dei caroselli, regole di scelta, soglie, esiti delle pubblicazioni | 03/10/2026 | 2 |
-| docs/ig-caroselli.md | cambiano tipi di post, regole del giorno, soglie o la divisione fra generatore e pubblicatore | 01/10/2026 | 3 |
-| docs/scoring-algorithm.md | cambia l'algoritmo CAS, i pesi, le costanti o le finestre temporali | 01/10/2026 | 3 |
-| docs/redesign-arena.md | cambia il design system (token, tipografia, componenti dell'interfaccia) | 03/10/2026 | 2 |
-| AGENTS.md | cambia il rapporto con `../beyblade-detector/` o gli alias condivisi del master | — | 2 |
+| CLAUDE.md | architettura, comandi npm, vincoli verificati sul campo, scheduling dei job, trappole di API e servizi esterni, convenzioni editoriali e SEO | 15/12/2026 | 0 |
+| README.md | utilizzo, installazione, comandi, cosa vede chi apre il sito | 03/10/2026 | 3 |
+| projects/combo-pipeline.md | ogni run o modifica di raccolta, parser, scoring, pruning, automazione | 29/11/2026 | 1 |
+| projects/web-frontend.md | ogni modifica al sito Astro/Preact, ad analytics, affiliazione e annunci, contenuti editoriali e SEO | 04/11/2026 | 2 |
+| projects/parts-database.md | modifiche a parts-master, derivazione, verify:wiki, immagini delle parti, difetti del registro | 15/12/2026 | 0 |
+| projects/instagram-caroselli.md | generatore dei caroselli, regole di scelta, soglie, esiti delle pubblicazioni | 15/12/2026 | 0 |
+| docs/ig-caroselli.md | cambiano tipi di post, regole del giorno, soglie o la divisione fra generatore e pubblicatore | 15/12/2026 | 0 |
+| docs/scoring-algorithm.md | cambia l'algoritmo CAS, i pesi, le costanti o le finestre temporali | 01/10/2026 | 4 |
+| docs/redesign-arena.md | cambia il design system (token, tipografia, componenti dell'interfaccia) | 03/10/2026 | 3 |
+| AGENTS.md | cambia il rapporto con `../beyblade-detector/` o gli alias condivisi del master | — | 3 |
+| data/foto-caricate/README.md | cambia il modo di caricare le foto delle parti (nomi, formati, verifica del modello) | 15/12/2026 | 0 |
 
 ## Esclusi
 
@@ -21,6 +22,7 @@
 - `docs/audit-avversariale-2026-06-16.md` — documento storico, fotografia di quella data.
 - `plans/` — gitignorato in questo repo: i piani si aggiornano su disco ma non entrano nei commit.
 - `tmp/` — scratch, gitignorato.
+- `docs/foto-da-caricare.md` — generato ogni giorno dallo step `foto-parti` (`scripts/foto-da-cercare.ts lista`): si cambia il generatore, non il file.
 
 ## Note
 

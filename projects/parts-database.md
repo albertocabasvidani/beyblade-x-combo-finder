@@ -23,6 +23,7 @@ contro il wiki e modellazione delle categorie (incl. Over Blade per CX Expand).
 
 <!-- Idee, feature, task non avviati. Formato: `- gg/mm/aaaa — testo` -->
 - 16/06/2026 — revisionare i casi ambigui in `data/parts-master-conflicts.json` (revisione umana)
+- 15/12/2026 — controllare la prima esecuzione vera del passo 0 di `/update-parts`, mai girato da solo: la ricerca sul sito Takara Tomy parte alla prima parte nuova senza foto, la verifica delle foto caricate la mattina dopo il primo caricamento in `data/foto-caricate/`. Nel log della pipeline: le righe `DA CERCARE`/`DA VERIFICARE` e i verdetti in `data/foto-caricate.json`
 
 ## Known issues
 
