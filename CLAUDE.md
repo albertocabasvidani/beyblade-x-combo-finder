@@ -91,6 +91,8 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - `data/parts-due-stati.json` — elenco chiuso delle parti a due stati (lista, id, kind, labels opzionali). Una parte ci entra a mano, dopo aver letto sul wiki se è un modo scelto dal giocatore (`mode`) o un cambio durante lo scontro (`shift`)
 - `data/image-overrides.json` — override `{ "<id>": "<File:...>|<url assoluto>" }` per le parti che `sync:part-images` non risolve da sé (vince su tutta la catena di fallback dello script). Oggi sono foto del sito Takara Tomy scelte dal passo 0 di `/update-parts`
 - `data/foto-cercate.json` — registro delle ricerche di foto sul sito Takara Tomy (`id → {data, esito}`), scritto da `scripts/foto-da-cercare.ts registra`: una parte cercata non torna in elenco prima di 30 giorni
+- `data/foto-caricate/` — foto delle parti caricate a mano dall'utente su GitHub, una per parte (`<id>.png|jpg|jpeg|webp`), per le parti che nessuna fonte scaricabile dà. Quali servono lo dice `docs/foto-da-caricare.md`, riscritta ogni giorno dallo step `foto-parti` (non si modifica a mano)
+- `data/foto-caricate.json` — verdetto del modello su ogni foto caricata (`id → {file, sha256, esito ok|no, sfondo tolto|originale, motivo, data}`), scritto da `scripts/foto-da-cercare.ts verifica`. Una foto si usa solo con `esito: ok` e la stessa impronta: un file sostituito torna in verifica
 - `data/parts-master-conflicts.json` — casi ambigui dell'import per revisione umana (type_mismatch = rumore; gli over_blade ora sono categoria `overBlades` a sé, non più conflitti)
 - `data/combos.json` — database combo con `evidence` (placements/usage/mentions; `usage` è uno **storico** di snapshot per il trend), `scoreBreakdown` CAS (con `lastPlacementDate`, `stadiums`, `usageTrend`) e fonti. Contiene **solo evidenza entro il cutoff di 365 giorni e mai datata nel futuro** (filtrata da `score:combos`)
 - In ogni combo anche **`windows`**: score/breakdown/tag per finestra **30/90/180/365 giorni** (non mesi), filtro periodo del sito; `windows["365"]` coincide con lo score. In testa al file `windowsRef` (data delle finestre) e `windowThresholds`. Spec: `docs/scoring-algorithm.md` §8
@@ -157,7 +159,9 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - Formati dell'infobox: intero (`25`) → `stats`. Due valori (`50/70`, `30 > 55`) → solo per le parti di `parts-due-stati.json`: primo in `stats`, secondo in `statsAlt`; se sul wiki non sono più due valori lo script esce 1 prima di scrivere. Le altre con due valori restano in «due valori, non in elenco»
 - `55<br>60 (2.0)` sono due prodotti, non due stati: `stats` prende il primo valore, niente `statsAlt`. Decimali e altri formati non si applicano
 - `npm run sync:part-images` — scarica da Fandom Wiki (API MediaWiki) l'immagine di ogni parte senza `image` in `public/images/parts/<id>.png` (idempotente, resize 512×512 via sharp, report a stampa con i mancanti e il motivo, scritti anche in `tmp/foto-mancanti.json`). `--force <id>` forza il ri-download di una parte sola
-- `npm run foto:cerca` — dalle parti senza foto, quelle da cercare sul sito Takara Tomy (`tmp/foto-da-cercare.json`): niente generiche, override o prodotti solo Hasbro, niente parti cercate negli ultimi 30 giorni. `registra <id> "<esito>"` segna la ricerca
+- `npm run foto:cerca` — `git pull` (porta le foto caricate; `--no-pull` lo salta), poi due elenchi per il passo 0 di `/update-parts`: le parti da cercare sul sito Takara Tomy (`tmp/foto-da-cercare.json`) e le foto caricate senza verdetto (`tmp/foto-da-verificare.json`, anteprime dello scontorno in `tmp/foto-caricate-anteprima/`)
+- Da cercare: niente generiche, override, foto caricate, prodotti solo Hasbro o parti cercate negli ultimi 30 giorni
+- Sottocomandi di `scripts/foto-da-cercare.ts`: `registra <id> "<esito>"` segna la ricerca; `verifica <id> ok tolto|originale "<motivo>"` o `verifica <id> no "<motivo>"` il verdetto sulla foto caricata; `lista` riscrive `docs/foto-da-caricare.md`
 - `npm run test:scontorno` — golden test dello scontorno delle foto ufficiali su un'immagine sintetica (pannello, ombra, alone, foro)
 - `npm run verify:wiki` — verifica completezza del master contro la fonte affidabile (category per-tipo del Fandom Wiki, X-pure; blade filtrati su `Category:Beyblade X` perché `Category:Blades` è mista X+Burst). Riporta mancanti/extra. Obiettivo: 0 mancanti.
 - `npm run collect:sources` — raccoglie le cache grezze (Reddit, arca.live, YouTube, Sheets, MetaBeys, WBO, BBX Weekly)
@@ -291,7 +295,14 @@ mai via API a pagamento. L'IA non calcola mai lo score né ri-parsa ciò che il 
   pezzo in `_image/<COD>_NN@1.png`). Quale foto è quale parte lo decide il modello al passo 0 di `/update-parts`
   e lo scrive negli override; `sync:part-images` la scarica e `scripts/lib/scontorno-tt.ts` toglie pannello,
   ombra e alone del render (port fedele del prototipo, verificato su 80 foto). Limite: un bordo di plastica
-  bianca traslucida del colore dell'alone si perde in parte. Le parti di prodotti solo Hasbro restano senza foto. `npm run build:thumbs` (step `foto-parti`, dopo `sync:part-images`) ne ricava le miniature
+  bianca traslucida del colore dell'alone si perde in parte.
+- **Le parti che nessuna fonte scaricabile dà** (prodotti solo Hasbro, foto mai caricate sul wiki) le carica
+  l'utente dal sito di GitHub in `data/foto-caricate/`, seguendo la lista pubblica `docs/foto-da-caricare.md`
+  (nome del file, link alla foto del wiki se esiste, motivo di un rifiuto). Nessun avviso: la lista si guarda
+  quando si vuole. Al giro dopo il passo 0 di `/update-parts` fa guardare al modello la foto e l'anteprima dello
+  scontorno: la usa solo se è quel pezzo da solo, e sceglie se pubblicarla scontornata o com'è. Le foto
+  caricate verificate vincono su tutta la catena di `sync:part-images` (`wikiFile: "caricata:<file>"` nel
+  master). Modulo comune `scripts/lib/foto-caricate.ts`. `npm run build:thumbs` (step `foto-parti`, dopo `sync:part-images`) ne ricava le miniature
   160 px a sfondo trasparente in `public/images/parts/160/` con `manifest.json` di hash: le usa sia il sito
   (`src/components/search/part-thumb.tsx`: card, ricerca parti, vista lame) sia l'app mobile, che le scarica
   a runtime via raw.githubusercontent senza metterle nell'APK — vedi `beyblade-x-score`.
@@ -595,8 +606,7 @@ perché ogni 5 min altrimenti compariva una finestra cmd nella sessione utente. 
 - La scheda parte mostra le statistiche in una sezione «Stats» (`src/components/parts/part-stats.astro`, dati da `parts-master.json`): scala = massimo del catalogo per categoria, due righe per statistica se la parte ha `statsAlt`, nessuna sezione se manca `stats`
 - Pagine lama («Best <Nome> Combos»): sono le pagine parte `/parts/<id>/`, anche per le Main Blade CX
   (`category: "mainBlade"`, raggruppate per Main Blade come `blast`). Title 50-60 caratteri che comincia con
-  «Best <Nome> Combos» e prosegue con un angolo diverso per ogni lama; se il nome Hasbro è diverso va fra
-  parentesi subito dopo («Best Wizard Rod Combos (Wand Wizard): …»), perché molte ricerche usano quello. La home le linka da un blocco statico sotto
+  «Best <Nome> Combos» e prosegue con un angolo diverso per ogni lama. La home le linka da un blocco statico sotto
   l'H1 e dalle card dell'isola (prop `bladeGuides`); nella vista lame no, perché la riga è un `<button>`.
   Ricerca keyword e metodo: `C:\Users\cinqu\.claude\references\seo-standards\seo-google-search-central.md` §11
 - Quali lame hanno una pagina: quelle senza pagina fra le prime 30 a 365 giorni, quelle fra le prime 15 a 30 giorni

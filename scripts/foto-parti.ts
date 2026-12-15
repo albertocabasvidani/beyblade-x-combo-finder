@@ -8,7 +8,8 @@
  * restavano senza foto per sempre: a dicembre 2026 erano 20, e un carosello e' uscito con il
  * riquadro vuoto al posto della lama. Qui gira sempre, qualunque cosa abbia fatto il modello.
  *
- * Passi: sync:part-images (scarica le foto mancanti e scrive `image` nel master), build:thumbs
+ * Passi: sync:part-images (scarica le foto mancanti, usa quelle caricate a mano e verificate, scrive
+ * `image` nel master), la lista pubblica delle foto da caricare (docs/foto-da-caricare.md), build:thumbs
  * (miniature 160 px), build:parts se il master e' cambiato, commit per path. Il push lo fa la
  * guardia in coda al .bat.
  *
@@ -29,6 +30,7 @@ const ROOT = join(import.meta.dirname, '..');
 const noCommit = process.argv.includes('--no-commit');
 const DATI = ['data/parts-master.json', 'data/parts.json'];
 const IMMAGINI = 'public/images/parts';
+const LISTA = 'docs/foto-da-caricare.md';
 
 function run(cmd: string, args: string[], echo = true): { code: number; out: string } {
   // La shell serve solo a npx (su Windows e' un .cmd). Per git no: con la shell gli argomenti
@@ -56,6 +58,10 @@ function main(): number {
   const senza = [...sync.out.matchAll(/^ {2}- ([^:]+): (.+)$/gm)].map((m) => `${m[1]} (${m[2]})`);
   console.log(`foto-parti: ${totale[3]} scaricate ora, ${totale[4]} parti senza foto${senza.length ? ': ' + senza.join(', ') : ''}`);
 
+  // La lista si riscrive dopo il sync: contiene solo le parti rimaste senza foto oggi.
+  const lista = run('npx', ['tsx', 'scripts/foto-da-cercare.ts', 'lista']);
+  if (lista.code !== 0) { console.log(`foto-parti: lista delle foto da caricare fallita (exit ${lista.code})`); return 1; }
+
   const thumbs = run('npx', ['tsx', 'scripts/build-part-thumbs.ts']);
   if (thumbs.code !== 0) { console.log(`foto-parti: build:thumbs fallito (exit ${thumbs.code})`); return 1; }
 
@@ -65,10 +71,10 @@ function main(): number {
     if (parts.code !== 0) { console.log(`foto-parti: build:parts fallito (exit ${parts.code})`); return 1; }
   }
 
-  const daCommittare = [...cambiati([IMMAGINI]), ...(sporchiPrima.length ? [] : cambiati(DATI))];
+  const daCommittare = [...cambiati([IMMAGINI, LISTA]), ...(sporchiPrima.length ? [] : cambiati(DATI))];
   if (!daCommittare.length) { console.log('foto-parti: niente da committare'); return 0; }
   if (noCommit) { console.log(`foto-parti: --no-commit, cambiati: ${daCommittare.length} file`); return 0; }
-  const paths = sporchiPrima.length ? [IMMAGINI] : [IMMAGINI, ...DATI];
+  const paths = sporchiPrima.length ? [IMMAGINI, LISTA] : [IMMAGINI, LISTA, ...DATI];
   if (run('git', ['add', '--', ...paths]).code !== 0) return 1;
   const oggi = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
   const c = run('git', ['commit', '-m', `part images [${oggi}]`, '--', ...paths]);

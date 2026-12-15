@@ -22,6 +22,11 @@
  * scrive il passo «foto mancanti» di /update-parts, partendo da tmp/foto-mancanti.json che questo
  * script riscrive a ogni giro con le parti rimaste senza foto.
  *
+ * Foto caricate a mano: per le parti che nessuna fonte da' (docs/foto-da-caricare.md, generato da
+ * `foto-da-cercare.ts lista`), l'utente carica `<id>.png` in data/foto-caricate/. Vince su tutta la
+ * catena, ma solo se il modello l'ha verificata (data/foto-caricate.json, stessa impronta sha256):
+ * vedi scripts/lib/foto-caricate.ts.
+ *
  * Idempotenza: una parte con `public/images/parts/<id>.png` gia' su disco non viene ritoccata
  * (si assicura solo che il master abbia `image.file`). `--force <id>` forza il ri-download di
  * UNA parte sola. Mai silenzioso: exit 0 anche con parti mancanti, ma il report a stampa elenca
@@ -32,6 +37,7 @@ import { join } from 'path';
 import sharp from 'sharp';
 import { apiGet, sleep, readJson, today } from './lib/wiki';
 import { isFotoUfficiale, scontornaFoto } from './lib/scontorno-tt';
+import { leggiVerifiche, provaScontorno, statoCaricata, type Verifiche } from './lib/foto-caricate';
 
 const ROOT = join(import.meta.dirname, '..');
 const DATA = join(ROOT, 'data');
@@ -305,11 +311,12 @@ async function downloadImageBuffer(url: string): Promise<Buffer> {
 }
 
 // ---------- Elaborazione per categoria ----------
-interface MissingEntry { id: string; reason: string; detail?: string }
+/** `url`: la foto trovata ma non scaricata (CDN in 403); `pagina`: la pagina wiki letta. */
+interface MissingEntry { id: string; reason: string; detail?: string; url?: string; pagina?: string }
 interface CategoryReport { total: number; already: number; downloaded: number; missing: MissingEntry[] }
 
 async function processCategory(
-  cat: Category, parts: MasterPart[], overrides: Record<string, string>,
+  cat: Category, parts: MasterPart[], overrides: Record<string, string>, verifiche: Verifiche,
 ): Promise<CategoryReport> {
   const report: CategoryReport = { total: parts.length, already: 0, downloaded: 0, missing: [] };
   if (parts.length === 0) return report;
@@ -331,12 +338,38 @@ async function processCategory(
       continue;
     }
 
+    // Foto caricata a mano e verificata dal modello: vince su tutto. Lo sfondo si toglie solo se il
+    // modello ha visto lo scontorno riuscito (`sfondo: 'tolto'`).
+    const caricata = statoCaricata(part.id, verifiche);
+    if (caricata.stato === 'ok') {
+      try {
+        let buffer: Buffer = readFileSync(caricata.foto!.percorso);
+        if (caricata.verifica!.sfondo === 'tolto') {
+          const s = await provaScontorno(buffer);
+          if (!s) throw new Error('scontorno non riuscito');
+          buffer = s.buffer;
+        }
+        await sharp(buffer)
+          .resize({ width: 512, height: 512, fit: 'inside', withoutEnlargement: true })
+          .png()
+          .toFile(destPath);
+        part.image = { file: `${part.id}.png`, wikiFile: `caricata:${caricata.foto!.nome}`, fetchedAt: today() };
+        report.downloaded++;
+        console.log(`  ${part.id}: foto caricata ${caricata.foto!.nome}`);
+      } catch (e) {
+        report.missing.push({ id: part.id, reason: 'foto caricata non elaborata', detail: e instanceof Error ? e.message : String(e) });
+      }
+      continue;
+    }
+
+    let pageTitle: string | null = null;
+    let resolved: Resolved | null = null;
     try {
-      const pageTitle = matchPage(part, index);
-      const resolved = await resolveImage(part, pageTitle, overrides);
+      pageTitle = matchPage(part, index);
+      resolved = await resolveImage(part, pageTitle, overrides);
       if (!resolved) {
         const reason = pageTitle || part.source?.page ? 'pagina senza immagine risolvibile' : 'nessuna pagina';
-        report.missing.push({ id: part.id, reason });
+        report.missing.push({ id: part.id, reason, pagina: pageTitle ?? part.source?.page });
         continue;
       }
       let buffer = await downloadImageBuffer(resolved.url);
@@ -353,6 +386,7 @@ async function processCategory(
     } catch (e) {
       report.missing.push({
         id: part.id, reason: 'download fallito', detail: e instanceof Error ? e.message : String(e),
+        url: resolved?.url, pagina: pageTitle ?? part.source?.page,
       });
     }
   }
@@ -364,13 +398,14 @@ async function main() {
   mkdirSync(IMAGES_DIR, { recursive: true });
   const master: Master = JSON.parse(readFileSync(MASTER_PATH, 'utf8'));
   const overrides = readJson<Record<string, string>>(OVERRIDES_PATH, {});
+  const verifiche = leggiVerifiche();
 
   const before = JSON.stringify(master);
 
   const reports: Partial<Record<Category, CategoryReport>> = {};
   for (const cat of CATEGORY_ORDER) {
     const parts = (master[cat] as MasterPart[] | undefined) ?? [];
-    reports[cat] = await processCategory(cat, parts, overrides);
+    reports[cat] = await processCategory(cat, parts, overrides, verifiche);
   }
 
   const after = JSON.stringify(master);
@@ -402,7 +437,10 @@ async function main() {
   // Elenco per il passo «foto mancanti» di /update-parts (scripts/foto-da-cercare.ts): si riscrive
   // a ogni giro, cosi' contiene solo le parti che il wiki non ha dato nemmeno oggi.
   const mancanti = CATEGORY_ORDER.flatMap((cat) => reports[cat]!.missing.map((m) => (
-    { id: m.id, category: cat, motivo: m.reason + (m.detail ? ` (${m.detail})` : '') }
+    {
+      id: m.id, category: cat, motivo: m.reason + (m.detail ? ` (${m.detail})` : ''),
+      ...(m.url ? { url: m.url } : {}), ...(m.pagina ? { pagina: m.pagina } : {}),
+    }
   )));
   mkdirSync(join(ROOT, 'tmp'), { recursive: true });
   writeFileSync(MANCANTI_PATH, JSON.stringify({ data: today(), mancanti }, null, 2) + '\n');

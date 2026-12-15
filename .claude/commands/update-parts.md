@@ -22,7 +22,7 @@ diff e' codice deterministico e lo stato sta in `data/wiki-scan.json`.
 
 ## Flusso
 
-### 0. Foto mancanti dal sito ufficiale
+### 0. Foto mancanti: foto caricate e sito ufficiale
 
 Si fa ogni giorno, prima del punto 1, anche quando poi la worklist e' vuota.
 
@@ -30,10 +30,30 @@ Si fa ogni giorno, prima del punto 1, anche quando poi la worklist e' vuota.
 npm run foto:cerca
 ```
 
-Se stampa `DA CERCARE: 0` passa al punto 1. Altrimenti leggi `tmp/foto-da-cercare.json`: sono le
-parti che il wiki non ha dato nemmeno ieri (`perche`), con nomi e codici prodotto Takara Tomy
-(`codiciTT`). Per ognuna cerchi la foto sul sito ufficiale; **tu scegli l'immagine, il resto e' codice**:
-il download, lo sfondo reso trasparente e le miniature li fa lo step `foto-parti` del `.bat`.
+Il comando fa prima `git pull` (porta le foto che l'utente ha caricato su GitHub), poi stampa due righe:
+`DA CERCARE: N` e `DA VERIFICARE: N`. Se sono entrambe 0 passa al punto 1. **Tu guardi le foto e decidi,
+il resto e' codice**: il download, lo sfondo reso trasparente e le miniature li fa lo step `foto-parti`
+del `.bat`.
+
+**A. Foto caricate dall'utente** (`tmp/foto-da-verificare.json`). Per ognuna guarda col tool Read la foto
+(`foto`) e, se c'e', l'anteprima dello scontorno su fondo grigio (`anteprimaScontorno`). Per sapere com'e'
+il pezzo leggi la sua pagina del wiki con l'API (`paginaWiki`):
+`curl -s -A "beyblade-combo-finder/1.0" "https://beyblade.fandom.com/api.php?action=parse&page=<pagina>&prop=wikitext&format=json&formatversion=2"`.
+
+1. Accetti solo se la foto mostra **quel pezzo e da solo**: il tipo giusto (`categoria`: una lama, un lock
+   chip, un ratchet...), nome, scritte, forma e colori coerenti con la pagina. Il bey montato, la
+   confezione, un altro pezzo, una foto sfocata o tagliata non vanno.
+2. Accettata: `npx tsx scripts/foto-da-cercare.ts verifica <id> ok tolto "<cosa hai visto>"` se
+   l'anteprima mostra il pezzo intero col fondo tolto (o `scontorno` e' `gia-trasparente`);
+   `npx tsx scripts/foto-da-cercare.ts verifica <id> ok originale "<cosa hai visto>"` se lo scontorno
+   mangia parti del pezzo o non e' riuscito: va online la foto com'e'.
+3. Non accettata: `npx tsx scripts/foto-da-cercare.ts verifica <id> no "<motivo>"`. Il motivo lo legge
+   l'utente nella lista pubblica: scrivilo in italiano, in una frase che dica cosa caricare invece
+   («e' il bey montato: serve il lock chip da solo»).
+4. Se non sei sicuro, `no` col motivo del dubbio: una foto sbagliata finirebbe sul sito e nei caroselli.
+
+**B. Sito ufficiale Takara Tomy** (`tmp/foto-da-cercare.json`): le parti che il wiki non ha dato nemmeno
+ieri (`perche`), con nomi e codici prodotto Takara Tomy (`codiciTT`). Per ognuna cerchi la foto sul sito.
 
 1. La pagina del prodotto e' `https://beyblade.takaratomy.co.jp/beyblade-x/lineup/<codice>.html`,
    col codice minuscolo e senza trattino (`BX-53` → `bx53.html`). I codici `BX-00`/`CX-00` sono
@@ -49,11 +69,12 @@ il download, lo sfondo reso trasparente e le miniature li fa lo step `foto-parti
    `npx tsx scripts/foto-da-cercare.ts registra <id> "BX53_06@1.png da bx53.html"`.
 4. Non trovata o non sicuro: **nessun override**, che una foto sbagliata finirebbe sul sito e nei
    caroselli. Registra `npx tsx scripts/foto-da-cercare.ts registra <id> "<cosa hai visto>"`: la
-   parte resta senza foto, i caroselli che la mostrano non escono e l'utente riceve l'avviso
-   WhatsApp. La ricerca si ripete da sola dopo 30 giorni.
+   parte resta senza foto, i caroselli che la mostrano non escono, e la parte resta nella lista
+   `docs/foto-da-caricare.md` da cui l'utente puo' caricarla. La ricerca si ripete da sola dopo 30 giorni.
 
-Committa `data/image-overrides.json` e `data/foto-cercate.json` con il commit di questo comando (al
-punto 8, o con quello di `wiki scan` se la worklist e' vuota).
+Committa `data/image-overrides.json`, `data/foto-cercate.json` e `data/foto-caricate.json` con il commit
+di questo comando (al punto 8, o con quello di `wiki scan` se la worklist e' vuota). La lista
+`docs/foto-da-caricare.md` non la tocchi: la riscrive lo step `foto-parti`.
 
 ### 1. Scoprire cosa e' cambiato
 
@@ -62,7 +83,7 @@ npm run scan:wiki
 ```
 
 Se stampa `WORKLIST VUOTA`: non c'e' niente da fare per le parti. Committa `data/wiki-scan.json`,
-`data/releases.json` e i due file del punto 0, **ciascuno solo se e' cambiato** (`git status --short -- data/wiki-scan.json data/releases.json data/image-overrides.json data/foto-cercate.json`),
+`data/releases.json` e i tre file del punto 0, **ciascuno solo se e' cambiato** (`git status --short -- data/wiki-scan.json data/releases.json data/image-overrides.json data/foto-cercate.json data/foto-caricate.json`),
 con messaggio `wiki scan: nessuna novita' [data]`, poi **fermati qui**. Non lanciare merge, build
 o verifiche. `releases.json` (date di uscita per bbxdealmonitor) puo' cambiare anche in un giorno
 senza parti nuove: le liste vengono rilette a ogni revid diverso, indipendentemente da quante
@@ -199,7 +220,7 @@ rifa' tutto da capo invece di credere di aver gia' guardato.
 ### 8. Committare
 
 ```
-git add data/parts-master.json data/parts.json data/parts-master-conflicts.json data/wiki-scan.json data/releases.json public/images/parts data/image-overrides.json data/foto-cercate.json
+git add data/parts-master.json data/parts.json data/parts-master-conflicts.json data/wiki-scan.json data/releases.json public/images/parts data/image-overrides.json data/foto-cercate.json data/foto-caricate.json
 git commit -m "update parts database [2026-08-14]" && git push
 ```
 Nel messaggio va la **data di oggi** al posto di `2026-08-14`: e' un esempio, non un segnaposto da
