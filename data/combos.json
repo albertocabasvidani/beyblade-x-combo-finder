@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T03:04:41.723Z",
+  "lastUpdated": "2026-12-15T03:07:36.248Z",
   "combos": [
     {
       "id": "wizard-rod-1-60-hexa",
@@ -129237,7 +129237,7 @@
       "assistBlade": null,
       "displayName": "Wizard Rod 1-60 Low Orb",
       "type": "stamina",
-      "score": 5.26,
+      "score": 5.25,
       "scoreBreakdown": {
         "performance": 0.623,
         "presence": 0.325,
@@ -130226,7 +130226,7 @@
             "xtreme"
           ],
           "usageTrend": "stable",
-          "score": 4.04,
+          "score": 4.03,
           "tags": [
             "tournament-proven"
           ]
@@ -130281,7 +130281,7 @@
             "xtreme"
           ],
           "usageTrend": "stable",
-          "score": 5.26,
+          "score": 5.25,
           "tags": [
             "tournament-proven"
           ]
@@ -139331,7 +139331,7 @@
       "score": 4.82,
       "scoreBreakdown": {
         "performance": 0.516,
-        "presence": 0.352,
+        "presence": 0.351,
         "corroboration": 0.773,
         "tournamentEvents": 40,
         "wins": 13,
@@ -140190,7 +140190,7 @@
       "windows": {
         "30": {
           "performance": 0.096,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.5,
           "tournamentEvents": 1,
           "wins": 0,
@@ -140208,7 +140208,7 @@
         },
         "90": {
           "performance": 0.374,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.615,
           "tournamentEvents": 7,
           "wins": 4,
@@ -140226,7 +140226,7 @@
         },
         "180": {
           "performance": 0.427,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.615,
           "tournamentEvents": 11,
           "wins": 5,
@@ -140245,7 +140245,7 @@
         },
         "365": {
           "performance": 0.516,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.773,
           "tournamentEvents": 40,
           "wins": 13,
@@ -196246,7 +196246,7 @@
       "overBlade": null,
       "displayName": "Glory Valkyrie Elevate",
       "type": "attack",
-      "score": 3,
+      "score": 2.99,
       "scoreBreakdown": {
         "performance": 0.451,
         "presence": 0,
@@ -196559,7 +196559,7 @@
           "stadiums": [
             "xtreme"
           ],
-          "score": 3,
+          "score": 2.99,
           "tags": [
             "tournament-proven"
           ]
@@ -196575,7 +196575,7 @@
           "stadiums": [
             "xtreme"
           ],
-          "score": 3,
+          "score": 2.99,
           "tags": [
             "tournament-proven"
           ]
@@ -204042,7 +204042,7 @@
           ]
         },
         "90": {
-          "performance": 0.318,
+          "performance": 0.317,
           "presence": 0,
           "corroboration": 0.474,
           "tournamentEvents": 6,
@@ -232835,7 +232835,7 @@
       "type": "defense",
       "score": 2.12,
       "scoreBreakdown": {
-        "performance": 0.251,
+        "performance": 0.25,
         "presence": 0,
         "corroboration": 0.643,
         "tournamentEvents": 17,
@@ -233121,7 +233121,7 @@
           ]
         },
         "365": {
-          "performance": 0.251,
+          "performance": 0.25,
           "presence": 0,
           "corroboration": 0.643,
           "tournamentEvents": 17,
@@ -242195,6 +242195,188 @@
             "xtreme"
           ],
           "score": 1.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "aero-pegasus-1-60-metal-taper",
+      "line": "bx",
+      "blade": "aero-pegasus",
+      "ratchet": "1-60",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Aero Pegasus 1-60 Metal Taper",
+      "type": "attack",
+      "score": 1.94,
+      "scoreBreakdown": {
+        "performance": 0.336,
+        "presence": 0,
+        "corroboration": 0.583,
+        "tournamentEvents": 3,
+        "wins": 2,
+        "topCutAppearances": 3,
+        "lastPlacementDate": "2026-12-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — 3on3 Deck the Halls Bey Bash",
+          "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        },
+        {
+          "name": "WBO — Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
+          "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        },
+        {
+          "name": "WBO — Beyblade X @ Kryptonic Comics Episode III: HAPPY HOLIDAYS!",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/",
+          "weight": 0.95,
+          "date": "2026-12-13"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-3on3-deck-the-halls-bey-bash",
+            "eventName": "3on3 Deck the Halls Bey Bash",
+            "date": "2026-12-12",
+            "placement": 1,
+            "players": 25,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
+            "eventName": "Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
+            "date": "2026-12-12",
+            "placement": 2,
+            "players": 21,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
+          },
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-beyblade-x-kryptonic-comics-episode-iii-happy-holidays",
+            "eventName": "Beyblade X @ Kryptonic Comics Episode III: HAPPY HOLIDAYS!",
+            "date": "2026-12-13",
+            "placement": 1,
+            "players": 20,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-3on3-deck-the-halls-bey-bash",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/"
+          },
+          {
+            "source": "wbo-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
+          },
+          {
+            "source": "wbo-beyblade-x-kryptonic-comics-episode-iii-happy-holidays",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.336,
+          "presence": 0,
+          "corroboration": 0.583,
+          "tournamentEvents": 3,
+          "wins": 2,
+          "topCutAppearances": 3,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.94,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.336,
+          "presence": 0,
+          "corroboration": 0.583,
+          "tournamentEvents": 3,
+          "wins": 2,
+          "topCutAppearances": 3,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.94,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.336,
+          "presence": 0,
+          "corroboration": 0.583,
+          "tournamentEvents": 3,
+          "wins": 2,
+          "topCutAppearances": 3,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.94,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.336,
+          "presence": 0,
+          "corroboration": 0.583,
+          "tournamentEvents": 3,
+          "wins": 2,
+          "topCutAppearances": 3,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.94,
           "tags": [
             "tournament-proven"
           ]
@@ -256061,166 +256243,6 @@
           "wins": 0,
           "topCutAppearances": 6,
           "lastPlacementDate": "2026-12-11",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "aero-pegasus-1-60-metal-taper",
-      "line": "bx",
-      "blade": "aero-pegasus",
-      "ratchet": "1-60",
-      "bit": "metal-taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Aero Pegasus 1-60 Metal Taper",
-      "type": "attack",
-      "score": 1.68,
-      "scoreBreakdown": {
-        "performance": 0.336,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 3,
-        "wins": 2,
-        "topCutAppearances": 3,
-        "lastPlacementDate": "2026-12-13",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — 3on3 Deck the Halls Bey Bash",
-          "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        },
-        {
-          "name": "WBO — Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
-          "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        },
-        {
-          "name": "WBO — Beyblade X @ Kryptonic Comics Episode III: HAPPY HOLIDAYS!",
-          "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/",
-          "weight": 0.95,
-          "date": "2026-12-13"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-3on3-deck-the-halls-bey-bash",
-            "eventName": "3on3 Deck the Halls Bey Bash",
-            "date": "2026-12-12",
-            "placement": 1,
-            "players": 25,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
-            "eventName": "Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
-            "date": "2026-12-12",
-            "placement": 2,
-            "players": 21,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
-          },
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-beyblade-x-kryptonic-comics-episode-iii-happy-holidays",
-            "eventName": "Beyblade X @ Kryptonic Comics Episode III: HAPPY HOLIDAYS!",
-            "date": "2026-12-13",
-            "placement": 1,
-            "players": 20,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.336,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 3,
-          "wins": 2,
-          "topCutAppearances": 3,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.336,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 3,
-          "wins": 2,
-          "topCutAppearances": 3,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.336,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 3,
-          "wins": 2,
-          "topCutAppearances": 3,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.336,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 3,
-          "wins": 2,
-          "topCutAppearances": 3,
-          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -286032,7 +286054,7 @@
       },
       "windows": {
         "180": {
-          "performance": 0.121,
+          "performance": 0.12,
           "presence": 0,
           "corroboration": 0.583,
           "tournamentEvents": 4,
@@ -335271,6 +335293,138 @@
       }
     },
     {
+      "id": "emperor-tough-fortress-heavy-9-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "heavy",
+      "overBlade": "tough",
+      "displayName": "Emperor Fortress Tough H 9-60 Narrow",
+      "type": "defense",
+      "score": 0.93,
+      "scoreBreakdown": {
+        "performance": 0.161,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Neophoenix’s Dragoons Domain",
+          "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-neophoenixs-dragoons-domain",
+            "eventName": "Neophoenix’s Dragoons Domain",
+            "date": "2026-12-12",
+            "placement": 2,
+            "players": 53,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-neophoenix-s-dragoons-domain",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.161,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.93,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.161,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.93,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.161,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.93,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.161,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.93,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "meteor-dragoon-7-70-rubber-accel",
       "line": "bx",
       "blade": "meteor-dragoon",
@@ -341771,6 +341925,138 @@
             "xtreme"
           ],
           "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.148,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.89,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "emperor-peak-delta-heavy-1-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "low-rush",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 1-60 Low Rush",
+      "type": "balance",
+      "score": 0.89,
+      "scoreBreakdown": {
+        "performance": 0.148,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Liga BBX S2 Expand 13/12/2026",
+          "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/",
+          "weight": 0.95,
+          "date": "2026-12-13"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-ranked-s2-expand-13-12-2026",
+            "eventName": "Liga BBX S2 Expand 13/12/2026",
+            "date": "2026-12-13",
+            "placement": 1,
+            "players": 18,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-liga-bbx-s2-expand-13-12-2026",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.148,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.89,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.148,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.89,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.148,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.89,
           "tags": [
             "tournament-proven"
           ]
@@ -349098,6 +349384,138 @@
       }
     },
     {
+      "id": "hellsnether-metal-taper",
+      "line": "ux",
+      "blade": "hellsnether",
+      "ratchet": null,
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "HellsNether Metal Taper",
+      "type": "balance",
+      "score": 0.86,
+      "scoreBreakdown": {
+        "performance": 0.14,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Top Cut Toy Drive!",
+          "url": "https://worldbeyblade.org/tournaments/top-cut-toy-drive/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-top-cut-toy-drive",
+            "eventName": "Top Cut Toy Drive!",
+            "date": "2026-12-12",
+            "placement": 2,
+            "players": 38,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/top-cut-toy-drive/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-top-cut-toy-drive",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/top-cut-toy-drive/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.14,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.86,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.14,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.86,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.14,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.86,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.14,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.86,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "normal-flow-delta-slash-5-60-hexa",
       "line": "cx",
       "blade": null,
@@ -352786,6 +353204,270 @@
       }
     },
     {
+      "id": "emperor-weight-tread-heavy-9-60-metal-taper",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "metal-taper",
+      "lockChip": "emperor",
+      "mainBlade": "tread",
+      "assistBlade": "heavy",
+      "overBlade": "weight",
+      "displayName": "Emperor Tread Weight H 9-60 Metal Taper",
+      "type": "defense",
+      "score": 0.84,
+      "scoreBreakdown": {
+        "performance": 0.135,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Xtreme Dashwood #8",
+          "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-xtreme-dashwood-8",
+            "eventName": "Xtreme Dashwood #8",
+            "date": "2026-12-12",
+            "placement": 2,
+            "players": 35,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-xtreme-dashwood-8",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.135,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.135,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.135,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.135,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "knight-shield-v2-5-60-narrow",
+      "line": "bx",
+      "blade": "knight-shield-v2",
+      "ratchet": "5-60",
+      "bit": "narrow",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Knight Shield V2 5-60 Narrow",
+      "type": "defense",
+      "score": 0.84,
+      "scoreBreakdown": {
+        "performance": 0.135,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Xtreme Dashwood #8",
+          "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-xtreme-dashwood-8",
+            "eventName": "Xtreme Dashwood #8",
+            "date": "2026-12-12",
+            "placement": 2,
+            "players": 35,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-xtreme-dashwood-8",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.135,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.135,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.135,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.135,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "shark-scale-7-60-trans-kick",
       "line": "bx",
       "blade": "shark-scale",
@@ -356424,130 +357106,6 @@
       }
     },
     {
-      "id": "emperor-tough-fortress-heavy-9-60-narrow",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "9-60",
-      "bit": "narrow",
-      "lockChip": "emperor",
-      "mainBlade": "fortress",
-      "assistBlade": "heavy",
-      "overBlade": "tough",
-      "displayName": "Emperor Fortress Tough H 9-60 Narrow",
-      "type": "defense",
-      "score": 0.83,
-      "scoreBreakdown": {
-        "performance": 0.161,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Neophoenix’s Dragoons Domain",
-          "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-neophoenixs-dragoons-domain",
-            "eventName": "Neophoenix’s Dragoons Domain",
-            "date": "2026-12-12",
-            "placement": 2,
-            "players": 53,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.161,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.83,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.161,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.83,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.161,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.83,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.161,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.83,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "hover-wyvern-9-70-low-orb",
       "line": "bx",
       "blade": "hover-wyvern",
@@ -358751,6 +359309,138 @@
           "wins": 1,
           "topCutAppearances": 4,
           "lastPlacementDate": "2026-01-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.82,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "silver-wolf-9-80-wall-ball",
+      "line": "bx",
+      "blade": "silver-wolf",
+      "ratchet": "9-80",
+      "bit": "wall-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Silver Wolf 9-80 Wall Ball",
+      "type": "stamina",
+      "score": 0.82,
+      "scoreBreakdown": {
+        "performance": 0.128,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Beyblade @ Semmes [12/13/26]",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-semmes-12-13-26/",
+          "weight": 0.95,
+          "date": "2026-12-13"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-beyblade-semmes-12-13-26",
+            "eventName": "Beyblade @ Semmes [12/13/26]",
+            "date": "2026-12-13",
+            "placement": 1,
+            "players": 13,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/beyblade-semmes-12-13-26/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-beyblade-semmes-12-13-26",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/beyblade-semmes-12-13-26/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.128,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.82,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.128,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.82,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.128,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.82,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.128,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -365940,26 +366630,26 @@
       }
     },
     {
-      "id": "emperor-peak-delta-heavy-1-60-low-rush",
+      "id": "emperor-tough-tread-heavy-8-80-rubber-accel",
       "line": "cx",
       "blade": null,
-      "ratchet": "1-60",
-      "bit": "low-rush",
+      "ratchet": "8-80",
+      "bit": "rubber-accel",
       "lockChip": "emperor",
-      "mainBlade": "delta",
+      "mainBlade": "tread",
       "assistBlade": "heavy",
-      "overBlade": "peak",
-      "displayName": "Emperor Delta Peak H 1-60 Low Rush",
-      "type": "balance",
+      "overBlade": "tough",
+      "displayName": "Emperor Tread Tough H 8-80 Rubber Accel",
+      "type": "defense",
       "score": 0.79,
       "scoreBreakdown": {
-        "performance": 0.148,
+        "performance": 0.118,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
         "wins": 1,
         "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-13",
+        "lastPlacementDate": "2026-12-03",
         "stadiums": [
           "xtreme"
         ]
@@ -365970,10 +366660,10 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — Liga BBX S2 Expand 13/12/2026",
-          "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/",
+          "name": "WBO — Big Chillin’ @ Bad Machines #9 – Pokémon Battle!",
+          "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/",
           "weight": 0.95,
-          "date": "2026-12-13"
+          "date": "2026-12-03"
         }
       ],
       "dateAdded": "2026-12-15",
@@ -365983,28 +366673,36 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-ranked-s2-expand-13-12-2026",
-            "eventName": "Liga BBX S2 Expand 13/12/2026",
-            "date": "2026-12-13",
+            "eventId": "wbo-site-big-chillin-bad-machines-9-pokemon-battle",
+            "eventName": "Big Chillin’ @ Bad Machines #9 – Pokémon Battle!",
+            "date": "2026-12-03",
             "placement": 1,
-            "players": 18,
+            "players": 13,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/"
+            "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/"
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-big-chillin-bad-machines-9-pok-mon-battle",
+            "date": "2026-12-03",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.148,
+          "performance": 0.118,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 1,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
+          "lastPlacementDate": "2026-12-03",
           "stadiums": [
             "xtreme"
           ],
@@ -366014,13 +366712,13 @@
           ]
         },
         "90": {
-          "performance": 0.148,
+          "performance": 0.118,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 1,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
+          "lastPlacementDate": "2026-12-03",
           "stadiums": [
             "xtreme"
           ],
@@ -366030,13 +366728,13 @@
           ]
         },
         "180": {
-          "performance": 0.148,
+          "performance": 0.118,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 1,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
+          "lastPlacementDate": "2026-12-03",
           "stadiums": [
             "xtreme"
           ],
@@ -366046,13 +366744,409 @@
           ]
         },
         "365": {
-          "performance": 0.148,
+          "performance": 0.118,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 1,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
+          "lastPlacementDate": "2026-12-03",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "golem-rock-6-60-low-point",
+      "line": "bx",
+      "blade": "golem-rock",
+      "ratchet": "6-60",
+      "bit": "low-point",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Golem Rock 6-60 Low Point",
+      "type": "defense",
+      "score": 0.79,
+      "scoreBreakdown": {
+        "performance": 0.118,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-03",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Big Chillin’ @ Bad Machines #9 – Pokémon Battle!",
+          "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/",
+          "weight": 0.95,
+          "date": "2026-12-03"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-big-chillin-bad-machines-9-pokemon-battle",
+            "eventName": "Big Chillin’ @ Bad Machines #9 – Pokémon Battle!",
+            "date": "2026-12-03",
+            "placement": 1,
+            "players": 13,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-big-chillin-bad-machines-9-pok-mon-battle",
+            "date": "2026-12-03",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.118,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-03",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.118,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-03",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.118,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-03",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.118,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-03",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "normal-tough-tread-heavy-3-60-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "narrow",
+      "lockChip": "normal",
+      "mainBlade": "tread",
+      "assistBlade": "heavy",
+      "overBlade": "tough",
+      "displayName": "Normal Tread Tough H 3-60 Narrow",
+      "type": "defense",
+      "score": 0.79,
+      "scoreBreakdown": {
+        "performance": 0.117,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-07",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Sundown Showdown #6",
+          "url": "https://worldbeyblade.org/tournaments/sundown-showdown-6/",
+          "weight": 0.95,
+          "date": "2026-12-07"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-sundown-showdown-6",
+            "eventName": "Sundown Showdown #6",
+            "date": "2026-12-07",
+            "placement": 2,
+            "players": 28,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/sundown-showdown-6/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-sundown-showdown-6",
+            "date": "2026-12-07",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/sundown-showdown-6/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-07",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-07",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-07",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-07",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "normal-weight-delta-heavy-9-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "kick",
+      "lockChip": "normal",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "weight",
+      "displayName": "Normal Delta Weight H 9-60 Kick",
+      "type": "balance",
+      "score": 0.79,
+      "scoreBreakdown": {
+        "performance": 0.117,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Neophoenix’s Dragoons Domain",
+          "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-neophoenixs-dragoons-domain",
+            "eventName": "Neophoenix’s Dragoons Domain",
+            "date": "2026-12-12",
+            "placement": 3,
+            "players": 53,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-neophoenix-s-dragoons-domain",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -369945,6 +371039,270 @@
       }
     },
     {
+      "id": "emperor-peak-delta-heavy-9-60-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "hexa",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 9-60 Hexa",
+      "type": "balance",
+      "score": 0.78,
+      "scoreBreakdown": {
+        "performance": 0.114,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Liga Vale do Itajaí – Ranqueado Mensal #3.",
+          "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/",
+          "weight": 0.95,
+          "date": "2026-12-13"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-liga-vale-do-itajai-ranqueado-mensal-3",
+            "eventName": "Liga Vale do Itajaí – Ranqueado Mensal #3.",
+            "date": "2026-12-13",
+            "placement": 1,
+            "players": 10,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-liga-vale-do-itaja-ranqueado-mensal-3",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.114,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.114,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.114,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.114,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shark-scale-9-70-rubber-accel",
+      "line": "bx",
+      "blade": "shark-scale",
+      "ratchet": "9-70",
+      "bit": "rubber-accel",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Scale 9-70 Rubber Accel",
+      "type": "attack",
+      "score": 0.78,
+      "scoreBreakdown": {
+        "performance": 0.114,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Liga Vale do Itajaí – Ranqueado Mensal #3.",
+          "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/",
+          "weight": 0.95,
+          "date": "2026-12-13"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-liga-vale-do-itajai-ranqueado-mensal-3",
+            "eventName": "Liga Vale do Itajaí – Ranqueado Mensal #3.",
+            "date": "2026-12-13",
+            "placement": 1,
+            "players": 10,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-liga-vale-do-itaja-ranqueado-mensal-3",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.114,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.114,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.114,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.114,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "dran-strike-3-70-level",
       "line": "bx",
       "blade": "dran-strike",
@@ -372145,6 +373503,138 @@
           "wins": 1,
           "topCutAppearances": 3,
           "lastPlacementDate": "2026-04-28",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.77,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "luster-dragoon-7-60-rubber-accel",
+      "line": "bx",
+      "blade": "luster-dragoon",
+      "ratchet": "7-60",
+      "bit": "rubber-accel",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Luster Dragoon 7-60 Rubber Accel",
+      "type": "attack",
+      "score": 0.77,
+      "scoreBreakdown": {
+        "performance": 0.113,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — BEYS N BEACHES #6 BX53",
+          "url": "https://worldbeyblade.org/tournaments/beys-n-beaches-6-bx53/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-beys-n-beaches-6-bx53",
+            "eventName": "BEYS N BEACHES #6 BX53",
+            "date": "2026-12-12",
+            "placement": 1,
+            "players": 10,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/beys-n-beaches-6-bx53/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-beys-n-beaches-6-bx53",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/beys-n-beaches-6-bx53/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.113,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.77,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.113,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.77,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.113,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.77,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.113,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -375413,22 +376903,22 @@
       }
     },
     {
-      "id": "hellsnether-metal-taper",
-      "line": "ux",
-      "blade": "hellsnether",
-      "ratchet": null,
-      "bit": "metal-taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "HellsNether Metal Taper",
-      "type": "balance",
+      "id": "emperor-weight-fortress-heavy-5-50-narrow",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-50",
+      "bit": "narrow",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "heavy",
+      "overBlade": "weight",
+      "displayName": "Emperor Fortress Weight H 5-50 Narrow",
+      "type": "defense",
       "score": 0.76,
       "scoreBreakdown": {
-        "performance": 0.14,
+        "performance": 0.108,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
         "wins": 0,
         "topCutAppearances": 1,
@@ -375443,8 +376933,8 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — Top Cut Toy Drive!",
-          "url": "https://worldbeyblade.org/tournaments/top-cut-toy-drive/",
+          "name": "WBO — Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
+          "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/",
           "weight": 0.95,
           "date": "2026-12-12"
         }
@@ -375456,24 +376946,32 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-top-cut-toy-drive",
-            "eventName": "Top Cut Toy Drive!",
+            "eventId": "wbo-site-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
+            "eventName": "Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
             "date": "2026-12-12",
             "placement": 2,
-            "players": 38,
+            "players": 21,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/top-cut-toy-drive/"
+            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.14,
+          "performance": 0.108,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -375487,9 +376985,9 @@
           ]
         },
         "90": {
-          "performance": 0.14,
+          "performance": 0.108,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -375503,9 +377001,9 @@
           ]
         },
         "180": {
-          "performance": 0.14,
+          "performance": 0.108,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -375519,9 +377017,141 @@
           ]
         },
         "365": {
-          "performance": 0.14,
+          "performance": 0.108,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.76,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "valkyrie-peak-tread-gravity-9-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-rush",
+      "lockChip": "valkyrie",
+      "mainBlade": "tread",
+      "assistBlade": "gravity",
+      "overBlade": "peak",
+      "displayName": "Valkyrie Tread Peak G 9-60 Low Rush",
+      "type": "defense",
+      "score": 0.76,
+      "scoreBreakdown": {
+        "performance": 0.108,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
+          "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
+            "eventName": "Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
+            "date": "2026-12-12",
+            "placement": 2,
+            "players": 21,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.108,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.76,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.108,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.76,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.108,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.76,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.108,
+          "presence": 0,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -377585,6 +379215,138 @@
           "wins": 0,
           "topCutAppearances": 3,
           "lastPlacementDate": "2026-05-09",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.75,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mummy-curse-7-60-narrow",
+      "line": "bx",
+      "blade": "mummy-curse",
+      "ratchet": "7-60",
+      "bit": "narrow",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Mummy Curse 7-60 Narrow",
+      "type": "defense",
+      "score": 0.75,
+      "scoreBreakdown": {
+        "performance": 0.106,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Beyblade X @ Kryptonic Comics Episode III: HAPPY HOLIDAYS!",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/",
+          "weight": 0.95,
+          "date": "2026-12-13"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-beyblade-x-kryptonic-comics-episode-iii-happy-holidays",
+            "eventName": "Beyblade X @ Kryptonic Comics Episode III: HAPPY HOLIDAYS!",
+            "date": "2026-12-13",
+            "placement": 2,
+            "players": 20,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-beyblade-x-kryptonic-comics-episode-iii-happy-holidays",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.106,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.75,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.106,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.75,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.106,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.75,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.106,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -381066,150 +382828,26 @@
       }
     },
     {
-      "id": "emperor-weight-tread-heavy-9-60-metal-taper",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "9-60",
-      "bit": "metal-taper",
-      "lockChip": "emperor",
-      "mainBlade": "tread",
-      "assistBlade": "heavy",
-      "overBlade": "weight",
-      "displayName": "Emperor Tread Weight H 9-60 Metal Taper",
-      "type": "defense",
-      "score": 0.74,
-      "scoreBreakdown": {
-        "performance": 0.135,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Xtreme Dashwood #8",
-          "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-xtreme-dashwood-8",
-            "eventName": "Xtreme Dashwood #8",
-            "date": "2026-12-12",
-            "placement": 2,
-            "players": 35,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.135,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.74,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.135,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.74,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.135,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.74,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.135,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.74,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "knight-shield-v2-5-60-narrow",
+      "id": "shark-scale-7-70-hexa",
       "line": "bx",
-      "blade": "knight-shield-v2",
-      "ratchet": "5-60",
-      "bit": "narrow",
+      "blade": "shark-scale",
+      "ratchet": "7-70",
+      "bit": "hexa",
       "lockChip": null,
       "mainBlade": null,
       "assistBlade": null,
       "overBlade": null,
-      "displayName": "Knight Shield V2 5-60 Narrow",
-      "type": "defense",
+      "displayName": "Shark Scale 7-70 Hexa",
+      "type": "attack",
       "score": 0.74,
       "scoreBreakdown": {
-        "performance": 0.135,
+        "performance": 0.102,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
         "wins": 0,
         "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
+        "lastPlacementDate": "2026-12-11",
         "stadiums": [
           "xtreme"
         ]
@@ -381220,10 +382858,10 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — Xtreme Dashwood #8",
-          "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/",
+          "name": "WBO — Friday Night Beyblades #107E: WBO Ranked",
+          "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-107e-wbo-ranked/",
           "weight": 0.95,
-          "date": "2026-12-12"
+          "date": "2026-12-11"
         }
       ],
       "dateAdded": "2026-12-15",
@@ -381233,28 +382871,36 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-xtreme-dashwood-8",
-            "eventName": "Xtreme Dashwood #8",
-            "date": "2026-12-12",
+            "eventId": "wbo-site-friday-night-beyblades-107e-wbo-ranked",
+            "eventName": "Friday Night Beyblades #107E: WBO Ranked",
+            "date": "2026-12-11",
             "placement": 2,
-            "players": 35,
+            "players": 19,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/"
+            "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-107e-wbo-ranked/"
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-friday-night-beyblades-107e-wbo-ranked",
+            "date": "2026-12-11",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-107e-wbo-ranked/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.135,
+          "performance": 0.102,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-11",
           "stadiums": [
             "xtreme"
           ],
@@ -381264,13 +382910,13 @@
           ]
         },
         "90": {
-          "performance": 0.135,
+          "performance": 0.102,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-11",
           "stadiums": [
             "xtreme"
           ],
@@ -381280,13 +382926,13 @@
           ]
         },
         "180": {
-          "performance": 0.135,
+          "performance": 0.102,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-11",
           "stadiums": [
             "xtreme"
           ],
@@ -381296,13 +382942,13 @@
           ]
         },
         "365": {
-          "performance": 0.135,
+          "performance": 0.102,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-11",
           "stadiums": [
             "xtreme"
           ],
@@ -384445,6 +386091,270 @@
           "wins": 0,
           "topCutAppearances": 3,
           "lastPlacementDate": "2026-04-05",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "glory-valkyrie-unite",
+      "line": "ux",
+      "blade": "glory-valkyrie",
+      "ratchet": null,
+      "bit": "unite",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Glory Valkyrie Unite",
+      "type": "attack",
+      "score": 0.73,
+      "scoreBreakdown": {
+        "performance": 0.101,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — EXL I: Solstice – Week 7",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-7/",
+          "weight": 0.95,
+          "date": "2026-12-13"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-exl-i-solstice-week-7",
+            "eventName": "EXL I: Solstice – Week 7",
+            "date": "2026-12-13",
+            "placement": 2,
+            "players": 18,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-7/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-exl-i-solstice-week-7",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-7/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.101,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.101,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.101,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.101,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "luster-dragoon-6-60-zap",
+      "line": "bx",
+      "blade": "luster-dragoon",
+      "ratchet": "6-60",
+      "bit": "zap",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Luster Dragoon 6-60 Zap",
+      "type": "attack",
+      "score": 0.73,
+      "scoreBreakdown": {
+        "performance": 0.101,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-13",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Liga BBX S2 Expand 13/12/2026",
+          "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/",
+          "weight": 0.95,
+          "date": "2026-12-13"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-ranked-s2-expand-13-12-2026",
+            "eventName": "Liga BBX S2 Expand 13/12/2026",
+            "date": "2026-12-13",
+            "placement": 2,
+            "players": 18,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-liga-bbx-s2-expand-13-12-2026",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.101,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.101,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.101,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.73,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.101,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -388430,130 +390340,6 @@
       }
     },
     {
-      "id": "silver-wolf-9-80-wall-ball",
-      "line": "bx",
-      "blade": "silver-wolf",
-      "ratchet": "9-80",
-      "bit": "wall-ball",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Silver Wolf 9-80 Wall Ball",
-      "type": "stamina",
-      "score": 0.72,
-      "scoreBreakdown": {
-        "performance": 0.128,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-13",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Beyblade @ Semmes [12/13/26]",
-          "url": "https://worldbeyblade.org/tournaments/beyblade-semmes-12-13-26/",
-          "weight": 0.95,
-          "date": "2026-12-13"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-beyblade-semmes-12-13-26",
-            "eventName": "Beyblade @ Semmes [12/13/26]",
-            "date": "2026-12-13",
-            "placement": 1,
-            "players": 13,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/beyblade-semmes-12-13-26/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.128,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.128,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.128,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.128,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.72,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "viper-tail-3-60-level",
       "line": "bx",
       "blade": "viper-tail",
@@ -392463,6 +394249,138 @@
           "wins": 0,
           "topCutAppearances": 2,
           "lastPlacementDate": "2026-04-17",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "suppress-superion-9-60-metal-taper",
+      "line": "bx",
+      "blade": "suppress-superion",
+      "ratchet": "9-60",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "SiegSuperion 9-60 Metal Taper",
+      "type": "balance",
+      "score": 0.71,
+      "scoreBreakdown": {
+        "performance": 0.095,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Battle of the Sage’s #13",
+          "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-battle-of-the-sages-13",
+            "eventName": "Battle of the Sage’s #13",
+            "date": "2026-12-12",
+            "placement": 2,
+            "players": 16,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-battle-of-the-sage-s-13",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.095,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.095,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.095,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.095,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -397012,6 +398930,138 @@
           "wins": 0,
           "topCutAppearances": 3,
           "lastPlacementDate": "2026-02-13",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shark-edge-3-60-free-ball",
+      "line": "bx",
+      "blade": "shark-edge",
+      "ratchet": "3-60",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Edge 3-60 Free Ball",
+      "type": "attack",
+      "score": 0.7,
+      "scoreBreakdown": {
+        "performance": 0.09,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Nook Arena 56",
+          "url": "https://worldbeyblade.org/tournaments/nook-arena-56/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-nook-arena-56",
+            "eventName": "Nook Arena 56",
+            "date": "2026-12-12",
+            "placement": 1,
+            "players": 6,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/nook-arena-56/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-nook-arena-56",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/nook-arena-56/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -402337,502 +404387,6 @@
       }
     },
     {
-      "id": "emperor-tough-tread-heavy-8-80-rubber-accel",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "8-80",
-      "bit": "rubber-accel",
-      "lockChip": "emperor",
-      "mainBlade": "tread",
-      "assistBlade": "heavy",
-      "overBlade": "tough",
-      "displayName": "Emperor Tread Tough H 8-80 Rubber Accel",
-      "type": "defense",
-      "score": 0.69,
-      "scoreBreakdown": {
-        "performance": 0.118,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-03",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Big Chillin’ @ Bad Machines #9 – Pokémon Battle!",
-          "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/",
-          "weight": 0.95,
-          "date": "2026-12-03"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-big-chillin-bad-machines-9-pokemon-battle",
-            "eventName": "Big Chillin’ @ Bad Machines #9 – Pokémon Battle!",
-            "date": "2026-12-03",
-            "placement": 1,
-            "players": 13,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.118,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-03",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.118,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-03",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.118,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-03",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.118,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-03",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "golem-rock-6-60-low-point",
-      "line": "bx",
-      "blade": "golem-rock",
-      "ratchet": "6-60",
-      "bit": "low-point",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Golem Rock 6-60 Low Point",
-      "type": "defense",
-      "score": 0.69,
-      "scoreBreakdown": {
-        "performance": 0.118,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-03",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Big Chillin’ @ Bad Machines #9 – Pokémon Battle!",
-          "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/",
-          "weight": 0.95,
-          "date": "2026-12-03"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-big-chillin-bad-machines-9-pokemon-battle",
-            "eventName": "Big Chillin’ @ Bad Machines #9 – Pokémon Battle!",
-            "date": "2026-12-03",
-            "placement": 1,
-            "players": 13,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.118,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-03",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.118,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-03",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.118,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-03",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.118,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-03",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "normal-tough-tread-heavy-3-60-narrow",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "3-60",
-      "bit": "narrow",
-      "lockChip": "normal",
-      "mainBlade": "tread",
-      "assistBlade": "heavy",
-      "overBlade": "tough",
-      "displayName": "Normal Tread Tough H 3-60 Narrow",
-      "type": "defense",
-      "score": 0.69,
-      "scoreBreakdown": {
-        "performance": 0.117,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-07",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Sundown Showdown #6",
-          "url": "https://worldbeyblade.org/tournaments/sundown-showdown-6/",
-          "weight": 0.95,
-          "date": "2026-12-07"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-sundown-showdown-6",
-            "eventName": "Sundown Showdown #6",
-            "date": "2026-12-07",
-            "placement": 2,
-            "players": 28,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/sundown-showdown-6/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-07",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-07",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-07",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-07",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "normal-weight-delta-heavy-9-60-kick",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "9-60",
-      "bit": "kick",
-      "lockChip": "normal",
-      "mainBlade": "delta",
-      "assistBlade": "heavy",
-      "overBlade": "weight",
-      "displayName": "Normal Delta Weight H 9-60 Kick",
-      "type": "balance",
-      "score": 0.69,
-      "scoreBreakdown": {
-        "performance": 0.117,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Neophoenix’s Dragoons Domain",
-          "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-neophoenixs-dragoons-domain",
-            "eventName": "Neophoenix’s Dragoons Domain",
-            "date": "2026-12-12",
-            "placement": 3,
-            "players": 53,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/neophoenixs-dragoons-domain/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.69,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "croc-bite-4-60-rush",
       "line": "bx",
       "blade": "croc-bite",
@@ -406499,150 +408053,26 @@
       }
     },
     {
-      "id": "emperor-peak-delta-heavy-9-60-hexa",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "9-60",
-      "bit": "hexa",
-      "lockChip": "emperor",
-      "mainBlade": "delta",
-      "assistBlade": "heavy",
-      "overBlade": "peak",
-      "displayName": "Emperor Delta Peak H 9-60 Hexa",
-      "type": "balance",
-      "score": 0.68,
-      "scoreBreakdown": {
-        "performance": 0.114,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-13",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Liga Vale do Itajaí – Ranqueado Mensal #3.",
-          "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/",
-          "weight": 0.95,
-          "date": "2026-12-13"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-liga-vale-do-itajai-ranqueado-mensal-3",
-            "eventName": "Liga Vale do Itajaí – Ranqueado Mensal #3.",
-            "date": "2026-12-13",
-            "placement": 1,
-            "players": 10,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.114,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.114,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.114,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.114,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "shark-scale-9-70-rubber-accel",
+      "id": "dran-strike-9-60-point",
       "line": "bx",
-      "blade": "shark-scale",
-      "ratchet": "9-70",
-      "bit": "rubber-accel",
+      "blade": "dran-strike",
+      "ratchet": "9-60",
+      "bit": "point",
       "lockChip": null,
       "mainBlade": null,
       "assistBlade": null,
       "overBlade": null,
-      "displayName": "Shark Scale 9-70 Rubber Accel",
+      "displayName": "Dran Strike 9-60 Point",
       "type": "attack",
       "score": 0.68,
       "scoreBreakdown": {
-        "performance": 0.114,
+        "performance": 0.083,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
-        "wins": 1,
+        "wins": 0,
         "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-13",
+        "lastPlacementDate": "2026-12-12",
         "stadiums": [
           "xtreme"
         ]
@@ -406653,10 +408083,10 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — Liga Vale do Itajaí – Ranqueado Mensal #3.",
-          "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/",
+          "name": "WBO — 3on3 Deck the Halls Bey Bash",
+          "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/",
           "weight": 0.95,
-          "date": "2026-12-13"
+          "date": "2026-12-12"
         }
       ],
       "dateAdded": "2026-12-15",
@@ -406666,28 +408096,36 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-liga-vale-do-itajai-ranqueado-mensal-3",
-            "eventName": "Liga Vale do Itajaí – Ranqueado Mensal #3.",
-            "date": "2026-12-13",
-            "placement": 1,
-            "players": 10,
+            "eventId": "wbo-site-3on3-deck-the-halls-bey-bash",
+            "eventName": "3on3 Deck the Halls Bey Bash",
+            "date": "2026-12-12",
+            "placement": 3,
+            "players": 25,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
+            "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/"
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-3on3-deck-the-halls-bey-bash",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.114,
+          "performance": 0.083,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
+          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -406697,13 +408135,13 @@
           ]
         },
         "90": {
-          "performance": 0.114,
+          "performance": 0.083,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
+          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -406713,13 +408151,13 @@
           ]
         },
         "180": {
-          "performance": 0.114,
+          "performance": 0.083,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
+          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -406729,13 +408167,13 @@
           ]
         },
         "365": {
-          "performance": 0.114,
+          "performance": 0.083,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
+          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -411139,26 +412577,26 @@
       }
     },
     {
-      "id": "luster-dragoon-7-60-rubber-accel",
+      "id": "suppress-superion-9-60-needle",
       "line": "bx",
-      "blade": "luster-dragoon",
-      "ratchet": "7-60",
-      "bit": "rubber-accel",
+      "blade": "suppress-superion",
+      "ratchet": "9-60",
+      "bit": "needle",
       "lockChip": null,
       "mainBlade": null,
       "assistBlade": null,
       "overBlade": null,
-      "displayName": "Luster Dragoon 7-60 Rubber Accel",
-      "type": "attack",
+      "displayName": "SiegSuperion 9-60 Needle",
+      "type": "balance",
       "score": 0.67,
       "scoreBreakdown": {
-        "performance": 0.113,
+        "performance": 0.083,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
-        "wins": 1,
+        "wins": 0,
         "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
+        "lastPlacementDate": "2026-12-05",
         "stadiums": [
           "xtreme"
         ]
@@ -411169,10 +412607,10 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — BEYS N BEACHES #6 BX53",
-          "url": "https://worldbeyblade.org/tournaments/beys-n-beaches-6-bx53/",
+          "name": "WBO — RRG Triangle Town Holiday Market Beyblade X Tournament!",
+          "url": "https://worldbeyblade.org/tournaments/rrg-triangle-town-holiday-market-beyblade-x-tournament/",
           "weight": 0.95,
-          "date": "2026-12-12"
+          "date": "2026-12-05"
         }
       ],
       "dateAdded": "2026-12-15",
@@ -411182,28 +412620,36 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-beys-n-beaches-6-bx53",
-            "eventName": "BEYS N BEACHES #6 BX53",
-            "date": "2026-12-12",
-            "placement": 1,
-            "players": 10,
+            "eventId": "wbo-site-rrg-triangle-town-holiday-market-beyblade-x-tournament",
+            "eventName": "RRG Triangle Town Holiday Market Beyblade X Tournament!",
+            "date": "2026-12-05",
+            "placement": 3,
+            "players": 28,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/beys-n-beaches-6-bx53/"
+            "url": "https://worldbeyblade.org/tournaments/rrg-triangle-town-holiday-market-beyblade-x-tournament/"
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-rrg-triangle-town-holiday-market-beyblade-x-tournament",
+            "date": "2026-12-05",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/rrg-triangle-town-holiday-market-beyblade-x-tournament/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.113,
+          "performance": 0.083,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-05",
           "stadiums": [
             "xtreme"
           ],
@@ -411213,13 +412659,13 @@
           ]
         },
         "90": {
-          "performance": 0.113,
+          "performance": 0.083,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-05",
           "stadiums": [
             "xtreme"
           ],
@@ -411229,13 +412675,13 @@
           ]
         },
         "180": {
-          "performance": 0.113,
+          "performance": 0.083,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-05",
           "stadiums": [
             "xtreme"
           ],
@@ -411245,13 +412691,13 @@
           ]
         },
         "365": {
-          "performance": 0.113,
+          "performance": 0.083,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-05",
           "stadiums": [
             "xtreme"
           ],
@@ -415975,22 +417421,22 @@
       }
     },
     {
-      "id": "emperor-weight-fortress-heavy-5-50-narrow",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "5-50",
-      "bit": "narrow",
-      "lockChip": "emperor",
-      "mainBlade": "fortress",
-      "assistBlade": "heavy",
-      "overBlade": "weight",
-      "displayName": "Emperor Fortress Weight H 5-50 Narrow",
-      "type": "defense",
+      "id": "shark-scale-1-70-metal-taper",
+      "line": "bx",
+      "blade": "shark-scale",
+      "ratchet": "1-70",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Scale 1-70 Metal Taper",
+      "type": "attack",
       "score": 0.66,
       "scoreBreakdown": {
-        "performance": 0.108,
+        "performance": 0.079,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
         "wins": 0,
         "topCutAppearances": 1,
@@ -416005,8 +417451,8 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
-          "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/",
+          "name": "WBO — SuperStar Card Gaming Local Tournament 12/12/26",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-12-12-26/",
           "weight": 0.95,
           "date": "2026-12-12"
         }
@@ -416018,148 +417464,32 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
-            "eventName": "Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
+            "eventId": "wbo-site-superstar-card-gaming-local-tournament-12-12-26",
+            "eventName": "SuperStar Card Gaming Local Tournament 12/12/26",
             "date": "2026-12-12",
-            "placement": 2,
-            "players": 21,
+            "placement": 3,
+            "players": 22,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
+            "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-12-12-26/"
           }
         ],
         "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.108,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.66,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.108,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.66,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.108,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.66,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.108,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.66,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "valkyrie-peak-tread-gravity-9-60-low-rush",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "9-60",
-      "bit": "low-rush",
-      "lockChip": "valkyrie",
-      "mainBlade": "tread",
-      "assistBlade": "gravity",
-      "overBlade": "peak",
-      "displayName": "Valkyrie Tread Peak G 9-60 Low Rush",
-      "type": "defense",
-      "score": 0.66,
-      "scoreBreakdown": {
-        "performance": 0.108,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
-        "stadiums": [
-          "xtreme"
+        "mentions": [
+          {
+            "source": "wbo-superstar-card-gaming-local-tournament-12-12-26",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-12-12-26/"
+          }
         ]
       },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
-          "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-droolers-unlimited-1-brooklyn-game-knight-dec-12-12",
-            "eventName": "Droolers Unlimited #1 @ Brooklyn Game Knight Dec 12/12",
-            "date": "2026-12-12",
-            "placement": 2,
-            "players": 21,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-1-brooklyn-game-knight-dec-12-12/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
       "windows": {
         "30": {
-          "performance": 0.108,
+          "performance": 0.079,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -416173,9 +417503,9 @@
           ]
         },
         "90": {
-          "performance": 0.108,
+          "performance": 0.079,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -416189,9 +417519,9 @@
           ]
         },
         "180": {
-          "performance": 0.108,
+          "performance": 0.079,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -416205,9 +417535,9 @@
           ]
         },
         "365": {
-          "performance": 0.108,
+          "performance": 0.079,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -420757,22 +422087,22 @@
       }
     },
     {
-      "id": "mummy-curse-7-60-narrow",
-      "line": "bx",
-      "blade": "mummy-curse",
-      "ratchet": "7-60",
-      "bit": "narrow",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Mummy Curse 7-60 Narrow",
+      "id": "emperor-tough-fortress-wheel-0-60-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "0-60",
+      "bit": "hexa",
+      "lockChip": "emperor",
+      "mainBlade": "fortress",
+      "assistBlade": "wheel",
+      "overBlade": "tough",
+      "displayName": "Emperor Fortress Tough W 0-60 Hexa",
       "type": "defense",
       "score": 0.65,
       "scoreBreakdown": {
-        "performance": 0.106,
+        "performance": 0.076,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
         "wins": 0,
         "topCutAppearances": 1,
@@ -420787,8 +422117,8 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — Beyblade X @ Kryptonic Comics Episode III: HAPPY HOLIDAYS!",
-          "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/",
+          "name": "WBO — PTL BEYBLADE X VOL. 14",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-vol-14/",
           "weight": 0.95,
           "date": "2026-12-13"
         }
@@ -420800,24 +422130,32 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-beyblade-x-kryptonic-comics-episode-iii-happy-holidays",
-            "eventName": "Beyblade X @ Kryptonic Comics Episode III: HAPPY HOLIDAYS!",
+            "eventId": "wbo-site-ptl-beyblade-x-vol-14",
+            "eventName": "PTL BEYBLADE X VOL. 14",
             "date": "2026-12-13",
-            "placement": 2,
+            "placement": 3,
             "players": 20,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/beyblade-x-kryptonic-comics-episode-iii-happy-holidays/"
+            "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-vol-14/"
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-ptl-beyblade-x-vol-14",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-vol-14/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.106,
+          "performance": 0.076,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -420831,9 +422169,9 @@
           ]
         },
         "90": {
-          "performance": 0.106,
+          "performance": 0.076,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -420847,9 +422185,9 @@
           ]
         },
         "180": {
-          "performance": 0.106,
+          "performance": 0.076,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -420863,9 +422201,9 @@
           ]
         },
         "365": {
-          "performance": 0.106,
+          "performance": 0.076,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -426939,22 +428277,22 @@
       }
     },
     {
-      "id": "shark-scale-7-70-hexa",
+      "id": "knight-mail-7-60-wedge",
       "line": "bx",
-      "blade": "shark-scale",
-      "ratchet": "7-70",
-      "bit": "hexa",
+      "blade": "knight-mail",
+      "ratchet": "7-60",
+      "bit": "wedge",
       "lockChip": null,
       "mainBlade": null,
       "assistBlade": null,
       "overBlade": null,
-      "displayName": "Shark Scale 7-70 Hexa",
-      "type": "attack",
+      "displayName": "Knight Mail 7-60 Wedge",
+      "type": "defense",
       "score": 0.64,
       "scoreBreakdown": {
-        "performance": 0.102,
+        "performance": 0.073,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
         "wins": 0,
         "topCutAppearances": 1,
@@ -426985,7 +428323,7 @@
             "eventId": "wbo-site-friday-night-beyblades-107e-wbo-ranked",
             "eventName": "Friday Night Beyblades #107E: WBO Ranked",
             "date": "2026-12-11",
-            "placement": 2,
+            "placement": 3,
             "players": 19,
             "stadium": "xtreme",
             "lang": "en",
@@ -426993,13 +428331,21 @@
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-friday-night-beyblades-107e-wbo-ranked",
+            "date": "2026-12-11",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-107e-wbo-ranked/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.102,
+          "performance": 0.073,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -427013,9 +428359,9 @@
           ]
         },
         "90": {
-          "performance": 0.102,
+          "performance": 0.073,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -427029,9 +428375,9 @@
           ]
         },
         "180": {
-          "performance": 0.102,
+          "performance": 0.073,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -427045,9 +428391,9 @@
           ]
         },
         "365": {
-          "performance": 0.102,
+          "performance": 0.073,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -432446,254 +433792,6 @@
           "performance": 0.062,
           "presence": 0,
           "corroboration": 0.474,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.63,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "glory-valkyrie-unite",
-      "line": "ux",
-      "blade": "glory-valkyrie",
-      "ratchet": null,
-      "bit": "unite",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Glory Valkyrie Unite",
-      "type": "attack",
-      "score": 0.63,
-      "scoreBreakdown": {
-        "performance": 0.101,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-13",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — EXL I: Solstice – Week 7",
-          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-7/",
-          "weight": 0.95,
-          "date": "2026-12-13"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-exl-i-solstice-week-7",
-            "eventName": "EXL I: Solstice – Week 7",
-            "date": "2026-12-13",
-            "placement": 2,
-            "players": 18,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-7/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.101,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.63,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.101,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.63,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.101,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.63,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.101,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.63,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "luster-dragoon-6-60-zap",
-      "line": "bx",
-      "blade": "luster-dragoon",
-      "ratchet": "6-60",
-      "bit": "zap",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Luster Dragoon 6-60 Zap",
-      "type": "attack",
-      "score": 0.63,
-      "scoreBreakdown": {
-        "performance": 0.101,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-13",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Liga BBX S2 Expand 13/12/2026",
-          "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/",
-          "weight": 0.95,
-          "date": "2026-12-13"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-ranked-s2-expand-13-12-2026",
-            "eventName": "Liga BBX S2 Expand 13/12/2026",
-            "date": "2026-12-13",
-            "placement": 2,
-            "players": 18,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/ranked-s2-expand-13-12-2026/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.101,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.63,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.101,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.63,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.101,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.63,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.101,
-          "presence": 0,
-          "corroboration": 0.333,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
@@ -438591,6 +439689,270 @@
       }
     },
     {
+      "id": "heavens-ring-9-60-kick",
+      "line": "bx",
+      "blade": "heavens-ring",
+      "ratchet": "9-60",
+      "bit": "kick",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Heavens Ring 9-60 Kick",
+      "type": "defense",
+      "score": 0.62,
+      "scoreBreakdown": {
+        "performance": 0.065,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-04",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dran’s Den #5",
+          "url": "https://worldbeyblade.org/tournaments/drans-den-5/",
+          "weight": 0.95,
+          "date": "2026-12-04"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-drans-den-5",
+            "eventName": "Dran’s Den #5",
+            "date": "2026-12-04",
+            "placement": 3,
+            "players": 17,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/drans-den-5/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-dran-s-den-5",
+            "date": "2026-12-04",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/drans-den-5/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.065,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-04",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.62,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.065,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-04",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.62,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.065,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-04",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.62,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.065,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-04",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.62,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "suppress-superion-5-60-kick",
+      "line": "bx",
+      "blade": "suppress-superion",
+      "ratchet": "5-60",
+      "bit": "kick",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "SiegSuperion 5-60 Kick",
+      "type": "balance",
+      "score": 0.62,
+      "scoreBreakdown": {
+        "performance": 0.068,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-12",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Battle of the Sage’s #13",
+          "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/",
+          "weight": 0.95,
+          "date": "2026-12-12"
+        }
+      ],
+      "dateAdded": "2026-12-15",
+      "dateUpdated": "2026-12-15",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-battle-of-the-sages-13",
+            "eventName": "Battle of the Sage’s #13",
+            "date": "2026-12-12",
+            "placement": 3,
+            "players": 16,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-battle-of-the-sage-s-13",
+            "date": "2026-12-12",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.068,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.62,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.068,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.62,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.068,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.62,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.068,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-12",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.62,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "normal-i-hurricane-heavy-4-50-kick",
       "line": "cx",
       "blade": null,
@@ -444333,130 +445695,6 @@
       }
     },
     {
-      "id": "suppress-superion-9-60-metal-taper",
-      "line": "bx",
-      "blade": "suppress-superion",
-      "ratchet": "9-60",
-      "bit": "metal-taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "SiegSuperion 9-60 Metal Taper",
-      "type": "balance",
-      "score": 0.61,
-      "scoreBreakdown": {
-        "performance": 0.095,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Battle of the Sage’s #13",
-          "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-battle-of-the-sages-13",
-            "eventName": "Battle of the Sage’s #13",
-            "date": "2026-12-12",
-            "placement": 2,
-            "players": 16,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.095,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.61,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.095,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.61,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.095,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.61,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.095,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.61,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "cobalt-dragoon-7-60-hexa",
       "line": "bx",
       "blade": "cobalt-dragoon",
@@ -449728,130 +450966,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-05-26",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "shark-edge-3-60-free-ball",
-      "line": "bx",
-      "blade": "shark-edge",
-      "ratchet": "3-60",
-      "bit": "free-ball",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Shark Edge 3-60 Free Ball",
-      "type": "attack",
-      "score": 0.6,
-      "scoreBreakdown": {
-        "performance": 0.09,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Nook Arena 56",
-          "url": "https://worldbeyblade.org/tournaments/nook-arena-56/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-nook-arena-56",
-            "eventName": "Nook Arena 56",
-            "date": "2026-12-12",
-            "placement": 1,
-            "players": 6,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/nook-arena-56/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -463958,26 +465072,26 @@
       }
     },
     {
-      "id": "dran-strike-9-60-point",
+      "id": "suppress-superion-9-60-unite",
       "line": "bx",
-      "blade": "dran-strike",
+      "blade": "suppress-superion",
       "ratchet": "9-60",
-      "bit": "point",
+      "bit": "unite",
       "lockChip": null,
       "mainBlade": null,
       "assistBlade": null,
       "overBlade": null,
-      "displayName": "Dran Strike 9-60 Point",
-      "type": "attack",
+      "displayName": "SiegSuperion 9-60 Unite",
+      "type": "balance",
       "score": 0.58,
       "scoreBreakdown": {
-        "performance": 0.083,
+        "performance": 0.055,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
         "wins": 0,
         "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
+        "lastPlacementDate": "2026-12-13",
         "stadiums": [
           "xtreme"
         ]
@@ -463988,10 +465102,10 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — 3on3 Deck the Halls Bey Bash",
-          "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/",
+          "name": "WBO — Liga Vale do Itajaí – Ranqueado Mensal #3.",
+          "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/",
           "weight": 0.95,
-          "date": "2026-12-12"
+          "date": "2026-12-13"
         }
       ],
       "dateAdded": "2026-12-15",
@@ -464001,28 +465115,36 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-3on3-deck-the-halls-bey-bash",
-            "eventName": "3on3 Deck the Halls Bey Bash",
-            "date": "2026-12-12",
+            "eventId": "wbo-site-liga-vale-do-itajai-ranqueado-mensal-3",
+            "eventName": "Liga Vale do Itajaí – Ranqueado Mensal #3.",
+            "date": "2026-12-13",
             "placement": 3,
-            "players": 25,
+            "players": 10,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/3on3-deck-the-halls-bey-bash/"
+            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-liga-vale-do-itaja-ranqueado-mensal-3",
+            "date": "2026-12-13",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.083,
+          "performance": 0.055,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -464032,13 +465154,13 @@
           ]
         },
         "90": {
-          "performance": 0.083,
+          "performance": 0.055,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -464048,13 +465170,13 @@
           ]
         },
         "180": {
-          "performance": 0.083,
+          "performance": 0.055,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -464064,13 +465186,13 @@
           ]
         },
         "365": {
-          "performance": 0.083,
+          "performance": 0.055,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
           "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
+          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -470754,130 +471876,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-11-04",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "suppress-superion-9-60-needle",
-      "line": "bx",
-      "blade": "suppress-superion",
-      "ratchet": "9-60",
-      "bit": "needle",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "SiegSuperion 9-60 Needle",
-      "type": "balance",
-      "score": 0.57,
-      "scoreBreakdown": {
-        "performance": 0.083,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-05",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — RRG Triangle Town Holiday Market Beyblade X Tournament!",
-          "url": "https://worldbeyblade.org/tournaments/rrg-triangle-town-holiday-market-beyblade-x-tournament/",
-          "weight": 0.95,
-          "date": "2026-12-05"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-rrg-triangle-town-holiday-market-beyblade-x-tournament",
-            "eventName": "RRG Triangle Town Holiday Market Beyblade X Tournament!",
-            "date": "2026-12-05",
-            "placement": 3,
-            "players": 28,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/rrg-triangle-town-holiday-market-beyblade-x-tournament/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-05",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-05",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-05",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-05",
           "stadiums": [
             "xtreme"
           ],
@@ -478027,130 +479025,6 @@
       }
     },
     {
-      "id": "shark-scale-1-70-metal-taper",
-      "line": "bx",
-      "blade": "shark-scale",
-      "ratchet": "1-70",
-      "bit": "metal-taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Shark Scale 1-70 Metal Taper",
-      "type": "attack",
-      "score": 0.56,
-      "scoreBreakdown": {
-        "performance": 0.079,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — SuperStar Card Gaming Local Tournament 12/12/26",
-          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-12-12-26/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-superstar-card-gaming-local-tournament-12-12-26",
-            "eventName": "SuperStar Card Gaming Local Tournament 12/12/26",
-            "date": "2026-12-12",
-            "placement": 3,
-            "players": 22,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-12-12-26/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.079,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.56,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.079,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.56,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.079,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.56,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.079,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.56,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "aero-pegasus-3-60-narrow",
       "line": "bx",
       "blade": "aero-pegasus",
@@ -485225,130 +486099,6 @@
       }
     },
     {
-      "id": "emperor-tough-fortress-wheel-0-60-hexa",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "0-60",
-      "bit": "hexa",
-      "lockChip": "emperor",
-      "mainBlade": "fortress",
-      "assistBlade": "wheel",
-      "overBlade": "tough",
-      "displayName": "Emperor Fortress Tough W 0-60 Hexa",
-      "type": "defense",
-      "score": 0.55,
-      "scoreBreakdown": {
-        "performance": 0.076,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-13",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — PTL BEYBLADE X VOL. 14",
-          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-vol-14/",
-          "weight": 0.95,
-          "date": "2026-12-13"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-ptl-beyblade-x-vol-14",
-            "eventName": "PTL BEYBLADE X VOL. 14",
-            "date": "2026-12-13",
-            "placement": 3,
-            "players": 20,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-vol-14/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.076,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.55,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.076,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.55,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.076,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.55,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.076,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.55,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "emperor-blast-wheel-6-70-hexa",
       "line": "cx",
       "blade": null,
@@ -491738,130 +492488,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-11-11",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.54,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "knight-mail-7-60-wedge",
-      "line": "bx",
-      "blade": "knight-mail",
-      "ratchet": "7-60",
-      "bit": "wedge",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Knight Mail 7-60 Wedge",
-      "type": "defense",
-      "score": 0.54,
-      "scoreBreakdown": {
-        "performance": 0.073,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-11",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Friday Night Beyblades #107E: WBO Ranked",
-          "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-107e-wbo-ranked/",
-          "weight": 0.95,
-          "date": "2026-12-11"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-friday-night-beyblades-107e-wbo-ranked",
-            "eventName": "Friday Night Beyblades #107E: WBO Ranked",
-            "date": "2026-12-11",
-            "placement": 3,
-            "players": 19,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-107e-wbo-ranked/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.073,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-11",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.54,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.073,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-11",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.54,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.073,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-11",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.54,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.073,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-11",
           "stadiums": [
             "xtreme"
           ],
@@ -505868,254 +506494,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-08-15",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.52,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "heavens-ring-9-60-kick",
-      "line": "bx",
-      "blade": "heavens-ring",
-      "ratchet": "9-60",
-      "bit": "kick",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Heavens Ring 9-60 Kick",
-      "type": "defense",
-      "score": 0.52,
-      "scoreBreakdown": {
-        "performance": 0.065,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-04",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Dran’s Den #5",
-          "url": "https://worldbeyblade.org/tournaments/drans-den-5/",
-          "weight": 0.95,
-          "date": "2026-12-04"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-drans-den-5",
-            "eventName": "Dran’s Den #5",
-            "date": "2026-12-04",
-            "placement": 3,
-            "players": 17,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/drans-den-5/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.065,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-04",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.52,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.065,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-04",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.52,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.065,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-04",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.52,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.065,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-04",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.52,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "suppress-superion-5-60-kick",
-      "line": "bx",
-      "blade": "suppress-superion",
-      "ratchet": "5-60",
-      "bit": "kick",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "SiegSuperion 5-60 Kick",
-      "type": "balance",
-      "score": 0.52,
-      "scoreBreakdown": {
-        "performance": 0.068,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-12",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Battle of the Sage’s #13",
-          "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/",
-          "weight": 0.95,
-          "date": "2026-12-12"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-battle-of-the-sages-13",
-            "eventName": "Battle of the Sage’s #13",
-            "date": "2026-12-12",
-            "placement": 3,
-            "players": 16,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/battle-of-the-sages-13/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.068,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.52,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.068,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.52,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.068,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.52,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.068,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-12",
           "stadiums": [
             "xtreme"
           ],
@@ -543192,130 +543570,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-01-19",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.48,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "suppress-superion-9-60-unite",
-      "line": "bx",
-      "blade": "suppress-superion",
-      "ratchet": "9-60",
-      "bit": "unite",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "SiegSuperion 9-60 Unite",
-      "type": "balance",
-      "score": 0.48,
-      "scoreBreakdown": {
-        "performance": 0.055,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-13",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Liga Vale do Itajaí – Ranqueado Mensal #3.",
-          "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/",
-          "weight": 0.95,
-          "date": "2026-12-13"
-        }
-      ],
-      "dateAdded": "2026-12-15",
-      "dateUpdated": "2026-12-15",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-liga-vale-do-itajai-ranqueado-mensal-3",
-            "eventName": "Liga Vale do Itajaí – Ranqueado Mensal #3.",
-            "date": "2026-12-13",
-            "placement": 3,
-            "players": 10,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.055,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.48,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.055,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.48,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.055,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.48,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.055,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-13",
           "stadiums": [
             "xtreme"
           ],
@@ -765000,5 +765254,5 @@
       "solid": 5.5
     }
   },
-  "windowsRef": "2026-12-15T03:04:29.644Z"
+  "windowsRef": "2026-12-15T03:07:35.262Z"
 }
