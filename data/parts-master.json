@@ -1152,6 +1152,11 @@
         "atk": 60,
         "def": 27,
         "sta": 23
+      },
+      "image": {
+        "file": "dran-sword-v2.png",
+        "wikiFile": "BXG49_01@1.png",
+        "fetchedAt": "2026-12-14"
       }
     },
     {
@@ -1871,6 +1876,11 @@
         "atk": 33,
         "def": 38,
         "sta": 39
+      },
+      "image": {
+        "file": "hells-scythe-v2.png",
+        "wikiFile": "CX20_12@1.png",
+        "fetchedAt": "2026-12-14"
       }
     },
     {
@@ -2311,6 +2321,11 @@
         "atk": 22,
         "def": 60,
         "sta": 28
+      },
+      "image": {
+        "file": "knight-shield-v2.png",
+        "wikiFile": "BX53_06@1.png",
+        "fetchedAt": "2026-12-14"
       }
     },
     {
@@ -2632,6 +2647,11 @@
         "atk": 75,
         "def": 15,
         "sta": 10
+      },
+      "image": {
+        "file": "luster-dragoon.png",
+        "wikiFile": "BX52_01@1.png",
+        "fetchedAt": "2026-12-14"
       }
     },
     {
@@ -5114,6 +5134,11 @@
         "atk": 25,
         "def": 80,
         "sta": 25
+      },
+      "image": {
+        "file": "vanish-lucifer.png",
+        "wikiFile": "UX22_03@1.png",
+        "fetchedAt": "2026-12-14"
       }
     },
     {
@@ -5513,6 +5538,11 @@
         "atk": 17,
         "def": 33,
         "sta": 60
+      },
+      "image": {
+        "file": "wizard-arrow-v2.png",
+        "wikiFile": "BX53_05@1.png",
+        "fetchedAt": "2026-12-14"
       }
     },
     {
@@ -6671,7 +6701,12 @@
         "revid": 643179
       },
       "lastVerified": "2026-08-14",
-      "status": "verified"
+      "status": "verified",
+      "image": {
+        "file": "tiga.png",
+        "wikiFile": "BXG70_03@1.png",
+        "fetchedAt": "2026-12-14"
+      }
     },
     {
       "id": "unicorn",
@@ -7477,7 +7512,12 @@
       "lastVerified": "2026-11-22",
       "status": "verified",
       "type": "balance",
-      "metal": true
+      "metal": true,
+      "image": {
+        "file": "force.png",
+        "wikiFile": "CX20_06@1.png",
+        "fetchedAt": "2026-12-14"
+      }
     },
     {
       "id": "fort",
@@ -9077,7 +9117,12 @@
       },
       "lastVerified": "2026-11-22",
       "status": "verified",
-      "type": "balance"
+      "type": "balance",
+      "image": {
+        "file": "weight.png",
+        "wikiFile": "CX20_05@1.png",
+        "fetchedAt": "2026-12-14"
+      }
     }
   ],
   "ratchets": [
@@ -11036,6 +11081,11 @@
         "atk": 10,
         "def": 11,
         "sta": 19
+      },
+      "image": {
+        "file": "M-65.png",
+        "wikiFile": "CX20_08@1.png",
+        "fetchedAt": "2026-12-14"
       }
     },
     {
@@ -12793,6 +12843,11 @@
         "atk": 5,
         "def": 30,
         "sta": 55
+      },
+      "image": {
+        "file": "metal-orb.png",
+        "wikiFile": "BX55_09@1.png",
+        "fetchedAt": "2026-12-14"
       }
     },
     {
@@ -12833,7 +12888,12 @@
         "def": 22,
         "sta": 18
       },
-      "shortName": "MT"
+      "shortName": "MT",
+      "image": {
+        "file": "metal-taper.png",
+        "wikiFile": "CX20_09@1.png",
+        "fetchedAt": "2026-12-14"
+      }
     },
     {
       "id": "narrow",
