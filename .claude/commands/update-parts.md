@@ -22,14 +22,47 @@ diff e' codice deterministico e lo stato sta in `data/wiki-scan.json`.
 
 ## Flusso
 
+### 0. Foto mancanti dal sito ufficiale
+
+Si fa ogni giorno, prima del punto 1, anche quando poi la worklist e' vuota.
+
+```
+npm run foto:cerca
+```
+
+Se stampa `DA CERCARE: 0` passa al punto 1. Altrimenti leggi `tmp/foto-da-cercare.json`: sono le
+parti che il wiki non ha dato nemmeno ieri (`perche`), con nomi e codici prodotto Takara Tomy
+(`codiciTT`). Per ognuna cerchi la foto sul sito ufficiale; **tu scegli l'immagine, il resto e' codice**:
+il download, lo sfondo reso trasparente e le miniature li fa lo step `foto-parti` del `.bat`.
+
+1. La pagina del prodotto e' `https://beyblade.takaratomy.co.jp/beyblade-x/lineup/<codice>.html`,
+   col codice minuscolo e senza trattino (`BX-53` → `bx53.html`). I codici `BX-00`/`CX-00` sono
+   tanti prodotti diversi (`cx00-tiga.html`): cerca la pagina nell'indice
+   `https://beyblade.takaratomy.co.jp/beyblade-x/lineup/`. Scarica con `curl -s -o tmp/...`.
+2. Le foto dei pezzi sono `_image/<COD>_NN@1.png` (una per pezzo; quella senza `_NN` e' il bey
+   montato). Le schede `_image/detail_<COD>*.png` scrivono i nomi dei pezzi in giapponese: scaricale
+   in `tmp/` e guardale col tool Read, insieme alle foto candidate, per capire quale foto e' la parte
+   (`nomi.ja` aiuta). Per una blade scegli la vista dall'alto, diritta; per un prodotto con due
+   versioni dello stesso pezzo (colori diversi) quella del prodotto principale.
+3. Trovata: aggiungi a `data/image-overrides.json`
+   `"<id>": "https://beyblade.takaratomy.co.jp/beyblade-x/lineup/_image/<file>"` e registra
+   `npx tsx scripts/foto-da-cercare.ts registra <id> "BX53_06@1.png da bx53.html"`.
+4. Non trovata o non sicuro: **nessun override**, che una foto sbagliata finirebbe sul sito e nei
+   caroselli. Registra `npx tsx scripts/foto-da-cercare.ts registra <id> "<cosa hai visto>"`: la
+   parte resta senza foto, i caroselli che la mostrano non escono e l'utente riceve l'avviso
+   WhatsApp. La ricerca si ripete da sola dopo 30 giorni.
+
+Committa `data/image-overrides.json` e `data/foto-cercate.json` con il commit di questo comando (al
+punto 8, o con quello di `wiki scan` se la worklist e' vuota).
+
 ### 1. Scoprire cosa e' cambiato
 
 ```
 npm run scan:wiki
 ```
 
-Se stampa `WORKLIST VUOTA`: non c'e' niente da fare per le parti. Committa `data/wiki-scan.json`
-**e** `data/releases.json`, **ciascuno solo se e' cambiato** (`git status --short -- data/wiki-scan.json data/releases.json`),
+Se stampa `WORKLIST VUOTA`: non c'e' niente da fare per le parti. Committa `data/wiki-scan.json`,
+`data/releases.json` e i due file del punto 0, **ciascuno solo se e' cambiato** (`git status --short -- data/wiki-scan.json data/releases.json data/image-overrides.json data/foto-cercate.json`),
 con messaggio `wiki scan: nessuna novita' [data]`, poi **fermati qui**. Non lanciare merge, build
 o verifiche. `releases.json` (date di uscita per bbxdealmonitor) puo' cambiare anche in un giorno
 senza parti nuove: le liste vengono rilette a ogni revid diverso, indipendentemente da quante
@@ -166,7 +199,7 @@ rifa' tutto da capo invece di credere di aver gia' guardato.
 ### 8. Committare
 
 ```
-git add data/parts-master.json data/parts.json data/parts-master-conflicts.json data/wiki-scan.json data/releases.json public/images/parts data/image-overrides.json
+git add data/parts-master.json data/parts.json data/parts-master-conflicts.json data/wiki-scan.json data/releases.json public/images/parts data/image-overrides.json data/foto-cercate.json
 git commit -m "update parts database [2026-08-14]" && git push
 ```
 Nel messaggio va la **data di oggi** al posto di `2026-08-14`: e' un esempio, non un segnaposto da

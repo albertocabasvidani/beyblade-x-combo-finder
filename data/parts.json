@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14",
+  "version": "2026-12-15",
   "blades": [
     {
       "id": "aero-pegasus",
@@ -393,7 +393,8 @@
         "atk": 60,
         "def": 27,
         "sta": 23
-      }
+      },
+      "image": "dran-sword-v2.png"
     },
     {
       "id": "dranzer-spiral",
@@ -643,7 +644,8 @@
         "atk": 33,
         "def": 38,
         "sta": 39
-      }
+      },
+      "image": "hells-scythe-v2.png"
     },
     {
       "id": "hellsnether",
@@ -790,7 +792,8 @@
         "atk": 22,
         "def": 60,
         "sta": 28
-      }
+      },
+      "image": "knight-shield-v2.png"
     },
     {
       "id": "kong-yell",
@@ -901,7 +904,8 @@
         "atk": 75,
         "def": 15,
         "sta": 10
-      }
+      },
+      "image": "luster-dragoon.png"
     },
     {
       "id": "mammoth-tusk",
@@ -1751,7 +1755,8 @@
         "atk": 25,
         "def": 80,
         "sta": 25
-      }
+      },
+      "image": "vanish-lucifer.png"
     },
     {
       "id": "venom",
@@ -1884,7 +1889,8 @@
         "atk": 17,
         "def": 33,
         "sta": 60
-      }
+      },
+      "image": "wizard-arrow-v2.png"
     },
     {
       "id": "wizard-rod",
@@ -2107,7 +2113,8 @@
     {
       "id": "tiga",
       "name": "Tiga",
-      "line": "cx"
+      "line": "cx",
+      "image": "tiga.png"
     },
     {
       "id": "unicorn",
@@ -2290,7 +2297,8 @@
       "name": "Force",
       "type": "balance",
       "line": "cx",
-      "metal": true
+      "metal": true,
+      "image": "force.png"
     },
     {
       "id": "fort",
@@ -2598,7 +2606,8 @@
     {
       "id": "weight",
       "name": "Weight",
-      "line": "cx"
+      "line": "cx",
+      "image": "weight.png"
     }
   ],
   "ratchets": [
@@ -3033,7 +3042,8 @@
         "atk": 10,
         "def": 11,
         "sta": 19
-      }
+      },
+      "image": "M-65.png"
     },
     {
       "id": "M-85",
@@ -3551,7 +3561,8 @@
         "atk": 5,
         "def": 30,
         "sta": 55
-      }
+      },
+      "image": "metal-orb.png"
     },
     {
       "id": "metal-taper",
@@ -3565,7 +3576,8 @@
         "atk": 40,
         "def": 22,
         "sta": 18
-      }
+      },
+      "image": "metal-taper.png"
     },
     {
       "id": "narrow",

@@ -89,7 +89,8 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - `data/parts.json` — **derivato** da parts-master via `npm run build:parts` (schema consumato dal sito). NON editare a mano: si rigenera. Il campo `image` (se presente) è il solo filename PNG, relativo a `public/images/parts/`.
 - `stats: {atk,def,sta}` è il **primo stato** di una parte. Le parti a due stati portano accanto `statsAlt: {kind: 'mode'|'shift', stats, labels?}` (tipo `PartStatsAlt`, `src/lib/types.ts`), mai al posto di `stats`: le app già installate scartano l'intero catalogo se `stats` cambia forma
 - `data/parts-due-stati.json` — elenco chiuso delle parti a due stati (lista, id, kind, labels opzionali). Una parte ci entra a mano, dopo aver letto sul wiki se è un modo scelto dal giocatore (`mode`) o un cambio durante lo scontro (`shift`)
-- `data/image-overrides.json` — override manuali `{ "<id>": "<File:...>|<url assoluto>" }` per le parti che `sync:part-images` non risolve da sé (vince su tutta la catena di fallback dello script).
+- `data/image-overrides.json` — override `{ "<id>": "<File:...>|<url assoluto>" }` per le parti che `sync:part-images` non risolve da sé (vince su tutta la catena di fallback dello script). Oggi sono foto del sito Takara Tomy scelte dal passo 0 di `/update-parts`
+- `data/foto-cercate.json` — registro delle ricerche di foto sul sito Takara Tomy (`id → {data, esito}`), scritto da `scripts/foto-da-cercare.ts registra`: una parte cercata non torna in elenco prima di 30 giorni
 - `data/parts-master-conflicts.json` — casi ambigui dell'import per revisione umana (type_mismatch = rumore; gli over_blade ora sono categoria `overBlades` a sé, non più conflitti)
 - `data/combos.json` — database combo con `evidence` (placements/usage/mentions; `usage` è uno **storico** di snapshot per il trend), `scoreBreakdown` CAS (con `lastPlacementDate`, `stadiums`, `usageTrend`) e fonti. Contiene **solo evidenza entro il cutoff di 365 giorni e mai datata nel futuro** (filtrata da `score:combos`)
 - In ogni combo anche **`windows`**: score/breakdown/tag per finestra **30/90/180/365 giorni** (non mesi), filtro periodo del sito; `windows["365"]` coincide con lo score. In testa al file `windowsRef` (data delle finestre) e `windowThresholds`. Spec: `docs/scoring-algorithm.md` §8
@@ -155,7 +156,9 @@ Tracking di backlog/issue/changelog per area in [`projects/`](projects/INDEX.md)
 - `npm run enrich:stats` — stat ATK/DEF/STA dalle pagine dedicate del wiki (Blades, Bits, Ratchets, Main Blades, Metal Blades, Ratchet-Integrated Blades/Bits) nel master; `-- --dry` non scrive e elenca guadagni, cambi, `statsAlt` e i formati non applicati. Gira da `daily-pipeline.bat` prima di `/update-parts`; test `npm run test:enrich-stats`
 - Formati dell'infobox: intero (`25`) → `stats`. Due valori (`50/70`, `30 > 55`) → solo per le parti di `parts-due-stati.json`: primo in `stats`, secondo in `statsAlt`; se sul wiki non sono più due valori lo script esce 1 prima di scrivere. Le altre con due valori restano in «due valori, non in elenco»
 - `55<br>60 (2.0)` sono due prodotti, non due stati: `stats` prende il primo valore, niente `statsAlt`. Decimali e altri formati non si applicano
-- `npm run sync:part-images` — scarica da Fandom Wiki (API MediaWiki) l'immagine di ogni parte senza `image` in `public/images/parts/<id>.png` (idempotente, resize 512×512 via sharp, report a stampa con i mancanti e il motivo). `--force <id>` forza il ri-download di una parte sola
+- `npm run sync:part-images` — scarica da Fandom Wiki (API MediaWiki) l'immagine di ogni parte senza `image` in `public/images/parts/<id>.png` (idempotente, resize 512×512 via sharp, report a stampa con i mancanti e il motivo, scritti anche in `tmp/foto-mancanti.json`). `--force <id>` forza il ri-download di una parte sola
+- `npm run foto:cerca` — dalle parti senza foto, quelle da cercare sul sito Takara Tomy (`tmp/foto-da-cercare.json`): niente generiche, override o prodotti solo Hasbro, niente parti cercate negli ultimi 30 giorni. `registra <id> "<esito>"` segna la ricerca
+- `npm run test:scontorno` — golden test dello scontorno delle foto ufficiali su un'immagine sintetica (pannello, ombra, alone, foro)
 - `npm run verify:wiki` — verifica completezza del master contro la fonte affidabile (category per-tipo del Fandom Wiki, X-pure; blade filtrati su `Category:Beyblade X` perché `Category:Blades` è mista X+Burst). Riporta mancanti/extra. Obiettivo: 0 mancanti.
 - `npm run collect:sources` — raccoglie le cache grezze (Reddit, arca.live, YouTube, Sheets, MetaBeys, WBO, BBX Weekly)
 - `npm run discover:youtube` — ricerca deterministica di NUOVI canali YouTube (search API multilingua, dedup vs `sources.json` + `source-candidates.json`) → `tmp/discover-youtube.json`; input di `/discover-sources`
@@ -282,7 +285,13 @@ mai via API a pagamento. L'IA non calcola mai lo score né ri-parsa ciò che il 
   `data/image-overrides.json`, che vince su tutto). Il campo immagine dell'infobox compare anche come
   `|Image=` (maiuscolo), non solo `|image=`: il parsing va fatto case-insensitive, altrimenti si perdono
   pagine che hanno comunque il file. Foto reali del prodotto (non stile comic), una
-  sola per parte. `npm run build:thumbs` (step `foto-parti`, dopo `sync:part-images`) ne ricava le miniature
+  sola per parte.
+- **Quando il wiki non dà la foto** (il CDN di Fandom risponde 403 dal 03/10/2026 a una sfida anti-bot: non si
+  aggira), la fonte è il sito ufficiale Takara Tomy (`beyblade.takaratomy.co.jp/beyblade-x/lineup/`, una foto per
+  pezzo in `_image/<COD>_NN@1.png`). Quale foto è quale parte lo decide il modello al passo 0 di `/update-parts`
+  e lo scrive negli override; `sync:part-images` la scarica e `scripts/lib/scontorno-tt.ts` toglie pannello,
+  ombra e alone del render (port fedele del prototipo, verificato su 80 foto). Limite: un bordo di plastica
+  bianca traslucida del colore dell'alone si perde in parte. Le parti di prodotti solo Hasbro restano senza foto. `npm run build:thumbs` (step `foto-parti`, dopo `sync:part-images`) ne ricava le miniature
   160 px a sfondo trasparente in `public/images/parts/160/` con `manifest.json` di hash: le usa sia il sito
   (`src/components/search/part-thumb.tsx`: card, ricerca parti, vista lame) sia l'app mobile, che le scarica
   a runtime via raw.githubusercontent senza metterle nell'APK — vedi `beyblade-x-score`.

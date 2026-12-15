@@ -15,6 +15,13 @@
  * `c:\claude-code\Personale\Beyblade\bbxdeckbuild\scripts\sync-parts.js` per il parsing
  * dell'infobox — consultarlo in caso di dubbi.
  *
+ * Foto ufficiali: un override puo' puntare a una foto del sito Takara Tomy
+ * (beyblade.takaratomy.co.jp/beyblade-x/lineup/_image/), la fonte quando il wiki non da' la foto
+ * (CDN di Fandom in 403, variante senza foto). Quelle foto hanno il pezzo su un pannello con ombra:
+ * `scripts/lib/scontorno-tt.ts` le rende trasparenti prima del ridimensionamento. Gli override li
+ * scrive il passo «foto mancanti» di /update-parts, partendo da tmp/foto-mancanti.json che questo
+ * script riscrive a ogni giro con le parti rimaste senza foto.
+ *
  * Idempotenza: una parte con `public/images/parts/<id>.png` gia' su disco non viene ritoccata
  * (si assicura solo che il master abbia `image.file`). `--force <id>` forza il ri-download di
  * UNA parte sola. Mai silenzioso: exit 0 anche con parti mancanti, ma il report a stampa elenca
@@ -24,12 +31,14 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'fs';
 import { join } from 'path';
 import sharp from 'sharp';
 import { apiGet, sleep, readJson, today } from './lib/wiki';
+import { isFotoUfficiale, scontornaFoto } from './lib/scontorno-tt';
 
 const ROOT = join(import.meta.dirname, '..');
 const DATA = join(ROOT, 'data');
 const MASTER_PATH = join(DATA, 'parts-master.json');
 const OVERRIDES_PATH = join(DATA, 'image-overrides.json');
 const IMAGES_DIR = join(ROOT, 'public', 'images', 'parts');
+const MANCANTI_PATH = join(ROOT, 'tmp', 'foto-mancanti.json');
 
 const DELAY_MS = 300;
 const IMAGE_UA = 'beyblade-combo-finder-images/1.0';
@@ -330,8 +339,11 @@ async function processCategory(
         report.missing.push({ id: part.id, reason });
         continue;
       }
-      const buffer = await downloadImageBuffer(resolved.url);
+      let buffer = await downloadImageBuffer(resolved.url);
       await sleep(DELAY_MS);
+      // Le foto ufficiali Takara Tomy hanno il pezzo su un pannello con ombra: si rendono trasparenti
+      // come quelle del wiki prima del ridimensionamento.
+      if (isFotoUfficiale(resolved.url)) buffer = await scontornaFoto(buffer);
       await sharp(buffer)
         .resize({ width: 512, height: 512, fit: 'inside', withoutEnlargement: true })
         .png()
@@ -386,6 +398,14 @@ async function main() {
   console.log(missingAll === 0
     ? "Tutte le parti hanno un'immagine."
     : `${missingAll} parti restano senza immagine (vedi elenco sopra).`);
+
+  // Elenco per il passo «foto mancanti» di /update-parts (scripts/foto-da-cercare.ts): si riscrive
+  // a ogni giro, cosi' contiene solo le parti che il wiki non ha dato nemmeno oggi.
+  const mancanti = CATEGORY_ORDER.flatMap((cat) => reports[cat]!.missing.map((m) => (
+    { id: m.id, category: cat, motivo: m.reason + (m.detail ? ` (${m.detail})` : '') }
+  )));
+  mkdirSync(join(ROOT, 'tmp'), { recursive: true });
+  writeFileSync(MANCANTI_PATH, JSON.stringify({ data: today(), mancanti }, null, 2) + '\n');
 }
 
 main().catch((e) => {
