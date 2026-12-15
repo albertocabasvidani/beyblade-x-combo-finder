@@ -4,12 +4,12 @@
     "List of Beyblade X products (Takara Tomy)": {
       "revid": 654085,
       "timestamp": "2026-11-22T08:43:03.000Z",
-      "lastScannedDate": "2026-12-14"
+      "lastScannedDate": "2026-12-15"
     },
     "List of Beyblade X products (Hasbro)": {
       "revid": 655317,
       "timestamp": "2026-12-07T07:46:00.000Z",
-      "lastScannedDate": "2026-12-14"
+      "lastScannedDate": "2026-12-15"
     }
   },
   "pages": {
@@ -510,15 +510,15 @@
       "kindSource": "heuristic"
     },
     "BulletGriffon H": {
-      "revid": 655293,
-      "timestamp": "2026-12-05T17:12:29.000Z",
-      "lastScannedDate": "2026-12-06",
+      "revid": 655727,
+      "timestamp": "2026-12-14T23:52:04.000Z",
+      "lastScannedDate": "2026-12-15",
       "kind": "product",
-      "kindSource": "heuristic",
+      "kindSource": "ai",
       "redirects": [
         "Rocket Griffon H"
       ],
-      "notes": "modifica di pagina, parti già nel master"
+      "notes": "parti già nel master, nessun record nuovo"
     },
     "Bumblebee 3-60GP": {
       "revid": 639473,
@@ -1075,12 +1075,12 @@
       "notes": "gia' nel master"
     },
     "WyvernGale 5-80GB": {
-      "revid": 653796,
-      "timestamp": "2026-11-22T05:54:58.000Z",
-      "lastScannedDate": "2026-11-23",
+      "revid": 655739,
+      "timestamp": "2026-12-15T01:41:12.000Z",
+      "lastScannedDate": "2026-12-15",
       "kind": "product",
-      "kindSource": "heuristic",
-      "notes": "parti già nel master, modifica di contenuto"
+      "kindSource": "ai",
+      "notes": "parti già nel master"
     },
     "BrachioWhip OW5-70Nr": {
       "revid": 652871,
@@ -3061,18 +3061,18 @@
     "Blade - SiegSuperion": {
       "revid": 651639,
       "timestamp": "2026-10-23T06:33:31.000Z",
-      "lastScannedDate": "2026-12-14",
+      "lastScannedDate": "2026-12-15",
       "kind": "part",
       "kindSource": "ai",
-      "notes": "parte già nel master (suppress-superion)"
+      "notes": "già nel master come suppress-superion"
     },
     "SiegSuperion 0-70LP": {
       "revid": 655065,
       "timestamp": "2026-11-29T22:26:35.000Z",
-      "lastScannedDate": "2026-12-14",
+      "lastScannedDate": "2026-12-15",
       "kind": "product",
       "kindSource": "ai",
-      "notes": "BX-54, parti già note"
+      "notes": "parti già nel master"
     },
     "Bey Kick Off Set": {
       "revid": 599877,
