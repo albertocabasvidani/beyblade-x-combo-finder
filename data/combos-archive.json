@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T03:04:42.013Z",
+  "lastUpdated": "2026-12-16T03:14:39.149Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -12855,6 +12855,50 @@
       "archivedDate": "2026-09-14"
     },
     {
+      "id": "hover-wyvern-6-70-kick",
+      "line": "bx",
+      "blade": "hover-wyvern",
+      "ratchet": "6-70",
+      "bit": "kick",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Hover Wyvern 6-70 Kick",
+      "type": "defense",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — Cardboard Classics",
+          "url": "https://www.metabeys.com/events/1765912203883",
+          "weight": 1,
+          "date": "2025-12-15"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
+    },
+    {
       "id": "hover-wyvern-7-60-low-flat",
       "line": "bx",
       "blade": "hover-wyvern",
@@ -15643,6 +15687,260 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-15"
+    },
+    {
+      "id": "normal-hunt-free-5-60-free-ball",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-60",
+      "bit": "free-ball",
+      "lockChip": "normal",
+      "mainBlade": "hunt",
+      "assistBlade": "free",
+      "overBlade": null,
+      "displayName": "Normal Hunt F 5-60 Free Ball",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=YjrbvavJLrc",
+          "weight": 0.6,
+          "date": "2025-12-15"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
+    },
+    {
+      "id": "normal-hunt-free-9-60-wedge",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "wedge",
+      "lockChip": "normal",
+      "mainBlade": "hunt",
+      "assistBlade": "free",
+      "overBlade": null,
+      "displayName": "Normal Hunt F 9-60 Wedge",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=YjrbvavJLrc",
+          "weight": 0.6,
+          "date": "2025-12-15"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
+    },
+    {
+      "id": "normal-hunt-jaggy-9-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-rush",
+      "lockChip": "normal",
+      "mainBlade": "hunt",
+      "assistBlade": "jaggy",
+      "displayName": "Normal Hunt Jaggy 9-60 Low Rush",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx",
+        "creator-pick"
+      ],
+      "notes": "HobbyTalk Haru Ren favorite Wolf Hunt combo. Jaggy assist for aggressive recoil attack.",
+      "sources": [
+        {
+          "name": "HobbyTalk Haru Ren",
+          "url": "https://www.youtube.com/@HobbyTalkHaruRen",
+          "weight": 0.8,
+          "date": "2025-12-15"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=YjrbvavJLrc",
+          "weight": 0.6,
+          "date": "2025-12-15"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-03-04",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
+    },
+    {
+      "id": "normal-hunt-turn-6-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "6-60",
+      "bit": "kick",
+      "lockChip": "normal",
+      "mainBlade": "hunt",
+      "assistBlade": "turn",
+      "overBlade": null,
+      "displayName": "Normal Hunt T 6-60 Kick",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=YjrbvavJLrc",
+          "weight": 0.6,
+          "date": "2025-12-15"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=z6taNkfTA-U",
+          "weight": 0.6,
+          "date": "2026-12-08"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=ZBxfyY9TWCU",
+          "weight": 0.6,
+          "date": "2026-12-08"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
+    },
+    {
+      "id": "normal-hunt-wheel-1-60-hexa",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "hexa",
+      "lockChip": "normal",
+      "mainBlade": "hunt",
+      "assistBlade": "wheel",
+      "displayName": "Normal Hunt Wall 1-60 Hexa",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx",
+        "creator-pick"
+      ],
+      "notes": "HobbyTalk Haru Ren favorite Wolf Hunt combo. Wall assist for defensive-aggressive hybrid.",
+      "sources": [
+        {
+          "name": "HobbyTalk Haru Ren",
+          "url": "https://www.youtube.com/@HobbyTalkHaruRen",
+          "weight": 0.8,
+          "date": "2025-12-15"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=YjrbvavJLrc",
+          "weight": 0.6,
+          "date": "2025-12-15"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-03-04",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
     },
     {
       "id": "normal-might-wheel-0-60-rubber-accel",
@@ -24068,6 +24366,51 @@
       "archivedDate": "2026-10-10"
     },
     {
+      "id": "phoenix-wing-9-60-trans-kick",
+      "line": "bx",
+      "blade": "phoenix-wing",
+      "ratchet": "9-60",
+      "bit": "trans-kick",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Phoenix Wing 9-60 Trans Kick",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=KAJy7BBQb58",
+          "weight": 0.6,
+          "date": "2025-12-15"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
+    },
+    {
       "id": "ptera-swing-4-50-unite",
       "line": "bx",
       "blade": "ptera-swing",
@@ -28613,6 +28956,51 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-09"
+    },
+    {
+      "id": "silver-wolf-9-65-gear-needle",
+      "line": "bx",
+      "blade": "silver-wolf",
+      "ratchet": "9-65",
+      "bit": "gear-needle",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Silver Wolf 9-65 Gear Needle",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=KAJy7BBQb58",
+          "weight": 0.6,
+          "date": "2025-12-15"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
     },
     {
       "id": "silver-wolf-9-70-elevate",
@@ -34166,6 +34554,56 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-26"
+    },
+    {
+      "id": "valkyrie-blast-wheel-9-70-taper",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-70",
+      "bit": "taper",
+      "lockChip": "valkyrie",
+      "mainBlade": "blast",
+      "assistBlade": "wheel",
+      "overBlade": null,
+      "displayName": "Valkyrie Blast W 9-70 Taper",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Feb. 24, 2026  3:23 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-06"
+        },
+        {
+          "name": "WBO — Dec. 15, 2025  7:10 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-15"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-16",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-16"
     },
     {
       "id": "valkyrie-eclipse-assault-0-60-level",
