@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14",
+  "version": "2026-12-16",
   "generator": "scripts/bootstrap-master.ts (base) — arricchito da /scrape-parts-master",
   "blades": [
     {
@@ -720,19 +720,27 @@
           "kind": "romaji"
         }
       ],
-      "products": [],
-      "firstReleaseSet": null,
+      "products": [
+        "G4569",
+        "BX-00"
+      ],
+      "firstReleaseSet": "BX-00",
       "source": {
         "page": "Blade - Glare Cyclops",
         "url": "https://beyblade.fandom.com/wiki/Blade_-_Glare_Cyclops"
       },
-      "lastVerified": "2026-08-17",
+      "lastVerified": "2026-12-16",
       "status": "verified",
       "type": "stamina",
       "image": {
         "file": "cyclopseye.png",
         "wikiFile": "BladeCyclopsEye.png",
         "fetchedAt": "2026-08-19"
+      },
+      "stats": {
+        "atk": 32,
+        "def": 16,
+        "sta": 52
       }
     },
     {
@@ -4614,7 +4622,7 @@
         "revid": 650337
       },
       "status": "verified",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-16",
       "image": {
         "file": "suppress-superion.png",
         "wikiFile": "BladeSiegSuperion.png",
@@ -6121,6 +6129,37 @@
         "wikiFile": "LockChipFox.png",
         "fetchedAt": "2026-08-19"
       }
+    },
+    {
+      "id": "hawk",
+      "category": "lockChip",
+      "names": {
+        "tt": "Hawk",
+        "ja": "ホーク",
+        "romaji": "Hōku"
+      },
+      "aliases": [
+        {
+          "value": "ホーク",
+          "lang": "ja",
+          "kind": "native"
+        },
+        {
+          "value": "Hōku",
+          "lang": "ja",
+          "kind": "romaji"
+        }
+      ],
+      "products": [
+        "CX-00"
+      ],
+      "firstReleaseSet": "CX-00",
+      "source": {
+        "page": "Lock Chip - Hawk",
+        "url": "https://beyblade.fandom.com/wiki/Lock_Chip_-_Hawk"
+      },
+      "lastVerified": "2026-12-16",
+      "status": "verified"
     },
     {
       "id": "hells",
@@ -8061,7 +8100,7 @@
         "revid": 642257
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "CX-03",
         "CX-00",
@@ -8361,7 +8400,7 @@
         "revid": 634335
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "UX-15",
         "CX-06",
@@ -8844,7 +8883,7 @@
         "url": "https://beyblade.fandom.com/wiki/Over_Blade_-_Break",
         "revid": 642362
       },
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "status": "verified",
       "image": {
         "file": "break.png",
@@ -9350,7 +9389,7 @@
         "revid": 636223
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-31",
         "G1691",
@@ -9968,7 +10007,7 @@
         "revid": 643067
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "CX-02",
         "CX-05",
@@ -10673,7 +10712,7 @@
         "revid": 634353
       },
       "status": "verified",
-      "lastVerified": "2026-08-25",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-46",
         "UX-10",
@@ -11382,7 +11421,7 @@
         "revid": 633671
       },
       "status": "verified",
-      "lastVerified": "2026-11-17",
+      "lastVerified": "2026-12-16",
       "products": [
         "UX-03",
         "CX-06",
@@ -11751,7 +11790,7 @@
         "revid": 639811
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-24",
         "G1690",
@@ -11813,7 +11852,7 @@
         "revid": 644029
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-23",
         "UX-07",
@@ -11929,7 +11968,7 @@
         "revid": 636930
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-26",
         "G1692",
@@ -13091,7 +13130,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-16",
         "G1692",
@@ -13147,7 +13186,7 @@
         "revid": 636212
       },
       "status": "verified",
-      "lastVerified": "2026-11-08",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-15",
         "G1694",
@@ -13245,6 +13284,11 @@
           "value": "Rabā",
           "lang": "ja",
           "kind": "romaji"
+        },
+        {
+          "value": "Rabā Akuseru",
+          "lang": "ja",
+          "kind": "romaji"
         }
       ],
       "source": {
@@ -13253,7 +13297,7 @@
         "revid": 618301
       },
       "status": "verified",
-      "lastVerified": "2026-08-14",
+      "lastVerified": "2026-12-16",
       "products": [
         "UX-10",
         "BX-00",
@@ -13352,7 +13396,7 @@
         "revid": 645826
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-19",
         "BX-48",
@@ -13409,7 +13453,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-11-04",
+      "lastVerified": "2026-12-16",
       "products": [
         "BX-02",
         "BX-00",
@@ -13794,7 +13838,7 @@
         "url": "https://beyblade.fandom.com/wiki/DranBrave_S6-60V",
         "revid": 644390
       },
-      "lastVerified": "2026-08-14",
+      "lastVerified": "2026-12-16",
       "status": "verified",
       "type": "attack",
       "shortName": "V",
@@ -13938,7 +13982,7 @@
         "revid": 642257
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-16",
       "products": [
         "CX-03",
         "UX-18",

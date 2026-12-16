@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-15",
+  "version": "2026-12-16",
   "blades": [
     {
       "id": "aero-pegasus",
@@ -247,6 +247,12 @@
       ],
       "type": "stamina",
       "line": "bx",
+      "releaseSet": "BX-00",
+      "stats": {
+        "atk": 32,
+        "def": 16,
+        "sta": 52
+      },
       "image": "cyclopseye.png"
     },
     {
@@ -2016,6 +2022,11 @@
       "image": "fox.png"
     },
     {
+      "id": "hawk",
+      "name": "Hawk",
+      "line": "cx"
+    },
+    {
       "id": "hells",
       "name": "Hells",
       "nameWestern": "Incendio",
@@ -3684,7 +3695,8 @@
       "type": "attack",
       "shortName": "RA",
       "aliases": [
-        "Rabā"
+        "Rabā",
+        "Rabā Akuseru"
       ],
       "stats": {
         "atk": 60,
