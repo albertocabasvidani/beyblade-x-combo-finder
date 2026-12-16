@@ -813,6 +813,11 @@
         "atk": 19,
         "def": 55,
         "sta": 26
+      },
+      "image": {
+        "file": "doctor-doom.png",
+        "wikiFile": "caricata:doctor-doom.png",
+        "fetchedAt": "2026-12-16"
       }
     },
     {
@@ -6266,7 +6271,12 @@
         "url": "https://beyblade.fandom.com/wiki/Lock_Chip_-_Kid"
       },
       "lastVerified": "2026-09-15",
-      "status": "verified"
+      "status": "verified",
+      "image": {
+        "file": "kid.png",
+        "wikiFile": "caricata:kid.png",
+        "fetchedAt": "2026-12-16"
+      }
     },
     {
       "id": "knight",
@@ -8999,7 +9009,12 @@
       },
       "lastVerified": "2026-10-03",
       "status": "verified",
-      "type": "balance"
+      "type": "balance",
+      "image": {
+        "file": "i.png",
+        "wikiFile": "caricata:i.png",
+        "fetchedAt": "2026-12-16"
+      }
     },
     {
       "id": "outer",

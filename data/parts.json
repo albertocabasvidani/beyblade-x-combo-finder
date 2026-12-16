@@ -281,7 +281,8 @@
         "atk": 19,
         "def": 55,
         "sta": 26
-      }
+      },
+      "image": "doctor-doom.png"
     },
     {
       "id": "draciel-shield",
@@ -2043,7 +2044,8 @@
     {
       "id": "kid",
       "name": "Kid",
-      "line": "cx"
+      "line": "cx",
+      "image": "kid.png"
     },
     {
       "id": "knight",
@@ -2594,7 +2596,8 @@
     {
       "id": "i",
       "name": "I",
-      "line": "cx"
+      "line": "cx",
+      "image": "i.png"
     },
     {
       "id": "outer",
