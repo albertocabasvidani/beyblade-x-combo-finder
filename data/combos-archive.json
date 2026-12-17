@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T03:14:39.149Z",
+  "lastUpdated": "2026-12-17T03:05:47.278Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -14959,6 +14959,50 @@
       "archivedDate": "2026-12-01"
     },
     {
+      "id": "normal-arc-heavy-1-60-trans-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "trans-kick",
+      "lockChip": "normal",
+      "mainBlade": "arc",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Normal Arc H 1-60 Trans Kick",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 16, 2025  8:34 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-16"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-17",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-17"
+    },
+    {
       "id": "normal-blast-free-3-60-level",
       "line": "cx",
       "blade": null,
@@ -15459,6 +15503,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-15"
+    },
+    {
+      "id": "normal-eclipse-heavy-5-60-level",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-60",
+      "bit": "level",
+      "lockChip": "normal",
+      "mainBlade": "eclipse",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Normal Eclipse H 5-60 Level",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 16, 2025  4:15 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-16"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-17",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-17"
     },
     {
       "id": "normal-flame-free-0-60-free-ball",
@@ -26746,43 +26834,6 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-03"
-    },
-    {
-      "id": "scorpio-spear-9-60-low-flat",
-      "line": "bx",
-      "blade": "scorpio-spear",
-      "ratchet": "9-60",
-      "bit": "low-flat",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Scorpio Spear 9-60 Low Flat",
-      "type": "balance",
-      "score": 0,
-      "scoreBreakdown": {
-        "performance": 0,
-        "presence": 0,
-        "corroboration": 0,
-        "tournamentEvents": 0,
-        "wins": 0,
-        "topCutAppearances": 0
-      },
-      "tags": [
-        "theory-only"
-      ],
-      "notes": "",
-      "sources": [],
-      "dateAdded": "2026-08-07",
-      "dateUpdated": "2026-09-12",
-      "evidence": {
-        "placements": [],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {},
-      "archivedReason": "no-fresh-evidence (cutoff 12m)",
-      "archivedDate": "2026-09-12"
     },
     {
       "id": "scorpio-spear-9-70-level",
