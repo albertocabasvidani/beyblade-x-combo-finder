@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-16",
+  "version": "2026-12-17",
   "generator": "scripts/bootstrap-master.ts (base) — arricchito da /scrape-parts-master",
   "blades": [
     {
@@ -954,7 +954,7 @@
         "revid": 640811
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-17",
       "stats": {
         "atk": 70,
         "def": 20,
@@ -1010,7 +1010,7 @@
         "revid": 639515
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-17",
       "stats": {
         "atk": 50,
         "def": 25,
@@ -1118,7 +1118,7 @@
         "revid": 645640
       },
       "status": "verified",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-17",
       "stats": {
         "atk": 55,
         "def": 25,
@@ -1786,7 +1786,7 @@
         "revid": 642937
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-17",
       "stats": {
         "atk": 50,
         "def": 25,
@@ -1842,7 +1842,7 @@
         "revid": 640400
       },
       "status": "verified",
-      "lastVerified": "2026-11-22",
+      "lastVerified": "2026-12-17",
       "stats": {
         "atk": 30,
         "def": 35,
@@ -4627,7 +4627,7 @@
         "revid": 650337
       },
       "status": "verified",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-17",
       "image": {
         "file": "suppress-superion.png",
         "wikiFile": "BladeSiegSuperion.png",
@@ -6141,7 +6141,8 @@
       "names": {
         "tt": "Hawk",
         "ja": "ホーク",
-        "romaji": "Hōku"
+        "romaji": "Hōku",
+        "hasbro": null
       },
       "aliases": [
         {
@@ -9260,7 +9261,7 @@
         "url": "https://beyblade.fandom.com/wiki/ScorpioSpear_0-70Z",
         "revid": 644111
       },
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-17",
       "status": "verified",
       "image": {
         "file": "0-70.png",
@@ -9404,7 +9405,7 @@
         "revid": 636223
       },
       "status": "verified",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-17",
       "products": [
         "BX-31",
         "G1691",
@@ -9708,7 +9709,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-17",
       "products": [
         "BX-01",
         "G1692",
@@ -9783,7 +9784,7 @@
         "revid": 642937
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-17",
       "products": [
         "UX-02",
         "UX-05",
@@ -10080,7 +10081,7 @@
         "revid": 645827
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-17",
       "products": [
         "BX-02",
         "G1694",
@@ -11220,7 +11221,7 @@
         "revid": 640811
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-17",
       "products": [
         "UX-01",
         "UX-00",
@@ -11642,7 +11643,7 @@
         "revid": 645833
       },
       "status": "verified",
-      "lastVerified": "2026-12-01",
+      "lastVerified": "2026-12-17",
       "products": [
         "BX-01",
         "BX-48",
@@ -12182,7 +12183,7 @@
         "revid": 642937
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-17",
       "products": [
         "UX-02",
         "UX-19",
@@ -12694,7 +12695,7 @@
         "revid": 646219
       },
       "status": "verified",
-      "lastVerified": "2026-12-14",
+      "lastVerified": "2026-12-17",
       "image": {
         "file": "low-point.png",
         "wikiFile": "BitLowPoint.png",
@@ -13359,7 +13360,7 @@
         "revid": 643572
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-17",
       "products": [
         "BX-20",
         "G1690",
@@ -13468,7 +13469,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-17",
       "products": [
         "BX-02",
         "BX-00",
