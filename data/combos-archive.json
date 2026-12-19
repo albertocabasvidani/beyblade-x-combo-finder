@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T03:04:56.982Z",
+  "lastUpdated": "2026-12-19T03:04:08.660Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -9133,6 +9133,51 @@
       "archivedDate": "2026-07-03"
     },
     {
+      "id": "golem-rock-9-60-metal-needle",
+      "line": "bx",
+      "blade": "golem-rock",
+      "ratchet": "9-60",
+      "bit": "metal-needle",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Golem Rock 9-60 Metal Needle",
+      "type": "defense",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo segnalata su Reddit r/Beyblade.",
+      "sources": [
+        {
+          "name": "Reddit r/Beyblade",
+          "url": "https://reddit.com/r/Beyblade/comments/1pq309k/someone_told_me_to_try_golem_on_metal_needle/",
+          "weight": 0.6,
+          "date": "2025-12-18"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-06-16",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
+    },
+    {
       "id": "hells-arc-jaggy-7-60-kick",
       "line": "cx",
       "blade": null,
@@ -15049,6 +15094,50 @@
       "archivedDate": "2026-12-01"
     },
     {
+      "id": "normal-antler-round-9-70-low-orb",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-70",
+      "bit": "low-orb",
+      "lockChip": "normal",
+      "mainBlade": "antler",
+      "assistBlade": "round",
+      "overBlade": null,
+      "displayName": "Normal Antler R 9-70 Low Orb",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
+    },
+    {
       "id": "normal-arc-heavy-1-60-trans-kick",
       "line": "cx",
       "blade": null,
@@ -15093,6 +15182,56 @@
       "archivedDate": "2026-12-17"
     },
     {
+      "id": "normal-arc-turn-9-60-low-orb",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-orb",
+      "lockChip": "normal",
+      "mainBlade": "arc",
+      "assistBlade": "turn",
+      "overBlade": null,
+      "displayName": "Normal Arc T 9-60 Low Orb",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        },
+        {
+          "name": "WBO — Dec. 14, 2025  4:33 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-14"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
+    },
+    {
       "id": "normal-blast-free-3-60-level",
       "line": "cx",
       "blade": null,
@@ -15135,6 +15274,56 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-14"
+    },
+    {
+      "id": "normal-blast-heavy-7-70-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-70",
+      "bit": "low-rush",
+      "lockChip": "normal",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Normal Blast H 7-70 Low Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Feb. 24, 2026  3:23 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-06"
+        },
+        {
+          "name": "WBO — Dec. 18, 2025  6:29 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
     },
     {
       "id": "normal-blast-jaggy-3-60-rush",
@@ -15375,6 +15564,50 @@
       "archivedDate": "2026-12-15"
     },
     {
+      "id": "normal-brave-heavy-7-60-level",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "level",
+      "lockChip": "normal",
+      "mainBlade": "brave",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Normal Brave H 7-60 Level",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
+    },
+    {
       "id": "normal-brave-jaggy-1-60-low-flat",
       "line": "cx",
       "blade": null,
@@ -15417,6 +15650,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-15"
+    },
+    {
+      "id": "normal-brave-jaggy-9-80-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-80",
+      "bit": "kick",
+      "lockChip": "normal",
+      "mainBlade": "brave",
+      "assistBlade": "jaggy",
+      "overBlade": null,
+      "displayName": "Normal Brave J 9-80 Kick",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
     },
     {
       "id": "normal-brave-slash-6-60-rush",
@@ -15639,6 +15916,50 @@
       "archivedDate": "2026-12-17"
     },
     {
+      "id": "normal-eclipse-massive-5-70-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-70",
+      "bit": "kick",
+      "lockChip": "normal",
+      "mainBlade": "eclipse",
+      "assistBlade": "massive",
+      "overBlade": null,
+      "displayName": "Normal Eclipse M 5-70 Kick",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
+    },
+    {
       "id": "normal-flame-free-0-60-free-ball",
       "line": "cx",
       "blade": null,
@@ -15775,6 +16096,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-12"
+    },
+    {
+      "id": "normal-flame-wheel-6-60-wall-ball",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "6-60",
+      "bit": "wall-ball",
+      "lockChip": "normal",
+      "mainBlade": "flame",
+      "assistBlade": "wheel",
+      "overBlade": null,
+      "displayName": "Normal Flame W 6-60 Wall Ball",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
     },
     {
       "id": "normal-flame-wheel-9-60-kick",
@@ -16121,6 +16486,50 @@
       "archivedDate": "2026-12-16"
     },
     {
+      "id": "normal-might-free-9-60-low-orb",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-orb",
+      "lockChip": "normal",
+      "mainBlade": "might",
+      "assistBlade": "free",
+      "overBlade": null,
+      "displayName": "Normal Might F 9-60 Low Orb",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
+    },
+    {
       "id": "normal-might-wheel-0-60-rubber-accel",
       "line": "cx",
       "blade": null,
@@ -16163,6 +16572,94 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-11"
+    },
+    {
+      "id": "normal-reaper-round-3-60-elevate",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "elevate",
+      "lockChip": "normal",
+      "mainBlade": "reaper",
+      "assistBlade": "round",
+      "overBlade": null,
+      "displayName": "Normal Reaper R 3-60 Elevate",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
+    },
+    {
+      "id": "normal-wriggle-slash-9-60-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-rush",
+      "lockChip": "normal",
+      "mainBlade": "wriggle",
+      "assistBlade": "slash",
+      "overBlade": null,
+      "displayName": "Normal Wriggle S 9-60 Low Rush",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
     },
     {
       "id": "optimus-primal-3-80-under-needle",
@@ -27237,6 +27734,50 @@
       "archivedDate": "2026-09-16"
     },
     {
+      "id": "shark-edge-4-55-hexa",
+      "line": "bx",
+      "blade": "shark-edge",
+      "ratchet": "4-55",
+      "bit": "hexa",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Edge 4-55 Hexa",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-07-26",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
+    },
+    {
       "id": "shark-edge-4-60-flat",
       "line": "bx",
       "blade": "shark-edge",
@@ -35860,6 +36401,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-12"
+    },
+    {
+      "id": "whale-wave-4-70-wedge",
+      "line": "bx",
+      "blade": "whale-wave",
+      "ratchet": "4-70",
+      "bit": "wedge",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Whale Wave 4-70 Wedge",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 18, 2025  8:02 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-18"
+        }
+      ],
+      "dateAdded": "2026-07-26",
+      "dateUpdated": "2026-12-19",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-19"
     },
     {
       "id": "whale-wave-5-60-low-flat",
