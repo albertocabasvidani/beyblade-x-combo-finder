@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T03:04:21.746Z",
+  "lastUpdated": "2026-12-20T03:06:47.719Z",
   "combos": [
     {
       "id": "wizard-rod-1-60-hexa",
@@ -128123,7 +128123,7 @@
       "type": "defense",
       "score": 5.31,
       "scoreBreakdown": {
-        "performance": 0.644,
+        "performance": 0.643,
         "presence": 0.286,
         "corroboration": 0.73,
         "tournamentEvents": 55,
@@ -129148,7 +129148,7 @@
           ]
         },
         "365": {
-          "performance": 0.644,
+          "performance": 0.643,
           "presence": 0.286,
           "corroboration": 0.73,
           "tournamentEvents": 55,
@@ -141962,7 +141962,7 @@
       "score": 4.75,
       "scoreBreakdown": {
         "performance": 0.503,
-        "presence": 0.352,
+        "presence": 0.351,
         "corroboration": 0.773,
         "tournamentEvents": 39,
         "wins": 13,
@@ -142841,7 +142841,7 @@
       "windows": {
         "30": {
           "performance": 0,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.333,
           "tournamentEvents": 0,
           "wins": 0,
@@ -142853,7 +142853,7 @@
         },
         "90": {
           "performance": 0.291,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.615,
           "tournamentEvents": 5,
           "wins": 3,
@@ -142871,7 +142871,7 @@
         },
         "180": {
           "performance": 0.406,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.615,
           "tournamentEvents": 10,
           "wins": 5,
@@ -142889,7 +142889,7 @@
         },
         "365": {
           "performance": 0.503,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.773,
           "tournamentEvents": 39,
           "wins": 13,
@@ -146141,7 +146141,7 @@
             "xtreme"
           ],
           "usageTrend": "stable",
-          "score": 3.81,
+          "score": 3.8,
           "tags": [
             "tournament-proven"
           ]
@@ -311505,6 +311505,138 @@
       }
     },
     {
+      "id": "luster-dragoon-6-60-jolt",
+      "line": "bx",
+      "blade": "luster-dragoon",
+      "ratchet": "6-60",
+      "bit": "jolt",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Luster Dragoon 6-60 Jolt",
+      "type": "attack",
+      "score": 1.11,
+      "scoreBreakdown": {
+        "performance": 0.215,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-19",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Trentino Alto Adige Beyblade – Seconda Ranked 2026",
+          "url": "https://worldbeyblade.org/tournaments/trentino-alto-adige-beyblade-seconda-ranked-2026/",
+          "weight": 0.95,
+          "date": "2026-12-19"
+        }
+      ],
+      "dateAdded": "2026-12-20",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-trentino-alto-adige-beyblade-seconda-ranked-2026",
+            "eventName": "Trentino Alto Adige Beyblade – Seconda Ranked 2026",
+            "date": "2026-12-19",
+            "placement": 1,
+            "players": 44,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/trentino-alto-adige-beyblade-seconda-ranked-2026/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-trentino-alto-adige-beyblade-seconda-ranked-2026",
+            "date": "2026-12-19",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/trentino-alto-adige-beyblade-seconda-ranked-2026/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.215,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-19",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.11,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.215,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-19",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.11,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.215,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-19",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.11,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.215,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-19",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.11,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "normal-blast-heavy-9-60-level",
       "line": "cx",
       "blade": null,
@@ -321392,6 +321524,138 @@
       }
     },
     {
+      "id": "suppress-superion-7-60-taper",
+      "line": "bx",
+      "blade": "suppress-superion",
+      "ratchet": "7-60",
+      "bit": "taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "SiegSuperion 7-60 Taper",
+      "type": "balance",
+      "score": 1.03,
+      "scoreBreakdown": {
+        "performance": 0.19,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-06",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — The Red Bey District #28",
+          "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-28/",
+          "weight": 0.95,
+          "date": "2026-12-06"
+        }
+      ],
+      "dateAdded": "2026-12-20",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-the-red-bey-district-28",
+            "eventName": "The Red Bey District #28",
+            "date": "2026-12-06",
+            "placement": 1,
+            "players": 41,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-28/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-the-red-bey-district-28",
+            "date": "2026-12-06",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-28/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.19,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-06",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.03,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.19,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-06",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.03,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.19,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-06",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.03,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.19,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-06",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 1.03,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "wizard-rod-9-80-narrow",
       "line": "bx",
       "blade": "wizard-rod",
@@ -323374,130 +323638,6 @@
           "wins": 1,
           "topCutAppearances": 4,
           "lastPlacementDate": "2026-03-01",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.01,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "luster-dragoon-6-60-jolt",
-      "line": "bx",
-      "blade": "luster-dragoon",
-      "ratchet": "6-60",
-      "bit": "jolt",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Luster Dragoon 6-60 Jolt",
-      "type": "attack",
-      "score": 1.01,
-      "scoreBreakdown": {
-        "performance": 0.215,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-19",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Trentino Alto Adige Beyblade – Seconda Ranked 2026",
-          "url": "https://worldbeyblade.org/tournaments/trentino-alto-adige-beyblade-seconda-ranked-2026/",
-          "weight": 0.95,
-          "date": "2026-12-19"
-        }
-      ],
-      "dateAdded": "2026-12-20",
-      "dateUpdated": "2026-12-20",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-trentino-alto-adige-beyblade-seconda-ranked-2026",
-            "eventName": "Trentino Alto Adige Beyblade – Seconda Ranked 2026",
-            "date": "2026-12-19",
-            "placement": 1,
-            "players": 44,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/trentino-alto-adige-beyblade-seconda-ranked-2026/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.215,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-19",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.01,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.215,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-19",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.01,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.215,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-19",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 1.01,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.215,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-19",
           "stadiums": [
             "xtreme"
           ],
@@ -332802,6 +332942,270 @@
       }
     },
     {
+      "id": "dran-dagger-3-60-free-flat",
+      "line": "bx",
+      "blade": "dran-dagger",
+      "ratchet": "3-60",
+      "bit": "free-flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Dran Dagger 3-60 Free Flat",
+      "type": "attack",
+      "score": 0.95,
+      "scoreBreakdown": {
+        "performance": 0.167,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-18",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
+          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
+          "weight": 0.95,
+          "date": "2026-12-18"
+        }
+      ],
+      "dateAdded": "2026-12-20",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
+            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
+            "date": "2026-12-18",
+            "placement": 1,
+            "players": 24,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-metoro-shimbun-hai-beyblade-x-limited",
+            "date": "2026-12-18",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.167,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.167,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.167,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.167,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lightning-l-drago-upper-type-5-50-elevate",
+      "line": "bx",
+      "blade": "lightning-l-drago-upper-type",
+      "ratchet": "5-50",
+      "bit": "elevate",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Lightning L-Drago (Upper Type) 5-50 Elevate",
+      "type": "attack",
+      "score": 0.95,
+      "scoreBreakdown": {
+        "performance": 0.167,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-18",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
+          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
+          "weight": 0.95,
+          "date": "2026-12-18"
+        }
+      ],
+      "dateAdded": "2026-12-20",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
+            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
+            "date": "2026-12-18",
+            "placement": 1,
+            "players": 24,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-metoro-shimbun-hai-beyblade-x-limited",
+            "date": "2026-12-18",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.167,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.167,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.167,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.167,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.95,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "hover-wyvern-7-60-low-rush",
       "line": "bx",
       "blade": "hover-wyvern",
@@ -336337,130 +336741,6 @@
           "wins": 0,
           "topCutAppearances": 4,
           "lastPlacementDate": "2026-03-15",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.93,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "suppress-superion-7-60-taper",
-      "line": "bx",
-      "blade": "suppress-superion",
-      "ratchet": "7-60",
-      "bit": "taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "SiegSuperion 7-60 Taper",
-      "type": "balance",
-      "score": 0.93,
-      "scoreBreakdown": {
-        "performance": 0.19,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-06",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — The Red Bey District #28",
-          "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-28/",
-          "weight": 0.95,
-          "date": "2026-12-06"
-        }
-      ],
-      "dateAdded": "2026-12-20",
-      "dateUpdated": "2026-12-20",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-the-red-bey-district-28",
-            "eventName": "The Red Bey District #28",
-            "date": "2026-12-06",
-            "placement": 1,
-            "players": 41,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-28/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.19,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-06",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.93,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.19,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-06",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.93,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.19,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-06",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.93,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.19,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-06",
           "stadiums": [
             "xtreme"
           ],
@@ -349410,7 +349690,7 @@
       "type": "attack",
       "score": 0.86,
       "scoreBreakdown": {
-        "performance": 0.139,
+        "performance": 0.138,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -349463,7 +349743,7 @@
       },
       "windows": {
         "30": {
-          "performance": 0.139,
+          "performance": 0.138,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -349479,7 +349759,7 @@
           ]
         },
         "90": {
-          "performance": 0.139,
+          "performance": 0.138,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -349495,7 +349775,7 @@
           ]
         },
         "180": {
-          "performance": 0.139,
+          "performance": 0.138,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -349511,7 +349791,7 @@
           ]
         },
         "365": {
-          "performance": 0.139,
+          "performance": 0.138,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -352015,254 +352295,6 @@
           "wins": 1,
           "topCutAppearances": 3,
           "lastPlacementDate": "2026-06-09",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.85,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "dran-dagger-3-60-free-flat",
-      "line": "bx",
-      "blade": "dran-dagger",
-      "ratchet": "3-60",
-      "bit": "free-flat",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Dran Dagger 3-60 Free Flat",
-      "type": "attack",
-      "score": 0.85,
-      "scoreBreakdown": {
-        "performance": 0.167,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-18",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
-          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
-          "weight": 0.95,
-          "date": "2026-12-18"
-        }
-      ],
-      "dateAdded": "2026-12-20",
-      "dateUpdated": "2026-12-20",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
-            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
-            "date": "2026-12-18",
-            "placement": 1,
-            "players": 24,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.167,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.85,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.167,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.85,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.167,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.85,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.167,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.85,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "lightning-l-drago-upper-type-5-50-elevate",
-      "line": "bx",
-      "blade": "lightning-l-drago-upper-type",
-      "ratchet": "5-50",
-      "bit": "elevate",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Lightning L-Drago (Upper Type) 5-50 Elevate",
-      "type": "attack",
-      "score": 0.85,
-      "scoreBreakdown": {
-        "performance": 0.167,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-18",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
-          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
-          "weight": 0.95,
-          "date": "2026-12-18"
-        }
-      ],
-      "dateAdded": "2026-12-20",
-      "dateUpdated": "2026-12-20",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
-            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
-            "date": "2026-12-18",
-            "placement": 1,
-            "players": 24,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.167,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.85,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.167,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.85,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.167,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.85,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.167,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
           "stadiums": [
             "xtreme"
           ],
@@ -371621,6 +371653,138 @@
           "wins": 0,
           "topCutAppearances": 3,
           "lastPlacementDate": "2026-03-01",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shatter-horus-7-60-free-ball",
+      "line": "bx",
+      "blade": "shatter-horus",
+      "ratchet": "7-60",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shatter Horus 7-60 Free Ball",
+      "type": "stamina",
+      "score": 0.78,
+      "scoreBreakdown": {
+        "performance": 0.115,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-18",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
+          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
+          "weight": 0.95,
+          "date": "2026-12-18"
+        }
+      ],
+      "dateAdded": "2026-12-20",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
+            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
+            "date": "2026-12-18",
+            "placement": 2,
+            "players": 24,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-metoro-shimbun-hai-beyblade-x-limited",
+            "date": "2026-12-18",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.115,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.115,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.115,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.115,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
           "stadiums": [
             "xtreme"
           ],
@@ -409822,130 +409986,6 @@
       }
     },
     {
-      "id": "shatter-horus-7-60-free-ball",
-      "line": "bx",
-      "blade": "shatter-horus",
-      "ratchet": "7-60",
-      "bit": "free-ball",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Shatter Horus 7-60 Free Ball",
-      "type": "stamina",
-      "score": 0.68,
-      "scoreBreakdown": {
-        "performance": 0.115,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-18",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
-          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
-          "weight": 0.95,
-          "date": "2026-12-18"
-        }
-      ],
-      "dateAdded": "2026-12-20",
-      "dateUpdated": "2026-12-20",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
-            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
-            "date": "2026-12-18",
-            "placement": 2,
-            "players": 24,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.115,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.115,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.115,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.115,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.68,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "normal-flame-dual-5-70-kick",
       "line": "cx",
       "blade": null,
@@ -413697,6 +413737,270 @@
           "wins": 1,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-02-22",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.67,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "leon-crest-7-60-metal-taper",
+      "line": "bx",
+      "blade": "leon-crest",
+      "ratchet": "7-60",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Leon Crest 7-60 Metal Taper",
+      "type": "defense",
+      "score": 0.67,
+      "scoreBreakdown": {
+        "performance": 0.083,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-18",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
+          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
+          "weight": 0.95,
+          "date": "2026-12-18"
+        }
+      ],
+      "dateAdded": "2026-12-20",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
+            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
+            "date": "2026-12-18",
+            "placement": 3,
+            "players": 24,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-metoro-shimbun-hai-beyblade-x-limited",
+            "date": "2026-12-18",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.083,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.67,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.083,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.67,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.083,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.67,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.083,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.67,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "weiss-tiger-1-60-rush",
+      "line": "bx",
+      "blade": "weiss-tiger",
+      "ratchet": "1-60",
+      "bit": "rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Weiss Tiger 1-60 Rush",
+      "type": "balance",
+      "score": 0.67,
+      "scoreBreakdown": {
+        "performance": 0.083,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-18",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
+          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
+          "weight": 0.95,
+          "date": "2026-12-18"
+        }
+      ],
+      "dateAdded": "2026-12-20",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
+            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
+            "date": "2026-12-18",
+            "placement": 3,
+            "players": 24,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-metoro-shimbun-hai-beyblade-x-limited",
+            "date": "2026-12-18",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.083,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.67,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.083,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.67,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.083,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.67,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.083,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-18",
           "stadiums": [
             "xtreme"
           ],
@@ -472663,254 +472967,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-05-02",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "leon-crest-7-60-metal-taper",
-      "line": "bx",
-      "blade": "leon-crest",
-      "ratchet": "7-60",
-      "bit": "metal-taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Leon Crest 7-60 Metal Taper",
-      "type": "defense",
-      "score": 0.57,
-      "scoreBreakdown": {
-        "performance": 0.083,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-18",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
-          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
-          "weight": 0.95,
-          "date": "2026-12-18"
-        }
-      ],
-      "dateAdded": "2026-12-20",
-      "dateUpdated": "2026-12-20",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
-            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
-            "date": "2026-12-18",
-            "placement": 3,
-            "players": 24,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "weiss-tiger-1-60-rush",
-      "line": "bx",
-      "blade": "weiss-tiger",
-      "ratchet": "1-60",
-      "bit": "rush",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Weiss Tiger 1-60 Rush",
-      "type": "balance",
-      "score": 0.57,
-      "scoreBreakdown": {
-        "performance": 0.083,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-18",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Metoro Shimbun Hai (Beyblade X Limited)",
-          "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/",
-          "weight": 0.95,
-          "date": "2026-12-18"
-        }
-      ],
-      "dateAdded": "2026-12-20",
-      "dateUpdated": "2026-12-20",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-metoro-shimbun-hai-beyblade-x-limited",
-            "eventName": "Metoro Shimbun Hai (Beyblade X Limited)",
-            "date": "2026-12-18",
-            "placement": 3,
-            "players": 24,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.57,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.083,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-18",
           "stadiums": [
             "xtreme"
           ],
@@ -767761,5 +767817,5 @@
       "solid": 5.5
     }
   },
-  "windowsRef": "2026-12-20T03:04:16.317Z"
+  "windowsRef": "2026-12-20T03:06:46.898Z"
 }
