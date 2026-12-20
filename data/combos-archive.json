@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T03:04:08.660Z",
+  "lastUpdated": "2026-12-20T03:04:22.034Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -13608,6 +13608,51 @@
       "archivedDate": "2026-11-11"
     },
     {
+      "id": "impact-drake-4-60-zap",
+      "line": "bx",
+      "blade": "impact-drake",
+      "ratchet": "4-60",
+      "bit": "zap",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Impact Drake 4-60 Zap",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo segnalata su Reddit r/Beyblade.",
+      "sources": [
+        {
+          "name": "Reddit r/Beyblade",
+          "url": "https://reddit.com/r/Beyblade/comments/1pqb3mt/are_your_trophy_beys_from_prizes_just_for_trophy/",
+          "weight": 0.6,
+          "date": "2025-12-19"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-06-16",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-20"
+    },
+    {
       "id": "impact-drake-4-70-kick",
       "line": "bx",
       "blade": "impact-drake",
@@ -15368,6 +15413,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-11"
+    },
+    {
+      "id": "normal-blast-jaggy-4-50-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "4-50",
+      "bit": "low-rush",
+      "lockChip": "normal",
+      "mainBlade": "blast",
+      "assistBlade": "jaggy",
+      "overBlade": null,
+      "displayName": "Normal Blast J 4-50 Low Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — NRG S4 WBO | Hover Bounty",
+          "url": "https://www.metabeys.com/events/1766585932939",
+          "weight": 1,
+          "date": "2025-12-19"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-20"
     },
     {
       "id": "normal-blast-jaggy-6-60-orb",
@@ -39371,6 +39460,51 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-30"
+    },
+    {
+      "id": "wyvern-gale-M-85-low-flat",
+      "line": "bx",
+      "blade": "wyvern-gale",
+      "ratchet": "M-85",
+      "bit": "low-flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Wyvern Gale M-85 Low Flat",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo segnalata su Reddit r/Beyblade.",
+      "sources": [
+        {
+          "name": "Reddit r/Beyblade",
+          "url": "https://reddit.com/r/Beyblade/comments/1pqb3mt/are_your_trophy_beys_from_prizes_just_for_trophy/",
+          "weight": 0.6,
+          "date": "2025-12-19"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-06-16",
+      "dateUpdated": "2026-12-20",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-20"
     }
   ]
 }
