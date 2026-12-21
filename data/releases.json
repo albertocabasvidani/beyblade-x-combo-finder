@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T03:01:50.144Z",
-  "checkedAt": "2026-12-20T03:00:45.584Z",
+  "fetchedAt": "2026-12-21T10:41:42.014Z",
+  "checkedAt": "2026-12-21T10:41:42.014Z",
   "fx": {
     "date": "2026-12-18",
     "rates": {
@@ -14,8 +14,8 @@
       "timestamp": "2026-12-15T07:02:51Z"
     },
     "hasbro": {
-      "revid": 655317,
-      "timestamp": "2026-12-07T07:46:00Z"
+      "revid": 656492,
+      "timestamp": "2026-12-20T19:35:12Z"
     }
   },
   "byCode": {
@@ -2227,6 +2227,17 @@
       "name": "Rocket Griffon H",
       "date": "2026-07-15",
       "productCode": "G4561",
+      "listino": {
+        "amount": 14.99,
+        "currency": "USD"
+      },
+      "listinoEur": 14
+    },
+    {
+      "norm": "vanishluciusww",
+      "name": "Vanish Lucius WW",
+      "date": null,
+      "productCode": "G4679",
       "listino": {
         "amount": 14.99,
         "currency": "USD"
