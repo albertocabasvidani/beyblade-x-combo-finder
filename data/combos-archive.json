@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T03:04:22.034Z",
+  "lastUpdated": "2026-12-21T10:45:46.627Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -15319,6 +15319,52 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-14"
+    },
+    {
+      "id": "normal-blast-heavy-3-60-gear-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "gear-rush",
+      "lockChip": "normal",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Normal Blast H 3-60 Gear Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo segnalata su Reddit r/Beyblade.",
+      "sources": [
+        {
+          "name": "Reddit r/Beyblade",
+          "url": "https://reddit.com/r/Beyblade/comments/1pre17l/i_need_some_tips/",
+          "weight": 0.6,
+          "date": "2025-12-20"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-06-16",
+      "dateUpdated": "2026-12-21",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-21"
     },
     {
       "id": "normal-blast-heavy-7-70-low-rush",
@@ -32786,6 +32832,57 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-21"
+    },
+    {
+      "id": "tyranno-roar-1-70-level",
+      "line": "bx",
+      "blade": "tyranno-roar",
+      "ratchet": "1-70",
+      "bit": "level",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Tyranno Roar 1-70 Level",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=xXJHNgAz8HI",
+          "weight": 0.6,
+          "date": "2025-12-20"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=8vrP1xCGUjo",
+          "weight": 0.6,
+          "date": "2025-11-29"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-29",
+      "dateUpdated": "2026-12-21",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-21"
     },
     {
       "id": "tyranno-roar-3-60-point",
