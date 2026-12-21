@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-14",
+  "lastRun": "2026-12-21",
   "lastProposal": {
-    "messageId": "1a12dde57b56ee0d",
-    "threadId": "1a12dde57b56ee0d",
-    "date": "2026-10-12",
-    "subject": "Beyblade - 1 nuova fonte candidata (settimana 12/10)",
-    "note": "Nessun feedback alla proposta del 28/09. Nuovo: 1 propose (website-beywatch-gg). 10 nuovi knownNegatives. Discovery YouTube: 88 canali, 76 gia noti o scartati.",
+    "messageId": "1a2983a6b1c1cde2",
+    "threadId": "1a2983a6b1c1cde2",
+    "date": "2026-12-21",
+    "subject": "Beyblade - 1 nuova fonte candidata (settimana 21/12)",
+    "note": "Nessun feedback nuovo (la risposta del 02/11 su beywatch.gg era già applicata). Nuovo: 1 propose (website-bladers-arena-ph). 4 nuovi knownNegatives. Discovery YouTube: 85 canali, 81 già noti o scartati.",
     "relatedProposals": [
       "19f7ea6fd17b3060",
       "19fc67292184b2f3",
@@ -16,7 +16,8 @@
       "1a079a0d798e7a10",
       "1a09db1dfe015968",
       "1a0c1c10cc8df4a8",
-      "1a0e5d0903b67935"
+      "1a0e5d0903b67935",
+      "1a12dde57b56ee0d"
     ]
   },
   "candidates": [
@@ -1601,6 +1602,35 @@
       "lastSeen": "2026-10-12",
       "decidedOn": "2026-11-09",
       "feedback": "aggiungi beywatch.gg (email del 02/11/2026)"
+    },
+    {
+      "candidateId": "website-bladers-arena-ph",
+      "name": "Bladers Arena PH",
+      "type": "website",
+      "platform": "website",
+      "provides": "combos",
+      "lang": "en",
+      "region": "PH",
+      "url": "https://bladersarena.app/blader?show=past",
+      "urls": [
+        "https://bladersarena.app/blader?show=past"
+      ],
+      "signals": {
+        "events": 19,
+        "firstEvent": "2026-11-26",
+        "lastEvent": "2026-12-20",
+        "publishesResults": true,
+        "loginRequired": false,
+        "youtube": "https://www.youtube.com/@bladersarenaph"
+      },
+      "rationale": "Piattaforma filippina per organizzare tornei Beyblade X (soprattutto Cavite): ogni evento concluso ha una pagina pubblica /blader/tournaments/<id> con podio 1-4 e le combo complete di ogni giocatore. Esempio: BBXCC Year Ender, Cavite City, 20/12/2026, 1° GHL.JBlazeA7X con Glory Valkyrie Level, Shark 7-60R, Wizard Rod 1-60FB. 19 eventi dal 26/11 al 20/12/2026, 348 blader iscritti.",
+      "dedupCheck": "Fonte più vicina: BEYWATCH.GG (tag iloilo, un solo evento filippino nel campione) e WBO. I tornei locali di Cavite non risultano in WBO né in MetaBeys, da verificare per nome evento prima di attivarla. Piattaforma giovane (un mese di storico), podio fino al 4° posto, combo scritte in forma abbreviata (Shark 7-60R) da risolvere col match nomi.",
+      "proposedWeight": 0.6,
+      "recommendation": "propose",
+      "status": "proposed",
+      "verifiedOn": "2026-12-21",
+      "dateFound": "2026-12-21",
+      "lastSeen": "2026-12-21"
     }
   ],
   "knownNegatives": [
@@ -1894,6 +1924,10 @@
     "https://redfreshet.com (JA: blog affiliato con tassi di adozione aggregati e prezzi, HTTP 403 ai fetch)",
     "https://note.com/beylab (JA: top-3 di eventi tedeschi presi da WBO e anteprime, doppione di WBO e kamen_a)",
     "https://gonexthobbies.com (EN: negozio, tier list e combo teoriche)",
-    "https://www.ruten.com.tw/blog (ZH: blog di marketplace, guide d acquisto e regole)"
+    "https://www.ruten.com.tw/blog (ZH: blog di marketplace, guide d acquisto e regole)",
+    "https://www.youtube.com/@bladersarenaph (PH: canale di tutorial dell app Bladers Arena, nessun risultato; la piattaforma è candidata come website-bladers-arena-ph)",
+    "https://www.youtube.com/@tevo_channel (IT: video casual su trottole, nessun risultato di torneo)",
+    "https://www.youtube.com/@universe_coffee (JA: battaglie di un giocatore, fermo da settembre 2024)",
+    "https://www.youtube.com/@schoolfoodking (KO: canale comico, non Beyblade)"
   ]
 }
