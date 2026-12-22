@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T10:45:46.627Z",
+  "lastUpdated": "2026-12-22T03:07:42.764Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -5709,6 +5709,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-24"
+    },
+    {
+      "id": "emperor-brave-heavy-3-70-taper",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-70",
+      "bit": "taper",
+      "lockChip": "emperor",
+      "mainBlade": "brave",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Emperor Brave H 3-70 Taper",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 21, 2025  4:30 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-21"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-22",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-22"
     },
     {
       "id": "emperor-brave-heavy-4-50-low-rush",
@@ -14919,6 +14963,50 @@
       "archivedDate": "2026-06-17"
     },
     {
+      "id": "leon-crest-M-85-under-needle",
+      "line": "bx",
+      "blade": "leon-crest",
+      "ratchet": "M-85",
+      "bit": "under-needle",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Leon Crest M-85 Under Needle",
+      "type": "defense",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Jingle BXLs, Jingle BXLs, Jingle the BeybladeXLegacy way!",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-21"
+        }
+      ],
+      "dateAdded": "2026-12-09",
+      "dateUpdated": "2026-12-22",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-22"
+    },
+    {
       "id": "lightning-l-drago-upper-type-1-60-flat",
       "line": "bx",
       "blade": "lightning-l-drago-upper-type",
@@ -15005,6 +15093,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-10-30"
+    },
+    {
+      "id": "lightning-l-drago-upper-type-5-60-level",
+      "line": "bx",
+      "blade": "lightning-l-drago-upper-type",
+      "ratchet": "5-60",
+      "bit": "level",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Lightning L-Drago (Upper Type) 5-60 Level",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Jingle BXLs, Jingle BXLs, Jingle the BeybladeXLegacy way!",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-21"
+        }
+      ],
+      "dateAdded": "2026-09-18",
+      "dateUpdated": "2026-12-22",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-22"
     },
     {
       "id": "lightning-l-drago-upper-type-6-70-low-flat",
@@ -15653,6 +15785,98 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-15"
+    },
+    {
+      "id": "normal-blast-wheel-5-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-60",
+      "bit": "kick",
+      "lockChip": "normal",
+      "mainBlade": "blast",
+      "assistBlade": "wheel",
+      "overBlade": null,
+      "displayName": "Normal Blast W 5-60 Kick",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo segnalata su Reddit r/Beyblade.",
+      "sources": [
+        {
+          "name": "Reddit r/Beyblade",
+          "url": "https://reddit.com/r/Beyblade/comments/1prw0iv/pegasus_blast_wheel_on_kicktaper/",
+          "weight": 0.6,
+          "date": "2025-12-21"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-06-16",
+      "dateUpdated": "2026-12-22",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-22"
+    },
+    {
+      "id": "normal-blast-wheel-5-60-taper",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-60",
+      "bit": "taper",
+      "lockChip": "normal",
+      "mainBlade": "blast",
+      "assistBlade": "wheel",
+      "overBlade": null,
+      "displayName": "Normal Blast W 5-60 Taper",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo segnalata su Reddit r/Beyblade.",
+      "sources": [
+        {
+          "name": "Reddit r/Beyblade",
+          "url": "https://reddit.com/r/Beyblade/comments/1prw0iv/pegasus_blast_wheel_on_kicktaper/",
+          "weight": 0.6,
+          "date": "2025-12-21"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-06-16",
+      "dateUpdated": "2026-12-22",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-22"
     },
     {
       "id": "normal-brave-assault-9-60-rush",
