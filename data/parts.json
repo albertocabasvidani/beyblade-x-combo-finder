@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18",
+  "version": "2026-12-22",
   "blades": [
     {
       "id": "aero-pegasus",
@@ -2028,6 +2028,12 @@
       "line": "cx"
     },
     {
+      "id": "hedgehog",
+      "name": "Hedgehog",
+      "nameWestern": "Hedgehog",
+      "line": "cx"
+    },
+    {
       "id": "hells",
       "name": "Hells",
       "nameWestern": "Incendio",
@@ -2598,6 +2604,11 @@
       "name": "I",
       "line": "cx",
       "image": "i.png"
+    },
+    {
+      "id": "n",
+      "name": "N",
+      "line": "cx"
     },
     {
       "id": "outer",

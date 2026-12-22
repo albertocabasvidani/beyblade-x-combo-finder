@@ -4,12 +4,12 @@
     "List of Beyblade X products (Takara Tomy)": {
       "revid": 655824,
       "timestamp": "2026-12-15T07:02:51.000Z",
-      "lastScannedDate": "2026-12-21"
+      "lastScannedDate": "2026-12-22"
     },
     "List of Beyblade X products (Hasbro)": {
-      "revid": 656492,
-      "timestamp": "2026-12-20T19:35:12.000Z",
-      "lastScannedDate": "2026-12-21"
+      "revid": 656543,
+      "timestamp": "2026-12-21T23:25:44.000Z",
+      "lastScannedDate": "2026-12-22"
     }
   },
   "pages": {
@@ -22,9 +22,9 @@
       "notes": "modifica a pagina nota, nessuna parte nuova"
     },
     "List of Beyblade X products (Hasbro)": {
-      "revid": 656492,
-      "timestamp": "2026-12-20T19:35:12.000Z",
-      "lastScannedDate": "2026-12-21",
+      "revid": 656543,
+      "timestamp": "2026-12-21T23:25:44.000Z",
+      "lastScannedDate": "2026-12-22",
       "kind": "product",
       "kindSource": "heuristic",
       "notes": "lista, nessuna parte nuova"
@@ -60,9 +60,9 @@
       "notes": "solo aggiornamento info (Hasbro release/gallery/trivia); parti gia' nel master (tricera-press, M-85, bound-spike)"
     },
     "Bit - Low Flat": {
-      "revid": 656481,
-      "timestamp": "2026-12-20T19:22:27.000Z",
-      "lastScannedDate": "2026-12-21",
+      "revid": 656542,
+      "timestamp": "2026-12-21T23:25:11.000Z",
+      "lastScannedDate": "2026-12-22",
       "kind": "part",
       "kindSource": "heuristic",
       "notes": "Revid cambiato (643858→644560): G2762 (già registrato dal 22/07) confermato esplicito nella lista Products; aggiunto ProductCode G4568 a Glory Valkerion LF (glory-valkyrie, già registrata come UX-20). Nessuna parte nuova."
@@ -647,9 +647,9 @@
       "kindSource": "heuristic"
     },
     "GolemRock 1-60UN": {
-      "revid": 656521,
-      "timestamp": "2026-12-21T06:20:52.000Z",
-      "lastScannedDate": "2026-12-21",
+      "revid": 656536,
+      "timestamp": "2026-12-21T18:17:18.000Z",
+      "lastScannedDate": "2026-12-22",
       "kind": "product",
       "kindSource": "heuristic",
       "redirects": [
@@ -1260,9 +1260,9 @@
       "notes": "parti già nel master (wolf, hunt, free, 0-60, disk-ball)"
     },
     "Metal Blade - Tread": {
-      "revid": 656478,
-      "timestamp": "2026-12-20T19:22:01.000Z",
-      "lastScannedDate": "2026-12-21",
+      "revid": 656539,
+      "timestamp": "2026-12-21T23:24:43.000Z",
+      "lastScannedDate": "2026-12-22",
       "kind": "part",
       "kindSource": "heuristic"
     },
@@ -2312,11 +2312,12 @@
       "notes": "Contiene Spider-Man 6-60R e Hulk 3-85N, entrambi con blade/ratchet/bit gia' nel master"
     },
     "Xtreme Battle Set": {
-      "revid": 635905,
-      "timestamp": "2026-04-22T06:06:43.000Z",
-      "lastScannedDate": "2026-08-14",
+      "revid": 656534,
+      "timestamp": "2026-12-21T17:24:38.000Z",
+      "lastScannedDate": "2026-12-22",
       "kind": "set",
-      "kindSource": "heuristic"
+      "kindSource": "ai",
+      "notes": "nessuna parte nuova"
     },
     "Drop Attack Battle Set": {
       "revid": 635906,
@@ -2574,9 +2575,9 @@
       "kindSource": "heuristic"
     },
     "Ratchet - 4-55": {
-      "revid": 656480,
-      "timestamp": "2026-12-20T19:22:19.000Z",
-      "lastScannedDate": "2026-12-21",
+      "revid": 656541,
+      "timestamp": "2026-12-21T23:25:02.000Z",
+      "lastScannedDate": "2026-12-22",
       "kind": "part",
       "kindSource": "heuristic"
     },
@@ -3068,7 +3069,7 @@
     "Blade - SiegSuperion": {
       "revid": 651639,
       "timestamp": "2026-10-23T06:33:31.000Z",
-      "lastScannedDate": "2026-12-21",
+      "lastScannedDate": "2026-12-22",
       "kind": "part",
       "kindSource": "heuristic",
       "notes": "già nel master (suppress-superion), nessuna parte nuova"
@@ -3076,7 +3077,7 @@
     "SiegSuperion 0-70LP": {
       "revid": 655065,
       "timestamp": "2026-11-29T22:26:35.000Z",
-      "lastScannedDate": "2026-12-21",
+      "lastScannedDate": "2026-12-22",
       "kind": "product",
       "kindSource": "heuristic",
       "notes": "già nel master (BX-54)"
@@ -3090,9 +3091,9 @@
       "notes": "set con HellsHammer 3-70H, nessuna parte nuova"
     },
     "Assist Blade - Jaggy": {
-      "revid": 656479,
-      "timestamp": "2026-12-20T19:22:11.000Z",
-      "lastScannedDate": "2026-12-21",
+      "revid": 656540,
+      "timestamp": "2026-12-21T23:24:52.000Z",
+      "lastScannedDate": "2026-12-22",
       "kind": "part",
       "kindSource": "heuristic",
       "notes": "gia nel master"
@@ -3326,6 +3327,14 @@
       "lastScannedDate": "2026-12-09",
       "kind": "accessory",
       "kindSource": "heuristic"
+    },
+    "Tread Hedgehog NJ 4-55LF": {
+      "revid": 656537,
+      "timestamp": "2026-12-21T23:24:04.000Z",
+      "lastScannedDate": "2026-12-22",
+      "kind": "product",
+      "kindSource": "ai",
+      "notes": "Hasbro, non ancora uscito; nuovo lock chip Hedgehog e over blade N"
     }
   }
 }

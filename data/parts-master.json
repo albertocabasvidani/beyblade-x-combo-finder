@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-18",
+  "version": "2026-12-22",
   "generator": "scripts/bootstrap-master.ts (base) — arricchito da /scrape-parts-master",
   "blades": [
     {
@@ -6168,6 +6168,26 @@
       "status": "verified"
     },
     {
+      "id": "hedgehog",
+      "category": "lockChip",
+      "line": "cx",
+      "names": {
+        "tt": "Hedgehog",
+        "hasbro": "Hedgehog"
+      },
+      "aliases": [],
+      "products": [
+        "G4711"
+      ],
+      "firstReleaseSet": "G4711",
+      "source": {
+        "page": "Tread Hedgehog NJ 4-55LF",
+        "url": "https://beyblade.fandom.com/wiki/Tread_Hedgehog_NJ_4-55LF"
+      },
+      "lastVerified": "2026-12-22",
+      "status": "verified"
+    },
+    {
       "id": "hells",
       "category": "lockChip",
       "line": "cx",
@@ -7895,7 +7915,8 @@
       ],
       "products": [
         "G4565",
-        "CX-19"
+        "CX-19",
+        "G4711"
       ],
       "firstReleaseSet": "G4565",
       "source": {
@@ -7904,7 +7925,7 @@
         "revid": 646068
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-22",
       "image": {
         "file": "tread.png",
         "wikiFile": "MetalBladeTread.png",
@@ -8411,11 +8432,12 @@
         "revid": 634335
       },
       "status": "verified",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-22",
       "products": [
         "UX-15",
         "CX-06",
-        "G1681"
+        "G1681",
+        "G4711"
       ],
       "firstReleaseSet": "SharkScale Deck Set",
       "type": "attack",
@@ -9016,6 +9038,25 @@
         "wikiFile": "caricata:i.png",
         "fetchedAt": "2026-12-16"
       }
+    },
+    {
+      "id": "n",
+      "category": "overBlade",
+      "line": "cx",
+      "names": {
+        "tt": "N"
+      },
+      "aliases": [],
+      "products": [
+        "G4711"
+      ],
+      "firstReleaseSet": "G4711",
+      "source": {
+        "page": "Tread Hedgehog NJ 4-55LF",
+        "url": "https://beyblade.fandom.com/wiki/Tread_Hedgehog_NJ_4-55LF"
+      },
+      "lastVerified": "2026-12-22",
+      "status": "unverified"
     },
     {
       "id": "outer",
@@ -10023,7 +10064,7 @@
         "revid": 643067
       },
       "status": "verified",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-22",
       "products": [
         "CX-02",
         "CX-05",
@@ -10035,7 +10076,8 @@
         "G1679",
         "G2746",
         "G2755",
-        "G2759"
+        "G2759",
+        "G4711"
       ],
       "firstReleaseSet": "WizardArc R4-55LO",
       "stats": {
@@ -12577,7 +12619,7 @@
         "revid": 645837
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-22",
       "products": [
         "BX-14",
         "G1695",
@@ -12592,7 +12634,8 @@
         "BX-21",
         "G1671",
         "G0199",
-        "G1940"
+        "G1940",
+        "G4711"
       ],
       "firstReleaseSet": "BX-14",
       "shortName": "LF",
