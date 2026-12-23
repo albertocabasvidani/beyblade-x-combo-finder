@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22",
+  "version": "2026-12-23",
   "generator": "scripts/bootstrap-master.ts (base) — arricchito da /scrape-parts-master",
   "blades": [
     {
@@ -4012,11 +4012,26 @@
       "line": "bx",
       "names": {
         "tt": "Shatter Horus",
-        "hasbro": null
+        "hasbro": "Shatter Horus",
+        "ja": "ホルスシャッター",
+        "romaji": "HorusuShattā"
       },
-      "aliases": [],
+      "aliases": [
+        {
+          "value": "ホルスシャッター",
+          "lang": "ja",
+          "kind": "native"
+        },
+        {
+          "value": "HorusuShattā",
+          "lang": "ja",
+          "kind": "romaji"
+        }
+      ],
       "products": [
-        "G4567"
+        "G4567",
+        "BX-55",
+        "G4678"
       ],
       "firstReleaseSet": "G4567",
       "source": {
@@ -4024,7 +4039,7 @@
         "url": "https://beyblade.fandom.com/wiki/Shatter_Horus_9-65GB",
         "revid": 644545
       },
-      "lastVerified": "2026-07-21",
+      "lastVerified": "2026-12-23",
       "status": "verified",
       "type": "stamina",
       "stats": {
@@ -4116,7 +4131,8 @@
       "firstReleaseSet": "BX-14",
       "products": [
         "BX-00",
-        "G0190"
+        "G0190",
+        "G1542"
       ],
       "source": {
         "page": "ShinobiKnife 4-60LF",
@@ -4129,7 +4145,7 @@
         "def": 50,
         "sta": 27
       },
-      "lastVerified": "2026-08-14",
+      "lastVerified": "2026-12-23",
       "image": {
         "file": "shinobi-knife.png",
         "wikiFile": "BladeKnifeShinobi.png",
@@ -4627,7 +4643,7 @@
         "revid": 650337
       },
       "status": "verified",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-23",
       "image": {
         "file": "suppress-superion.png",
         "wikiFile": "BladeSiegSuperion.png",
@@ -9044,7 +9060,8 @@
       "category": "overBlade",
       "line": "cx",
       "names": {
-        "tt": "N"
+        "tt": "N",
+        "hasbro": null
       },
       "aliases": [],
       "products": [
@@ -9302,7 +9319,7 @@
         "url": "https://beyblade.fandom.com/wiki/ScorpioSpear_0-70Z",
         "revid": 644111
       },
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-23",
       "status": "verified",
       "image": {
         "file": "0-70.png",
@@ -9947,7 +9964,7 @@
         "revid": 639479
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-23",
       "products": [
         "G3061",
         "BX-48",
@@ -9965,7 +9982,9 @@
         "G2758",
         "G2762",
         "G3064",
-        "G0842"
+        "G0842",
+        "BX-55",
+        "G4678"
       ],
       "firstReleaseSet": "G3061",
       "stats": {
@@ -10249,7 +10268,7 @@
         "revid": 645839
       },
       "status": "verified",
-      "lastVerified": "2026-11-05",
+      "lastVerified": "2026-12-23",
       "products": [
         "BX-03",
         "G1695",
@@ -10269,7 +10288,8 @@
         "BX-08",
         "BX-21",
         "UX-00",
-        "G0190"
+        "G0190",
+        "G1542"
       ],
       "firstReleaseSet": "BX-03",
       "stats": {
@@ -12280,7 +12300,7 @@
         "revid": 645428
       },
       "status": "verified",
-      "lastVerified": "2026-11-21",
+      "lastVerified": "2026-12-23",
       "products": [
         "BX-13",
         "G1694",
@@ -12293,7 +12313,8 @@
         "BX-16",
         "G0282",
         "G3028",
-        "CX-20"
+        "CX-20",
+        "G1542"
       ],
       "firstReleaseSet": "BX-13",
       "shortName": "HN",
@@ -12738,7 +12759,7 @@
         "revid": 646219
       },
       "status": "verified",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-23",
       "image": {
         "file": "low-point.png",
         "wikiFile": "BitLowPoint.png",
@@ -12926,14 +12947,15 @@
         }
       ],
       "products": [
-        "BX-55"
+        "BX-55",
+        "G4678"
       ],
       "firstReleaseSet": "BX-55",
       "source": {
         "page": "Bit - Metal Orb",
         "url": "https://beyblade.fandom.com/wiki/Bit_-_Metal_Orb"
       },
-      "lastVerified": "2026-11-13",
+      "lastVerified": "2026-12-23",
       "status": "verified",
       "type": "stamina",
       "shortName": "MO",

@@ -4,12 +4,12 @@
     "List of Beyblade X products (Takara Tomy)": {
       "revid": 655824,
       "timestamp": "2026-12-15T07:02:51.000Z",
-      "lastScannedDate": "2026-12-22"
+      "lastScannedDate": "2026-12-23"
     },
     "List of Beyblade X products (Hasbro)": {
-      "revid": 656543,
-      "timestamp": "2026-12-21T23:25:44.000Z",
-      "lastScannedDate": "2026-12-22"
+      "revid": 656551,
+      "timestamp": "2026-12-22T03:57:48.000Z",
+      "lastScannedDate": "2026-12-23"
     }
   },
   "pages": {
@@ -22,12 +22,12 @@
       "notes": "modifica a pagina nota, nessuna parte nuova"
     },
     "List of Beyblade X products (Hasbro)": {
-      "revid": 656543,
-      "timestamp": "2026-12-21T23:25:44.000Z",
-      "lastScannedDate": "2026-12-22",
+      "revid": 656551,
+      "timestamp": "2026-12-22T03:57:48.000Z",
+      "lastScannedDate": "2026-12-23",
       "kind": "product",
-      "kindSource": "heuristic",
-      "notes": "lista, nessuna parte nuova"
+      "kindSource": "ai",
+      "notes": "pagina-lista, nessuna parte propria"
     },
     "DranSword 3-60F": {
       "revid": 655989,
@@ -2448,11 +2448,11 @@
       "kindSource": "heuristic"
     },
     "Knife Shinobi 4-80HN": {
-      "revid": 624429,
-      "timestamp": "2026-01-25T17:13:42.000Z",
-      "lastScannedDate": "2026-08-14",
+      "revid": 656552,
+      "timestamp": "2026-12-22T05:48:20.000Z",
+      "lastScannedDate": "2026-12-23",
       "kind": "product",
-      "kindSource": "heuristic"
+      "kindSource": "ai"
     },
     "Bite Croc 3-60LF": {
       "revid": 617419,
@@ -3069,17 +3069,17 @@
     "Blade - SiegSuperion": {
       "revid": 651639,
       "timestamp": "2026-10-23T06:33:31.000Z",
-      "lastScannedDate": "2026-12-22",
+      "lastScannedDate": "2026-12-23",
       "kind": "part",
-      "kindSource": "heuristic",
+      "kindSource": "ai",
       "notes": "già nel master (suppress-superion), nessuna parte nuova"
     },
     "SiegSuperion 0-70LP": {
       "revid": 655065,
       "timestamp": "2026-11-29T22:26:35.000Z",
-      "lastScannedDate": "2026-12-22",
+      "lastScannedDate": "2026-12-23",
       "kind": "product",
-      "kindSource": "heuristic",
+      "kindSource": "ai",
       "notes": "già nel master (BX-54)"
     },
     "Bey Kick Off Set": {
@@ -3221,11 +3221,11 @@
       "notes": "vanish-lucifer e wall-wedge già presenti; prodotto non ancora uscito"
     },
     "Bit - Metal Orb": {
-      "revid": 656491,
-      "timestamp": "2026-12-20T19:33:13.000Z",
-      "lastScannedDate": "2026-12-21",
+      "revid": 656550,
+      "timestamp": "2026-12-22T03:57:07.000Z",
+      "lastScannedDate": "2026-12-23",
       "kind": "part",
-      "kindSource": "heuristic",
+      "kindSource": "ai",
       "notes": "recupero verify:wiki"
     },
     "Lightning Hunters Multipack": {
@@ -3335,6 +3335,14 @@
       "kind": "product",
       "kindSource": "ai",
       "notes": "Hasbro, non ancora uscito; nuovo lock chip Hedgehog e over blade N"
+    },
+    "HorusShatter 3-85MO": {
+      "revid": 656547,
+      "timestamp": "2026-12-22T03:56:03.000Z",
+      "lastScannedDate": "2026-12-23",
+      "kind": "product",
+      "kindSource": "ai",
+      "notes": "HorusShatter = blade Shatter Horus"
     }
   }
 }

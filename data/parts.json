@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-22",
+  "version": "2026-12-23",
   "blades": [
     {
       "id": "aero-pegasus",
@@ -1371,6 +1371,10 @@
     {
       "id": "shatter-horus",
       "name": "Shatter Horus",
+      "nameWestern": "Shatter Horus",
+      "aliases": [
+        "HorusuShattā"
+      ],
       "type": "stamina",
       "line": "bx",
       "releaseSet": "G4567",
