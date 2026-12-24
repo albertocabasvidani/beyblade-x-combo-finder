@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23",
+  "generatedAt": "2026-12-24",
   "source": "wbo-winning-combos",
   "combos": {
     "aero-pegasus-0-60-rush": {
@@ -6850,6 +6850,34 @@
       ],
       "usage": []
     },
+    "aero-pegasus-1-60-metal-orb": {
+      "id": "aero-pegasus-1-60-metal-orb",
+      "line": "bx",
+      "blade": "aero-pegasus",
+      "ratchet": "1-60",
+      "bit": "metal-orb",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Aero Pegasus 1-60 Metal Orb",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 1,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
+        }
+      ],
+      "usage": []
+    },
     "aero-pegasus-1-60-metal-taper": {
       "id": "aero-pegasus-1-60-metal-taper",
       "line": "bx",
@@ -7153,17 +7181,6 @@
       "displayName": "Aero Pegasus 1-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 1,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -10107,6 +10124,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-29-cash-out-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 2,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
         }
       ],
       "usage": []
@@ -12606,6 +12635,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/xtreme-dashwood-8/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 1,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
         }
       ],
       "usage": []
@@ -13648,16 +13689,6 @@
       "displayName": "Aero Pegasus 3-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -15047,6 +15078,34 @@
       ],
       "usage": []
     },
+    "aero-pegasus-6-70-metal-taper": {
+      "id": "aero-pegasus-6-70-metal-taper",
+      "line": "bx",
+      "blade": "aero-pegasus",
+      "ratchet": "6-70",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Aero Pegasus 6-70 Metal Taper",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 2,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
+        }
+      ],
+      "usage": []
+    },
     "aero-pegasus-7-60-jolt": {
       "id": "aero-pegasus-7-60-jolt",
       "line": "bx",
@@ -15739,16 +15798,6 @@
       "displayName": "Aero Pegasus 7-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -16932,6 +16981,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-vol-14/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
         }
       ],
       "usage": []
@@ -18305,6 +18366,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-194/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
         }
       ],
       "usage": []
@@ -19229,6 +19302,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "aero-pegasus-9-70-low-point": {
+      "id": "aero-pegasus-9-70-low-point",
+      "line": "bx",
+      "blade": "aero-pegasus",
+      "ratchet": "9-70",
+      "bit": "low-point",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Aero Pegasus 9-70 Low Point",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
         }
       ],
       "usage": []
@@ -37705,6 +37806,30 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-mogs-x-roulette-7",
           "eventName": "Mog’s X roulette 7",
           "date": "2026-12-18",
@@ -37797,6 +37922,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/bsb-1-beyblade-blizzard-backrooms-battle-royale-for-rudolph-the-stag-antler/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
         },
         {
           "source": "wbo-winning-combos",
@@ -40095,32 +40232,6 @@
       ],
       "usage": []
     },
-    "croc-bite-4-60-high-needle": {
-      "id": "croc-bite-4-60-high-needle",
-      "line": "bx",
-      "blade": "croc-bite",
-      "ratchet": "4-60",
-      "bit": "high-needle",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Croc Crunch 4-60 High Needle",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
     "croc-bite-4-60-rush": {
       "id": "croc-bite-4-60-rush",
       "line": "bx",
@@ -42283,32 +42394,6 @@
           "placement": 1,
           "players": 18,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "dran-buster-4-60-kick": {
-      "id": "dran-buster-4-60-kick",
-      "line": "bx",
-      "blade": "dran-buster",
-      "ratchet": "4-60",
-      "bit": "kick",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Dran Buster 4-60 Kick",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 3,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -44646,6 +44731,18 @@
           "players": 8,
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/mischief-group-up-part-15/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
         },
         {
           "source": "wbo-winning-combos",
@@ -49213,32 +49310,6 @@
       ],
       "usage": []
     },
-    "emperor-blast-heavy-0-60-point": {
-      "id": "emperor-blast-heavy-0-60-point",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "0-60",
-      "bit": "point",
-      "lockChip": "emperor",
-      "mainBlade": "blast",
-      "assistBlade": "heavy",
-      "overBlade": null,
-      "displayName": "Emperor Blast H 0-60 Point",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
     "emperor-blast-heavy-1-50-kick": {
       "id": "emperor-blast-heavy-1-50-kick",
       "line": "cx",
@@ -49299,6 +49370,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 3,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
         }
       ],
       "usage": []
@@ -49612,16 +49695,6 @@
       "displayName": "Emperor Blast H 1-60 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -50032,17 +50105,6 @@
       "displayName": "Emperor Blast H 3-60 Kick",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 3,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -51433,16 +51495,6 @@
       "displayName": "Emperor Blast H 7-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -54986,17 +55038,6 @@
       "displayName": "Emperor Brave H 7-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 3,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -60672,6 +60713,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-12-17-2026/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 1,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
         }
       ],
       "usage": []
@@ -63449,6 +63502,30 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-curio-cavern-baltimore-local-friday-tournament-12-18-26",
           "eventName": "Curio Cavern Baltimore – Local Friday Tournament 12/18/26",
           "date": "2026-12-18",
@@ -63819,6 +63896,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/vortex-locals-8-12-06-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
         }
       ],
       "usage": []
@@ -66940,32 +67029,6 @@
           "placement": 2,
           "players": 7,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "goat-tackle-7-70-taper": {
-      "id": "goat-tackle-7-70-taper",
-      "line": "bx",
-      "blade": "goat-tackle",
-      "ratchet": "7-70",
-      "bit": "taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Goat Tackle 7-70 Taper",
-      "type": "defense",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 1,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -70416,16 +70479,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-pid-1920704",
           "eventName": "Who can hold it down at The Fort",
           "date": "2026-03-29",
@@ -70909,16 +70962,6 @@
       "displayName": "Golem Rock 9-60 Free Ball",
       "type": "defense",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -74066,32 +74109,6 @@
           "placement": 2,
           "players": 12,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "hells-chain-3-60-free-ball": {
-      "id": "hells-chain-3-60-free-ball",
-      "line": "bx",
-      "blade": "hells-chain",
-      "ratchet": "3-60",
-      "bit": "free-ball",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Hells Chain 3-60 Free Ball",
-      "type": "balance",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 3,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -87620,36 +87637,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-121752",
           "eventName": "Retro City X-Cup #3",
           "date": "2025-12-24",
@@ -91541,16 +91528,6 @@
       "displayName": "Wyvern Hover 9-60 Low Rush",
       "type": "defense",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -100523,6 +100500,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-curio-cavern-baltimore-local-friday-tournament-12-18-26",
           "eventName": "Curio Cavern Baltimore – Local Friday Tournament 12/18/26",
           "date": "2026-12-18",
@@ -101274,6 +101263,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/cc-club-blading-at-the-villas-1/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
         },
         {
           "source": "wbo-winning-combos",
@@ -103015,6 +103016,34 @@
       ],
       "usage": []
     },
+    "luster-dragoon-3-60-metal-taper": {
+      "id": "luster-dragoon-3-60-metal-taper",
+      "line": "bx",
+      "blade": "luster-dragoon",
+      "ratchet": "3-60",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Luster Dragoon 3-60 Metal Taper",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 2,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
+        }
+      ],
+      "usage": []
+    },
     "luster-dragoon-5-50-gear-unite": {
       "id": "luster-dragoon-5-50-gear-unite",
       "line": "bx",
@@ -103039,6 +103068,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/pdx-ranked-league-s6e8/"
+        }
+      ],
+      "usage": []
+    },
+    "luster-dragoon-5-50-low-point": {
+      "id": "luster-dragoon-5-50-low-point",
+      "line": "bx",
+      "blade": "luster-dragoon",
+      "ratchet": "5-50",
+      "bit": "low-point",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Luster Dragoon 5-50 Low Point",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 2,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
         }
       ],
       "usage": []
@@ -103398,6 +103455,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exl-presents-the-double-ban-derby/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 2,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
         }
       ],
       "usage": []
@@ -103874,32 +103943,6 @@
           "placement": 1,
           "players": 13,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "mammoth-tusk-9-70-wall-ball": {
-      "id": "mammoth-tusk-9-70-wall-ball",
-      "line": "bx",
-      "blade": "mammoth-tusk",
-      "ratchet": "9-70",
-      "bit": "wall-ball",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Mammoth Tusk 9-70 Wall Ball",
-      "type": "balance",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 1,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -110103,6 +110146,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-19-26",
           "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/19/26",
           "date": "2026-12-19",
@@ -112302,6 +112357,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-blading-for-health-presented-by-innovation-montessori-academy",
           "eventName": "Blading for Health: Presented By Innovation Montessori Academy",
           "date": "2026-12-19",
@@ -113612,6 +113679,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 1,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
         }
       ],
       "usage": []
@@ -119059,17 +119150,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 2,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-what-a-night-we-had-tasty-food-like-fried-chicken-2-special--2025-12-29",
           "eventName": "What a night! We had tasty food like fried chicken, 2 special prizes for top cut (a stylish cord sheets for 2nd place and a custom dyed dran Buster by crimsoncursedcustoms he never released) and we got to give the choice of cash or credit! Here are our finalists, they deserve their spots (especially 2nd place he's a trooper)",
           "date": "2025-12-29",
@@ -123775,33 +123855,6 @@
           "placement": 1,
           "players": 30,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "normal-blast-round-3-60-low-rush": {
-      "id": "normal-blast-round-3-60-low-rush",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "3-60",
-      "bit": "low-rush",
-      "lockChip": "normal",
-      "mainBlade": "blast",
-      "assistBlade": "round",
-      "overBlade": null,
-      "displayName": "Normal Blast R 3-60 Low Rush",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 2,
-          "players": 20,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -139475,32 +139528,6 @@
       ],
       "usage": []
     },
-    "phoenix-rudder-operate": {
-      "id": "phoenix-rudder-operate",
-      "line": "bx",
-      "blade": "phoenix-rudder",
-      "ratchet": null,
-      "bit": "operate",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Phoenix Rudder Operate",
-      "type": "balance",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
     "phoenix-wing-0-60-low-rush": {
       "id": "phoenix-wing-0-60-low-rush",
       "line": "bx",
@@ -140970,16 +140997,6 @@
       "displayName": "Phoenix Wing 1-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -143791,17 +143808,6 @@
       "displayName": "Phoenix Wing 3-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 2,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -148286,17 +148292,6 @@
       "displayName": "Phoenix Wing 9-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 3,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -155051,17 +155046,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 2,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-121983",
           "eventName": "Event",
           "date": "2025-12-29",
@@ -155604,16 +155588,6 @@
       "displayName": "Scorpio Spear 9-60 Point",
       "type": "balance",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -164243,28 +164217,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 2,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 3,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-122394",
           "eventName": "RCB HoliBey Bash - Sideboard Shuffle",
           "date": "2025-12-27",
@@ -166059,6 +166011,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/money-monday-15/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 1,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
         }
       ],
       "usage": []
@@ -168827,6 +168791,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-29-cash-out-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 1,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
         }
       ],
       "usage": []
@@ -171474,36 +171450,6 @@
       "displayName": "Shark Scale 1-70 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -179394,6 +179340,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-drans-den-7",
           "eventName": "Dran’s Den #7",
           "date": "2026-12-18",
@@ -179510,6 +179468,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/pdx-ranked-league-s6e8/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 2,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
         }
       ],
       "usage": []
@@ -180801,6 +180771,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "shark-scale-1-80-free-flat": {
+      "id": "shark-scale-1-80-free-flat",
+      "line": "bx",
+      "blade": "shark-scale",
+      "ratchet": "1-80",
+      "bit": "free-flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Scale 1-80 Free Flat",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
         }
       ],
       "usage": []
@@ -184655,6 +184653,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/torneo-beyblade-x-medellin/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 2,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
         }
       ],
       "usage": []
@@ -184672,17 +184682,6 @@
       "displayName": "Shark Scale 3-60 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 1,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -188071,6 +188070,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 3,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-impulse-events-meetup-11",
           "eventName": "Impulse Events — Meetup #11",
           "date": "2026-12-20",
@@ -188079,6 +188090,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/impulse-events-meetup-11/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 1,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
         }
       ],
       "usage": []
@@ -190422,6 +190445,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/mcb-bbx-s3-monthly-ranked-event-4-season-finals/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 1,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 1,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
         }
       ],
       "usage": []
@@ -192281,6 +192328,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/vortex-locals-9/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 3,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
         }
       ],
       "usage": []
@@ -193617,17 +193676,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 1,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-what-a-night-we-had-tasty-food-like-fried-chicken-2-special--2025-12-29",
           "eventName": "What a night! We had tasty food like fried chicken, 2 special prizes for top cut (a stylish cord sheets for 2nd place and a custom dyed dran Buster by crimsoncursedcustoms he never released) and we got to give the choice of cash or credit! Here are our finalists, they deserve their spots (especially 2nd place he's a trooper)",
           "date": "2025-12-29",
@@ -193864,26 +193912,6 @@
       "displayName": "Shark Scale 4-50 Level",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -199334,6 +199362,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-gcb-till-infinity-holiday-showdown",
           "eventName": "GCB till Infinity Holiday Showdown",
           "date": "2026-12-20",
@@ -199354,6 +199394,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/the-beyisland-tour-5/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 3,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
         }
       ],
       "usage": []
@@ -204055,6 +204107,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/snoho-monthly-but-its-tacoma-8-let-it-rip-let-it-snow-the-ninja-creami-classic/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 1,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
         }
       ],
       "usage": []
@@ -204587,17 +204651,6 @@
       "displayName": "Shark Scale 9-60 Low Orb",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 3,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -205161,17 +205214,6 @@
       "displayName": "Shark Scale 9-60 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 1,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -209909,16 +209951,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-124426",
           "eventName": "PDX Infinite Zone 3: Adaptation",
           "date": "2026-03-22",
@@ -210680,6 +210712,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/winter-cup-at-the-denton-card-show/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 3,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
         }
       ],
       "usage": []
@@ -211618,17 +211662,6 @@
       "displayName": "Silver Wolf 5-60 Hexa",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 1,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -213556,6 +213589,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/cosmic-hearth-games-biweekly-4-pokemon-format/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 3,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
         }
       ],
       "usage": []
@@ -216861,6 +216906,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/nebo-x-legacy-holiday-bash/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 2,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 3,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
         }
       ],
       "usage": []
@@ -217242,17 +217311,6 @@
       "displayName": "Silver Wolf 9-60 Low Orb",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 2,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -219169,6 +219227,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-x-fall-championships-final-rift/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 3,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
         }
       ],
       "usage": []
@@ -219549,6 +219619,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-psa-weekly-12-22-open-league",
+          "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
+          "date": "2026-12-22",
+          "placement": 3,
+          "players": 33,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
         }
       ],
       "usage": []
@@ -223044,6 +223126,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/grimey-bladers-large-park-3/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 1,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 2,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
         }
       ],
       "usage": []
@@ -224155,6 +224261,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-x-wacky-wednesdays-901-games-8/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
         }
       ],
       "usage": []
@@ -224707,32 +224825,6 @@
           "placement": 3,
           "players": 49,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "tricera-press-M-85-rubber-accel": {
-      "id": "tricera-press-M-85-rubber-accel",
-      "line": "bx",
-      "blade": "tricera-press",
-      "ratchet": "M-85",
-      "bit": "rubber-accel",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Tricera Press M-85 Rubber Accel",
-      "type": "defense",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 1,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -226306,32 +226398,6 @@
           "placement": 2,
           "players": 29,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "tyranno-beat-1-80-flat": {
-      "id": "tyranno-beat-1-80-flat",
-      "line": "bx",
-      "blade": "tyranno-beat",
-      "ratchet": "1-80",
-      "bit": "flat",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Tyranno Beat 1-80 Flat",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 3,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -228791,16 +228857,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-dallas-beyblade-association-he-ctors-tyranno-park-classic-7-2026-04-12",
           "eventName": "Dallas Beyblade Association - Héctors Tyranno Park - Classic #7",
           "date": "2026-04-12",
@@ -228955,32 +229011,6 @@
           "placement": 3,
           "players": 20,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "tyranno-roar-3-70-taper": {
-      "id": "tyranno-roar-3-70-taper",
-      "line": "bx",
-      "blade": "tyranno-roar",
-      "ratchet": "3-70",
-      "bit": "taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Tyranno Roar 3-70 Taper",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 2,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -229811,32 +229841,6 @@
           "placement": 2,
           "players": 26,
           "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "unicorn-sting-4-55-disk-ball": {
-      "id": "unicorn-sting-4-55-disk-ball",
-      "line": "bx",
-      "blade": "unicorn-sting",
-      "ratchet": "4-55",
-      "bit": "disk-ball",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Unicorn Sting 4-55 Disk Ball",
-      "type": "balance",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 2,
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
         }
@@ -237602,32 +237606,6 @@
       ],
       "usage": []
     },
-    "wizard-arrow-9-80-under-needle": {
-      "id": "wizard-arrow-9-80-under-needle",
-      "line": "bx",
-      "blade": "wizard-arrow",
-      "ratchet": "9-80",
-      "bit": "under-needle",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Wizard Arrow 9-80 Under Needle",
-      "type": "stamina",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
     "wizard-arrow-M-85-quake": {
       "id": "wizard-arrow-M-85-quake",
       "line": "bx",
@@ -243636,57 +243614,6 @@
       "displayName": "Wizard Rod 1-60 Hexa",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 2,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -264754,6 +264681,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-196",
+          "eventName": "DFW Beyblades Weekly Tournament #196",
+          "date": "2026-12-17",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-196/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-grinchmas-who-stole-my-spin-finish-the-underground-kstop",
           "eventName": "GRINCHMAS WHO STOLE MY SPIN FINISH @THE UNDERGROUND (KSTOP)",
           "date": "2026-12-17",
@@ -265122,6 +265061,42 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/vortex-locals-9/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-inbeysion-weekly",
+          "eventName": "InBEYsion Weekly",
+          "date": "2026-12-21",
+          "placement": 3,
+          "players": 47,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 1,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
+          "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
+          "date": "2026-12-22",
+          "placement": 3,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rocket-city-bladers-weekly-beyjam-christmas-2026-edition/"
         }
       ],
       "usage": []
@@ -265266,17 +265241,6 @@
       "displayName": "Wizard Rod 1-60 Kick",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 1,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -266256,6 +266220,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-15/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-197",
+          "eventName": "DFW Beyblades Weekly Tournament #197",
+          "date": "2026-12-20",
+          "placement": 3,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
         }
       ],
       "usage": []
@@ -267526,6 +267502,18 @@
           "players": 13,
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/bursting-blades-at-the-conclave-52-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-195",
+          "eventName": "DFW Beyblades Weekly Tournament #195",
+          "date": "2026-12-16",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-195/"
         },
         {
           "source": "wbo-winning-combos",
@@ -268945,17 +268933,6 @@
       "displayName": "Wizard Rod 1-70 Hexa",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 1,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -272276,17 +272253,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-ettfm575",
-          "eventName": "December 13th 2025 | 20 Participants | Ranked Tournament",
-          "date": "2025-12-23",
-          "placement": 3,
-          "players": 20,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-challonge-us0fg945",
           "eventName": "DFW Beyblades Weekly Tournament #81 Results",
           "date": "2025-12-24",
@@ -274677,16 +274643,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-jlxlzo9p",
-          "eventName": "Beyblade @ Hitpoint Hobbies #6",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-121042",
           "eventName": "Laban's League #3: New Year, New Beyblade X!",
           "date": "2025-12-27",
@@ -275807,16 +275763,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-thread-122505",
-          "eventName": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-122395",
           "eventName": "Link",
           "date": "2025-12-24",
@@ -276559,16 +276505,6 @@
       "displayName": "Wizard Rod 9-60 Free Ball",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122549",
-          "eventName": "Tournament: Koopa Cup Lite #10",
-          "date": "2025-12-23",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -280811,32 +280747,6 @@
       ],
       "usage": []
     },
-    "xeno-xcalibur-3-60-low-flat": {
-      "id": "xeno-xcalibur-3-60-low-flat",
-      "line": "bx",
-      "blade": "xeno-xcalibur",
-      "ratchet": "3-60",
-      "bit": "low-flat",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Xeno Xcalibur 3-60 Low Flat",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23",
-          "eventName": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
-          "date": "2025-12-23",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
     "xeno-xcalibur-3-70-under-needle": {
       "id": "xeno-xcalibur-3-70-under-needle",
       "line": "bx",
@@ -282768,6 +282678,31 @@
       "ctx": "wbo-jingle-all-the-bey-12-21-2025-12-22"
     },
     {
+      "line": "Tournament: Koopa Cup Lite #10",
+      "reason": "oltre-cutoff (2025-12-23)",
+      "ctx": "wbo-thread-122549"
+    },
+    {
+      "line": "December 13th 2025 | 20 Participants | Ranked Tournament",
+      "reason": "oltre-cutoff (2025-12-23)",
+      "ctx": "wbo-challonge-ettfm575"
+    },
+    {
+      "line": "Beyblade @ Hitpoint Hobbies #6",
+      "reason": "oltre-cutoff (2025-12-23)",
+      "ctx": "wbo-challonge-jlxlzo9p"
+    },
+    {
+      "line": "EVIL LEGENDS XTREME GEAR SPORTS LEAGUE",
+      "reason": "oltre-cutoff (2025-12-23)",
+      "ctx": "wbo-evil-legends-xtreme-gear-sports-league-2025-12-23"
+    },
+    {
+      "line": "Decks and Dice weekly 12/17/25 - Drop Attack!!!!!",
+      "reason": "oltre-cutoff (2025-12-23)",
+      "ctx": "wbo-thread-122505"
+    },
+    {
       "line": "Summit's Crown: Ittō Cup [BX Limited] #1",
       "reason": "nessun marcatore di piazzamento (deck list senza podio)",
       "ctx": "wbo-summit-s-crown-itto-cup-bx-limited-1-2025-12-24"
@@ -283184,10 +283119,10 @@
     }
   ],
   "stats": {
-    "events": 2208,
-    "eventsWithPodium": 1772,
-    "combosResolved": 3678,
-    "placements": 18762,
-    "unresolved": 463
+    "events": 2214,
+    "eventsWithPodium": 1773,
+    "combosResolved": 3670,
+    "placements": 18757,
+    "unresolved": 468
   }
 }
