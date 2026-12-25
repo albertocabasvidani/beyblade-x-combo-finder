@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-24",
+  "version": "2026-12-25",
   "generator": "scripts/bootstrap-master.ts (base) — arricchito da /scrape-parts-master",
   "blades": [
     {
@@ -5128,7 +5128,7 @@
         "tt": "Vanish Lucifer",
         "ja": "バニッシュルシファー",
         "romaji": "BanisshuRushifā",
-        "hasbro": null
+        "hasbro": "Vanish Lucius"
       },
       "aliases": [
         {
@@ -5145,17 +5145,23 @@
           "value": "VanishLucifer",
           "lang": "en",
           "kind": "community"
+        },
+        {
+          "value": "Vanish Lucius",
+          "lang": "en",
+          "kind": "hasbro"
         }
       ],
       "products": [
-        "UX-22"
+        "UX-22",
+        "G4679"
       ],
       "firstReleaseSet": "UX-22",
       "source": {
         "page": "VanishLucifer WW",
         "url": "https://beyblade.fandom.com/wiki/VanishLucifer_WW"
       },
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-25",
       "status": "verified",
       "type": "defense",
       "integratedRatchet": true,
