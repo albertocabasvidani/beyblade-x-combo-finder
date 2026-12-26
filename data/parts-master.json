@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-25",
+  "version": "2026-12-26",
   "generator": "scripts/bootstrap-master.ts (base) — arricchito da /scrape-parts-master",
   "blades": [
     {
@@ -1842,7 +1842,7 @@
         "revid": 640400
       },
       "status": "verified",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-26",
       "stats": {
         "atk": 30,
         "def": 35,
@@ -4039,7 +4039,7 @@
         "url": "https://beyblade.fandom.com/wiki/Shatter_Horus_9-65GB",
         "revid": 644545
       },
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-26",
       "status": "verified",
       "type": "stamina",
       "stats": {
@@ -4643,7 +4643,7 @@
         "revid": 650337
       },
       "status": "verified",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "image": {
         "file": "suppress-superion.png",
         "wikiFile": "BladeSiegSuperion.png",
@@ -5161,7 +5161,7 @@
         "page": "VanishLucifer WW",
         "url": "https://beyblade.fandom.com/wiki/VanishLucifer_WW"
       },
-      "lastVerified": "2026-12-25",
+      "lastVerified": "2026-12-26",
       "status": "verified",
       "type": "defense",
       "integratedRatchet": true,
@@ -9325,7 +9325,7 @@
         "url": "https://beyblade.fandom.com/wiki/ScorpioSpear_0-70Z",
         "revid": 644111
       },
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "status": "verified",
       "image": {
         "file": "0-70.png",
@@ -9970,7 +9970,7 @@
         "revid": 639479
       },
       "status": "verified",
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-26",
       "products": [
         "G3061",
         "BX-48",
@@ -10148,7 +10148,7 @@
         "revid": 645827
       },
       "status": "verified",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-26",
       "products": [
         "BX-02",
         "G1694",
@@ -12765,7 +12765,7 @@
         "revid": 646219
       },
       "status": "verified",
-      "lastVerified": "2026-12-24",
+      "lastVerified": "2026-12-26",
       "image": {
         "file": "low-point.png",
         "wikiFile": "BitLowPoint.png",
@@ -12961,7 +12961,7 @@
         "page": "Bit - Metal Orb",
         "url": "https://beyblade.fandom.com/wiki/Bit_-_Metal_Orb"
       },
-      "lastVerified": "2026-12-23",
+      "lastVerified": "2026-12-26",
       "status": "verified",
       "type": "stamina",
       "shortName": "MO",
@@ -13540,7 +13540,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-26",
       "products": [
         "BX-02",
         "BX-00",
@@ -14018,7 +14018,8 @@
       ],
       "products": [
         "CX-12",
-        "UX-22"
+        "UX-22",
+        "G4679"
       ],
       "firstReleaseSet": "CX-12",
       "source": {
@@ -14026,7 +14027,7 @@
         "url": "https://beyblade.fandom.com/wiki/PhoenixFlare_Z9-80WW",
         "revid": 643472
       },
-      "lastVerified": "2026-12-05",
+      "lastVerified": "2026-12-26",
       "status": "verified",
       "type": "defense",
       "shortName": "WW",
