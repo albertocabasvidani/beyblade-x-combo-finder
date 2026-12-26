@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T03:06:21.188Z",
+  "lastUpdated": "2026-12-26T03:08:40.690Z",
   "combos": [
     {
       "id": "wizard-rod-1-60-hexa",
@@ -66221,7 +66221,7 @@
       "type": "stamina",
       "score": 7.61,
       "scoreBreakdown": {
-        "performance": 0.959,
+        "performance": 0.958,
         "presence": 0.377,
         "corroboration": 0.833,
         "tournamentEvents": 345,
@@ -71901,7 +71901,7 @@
           ]
         },
         "365": {
-          "performance": 0.959,
+          "performance": 0.958,
           "presence": 0.377,
           "corroboration": 0.833,
           "tournamentEvents": 345,
@@ -89083,7 +89083,7 @@
           ]
         },
         "90": {
-          "performance": 0.758,
+          "performance": 0.757,
           "presence": 0.286,
           "corroboration": 0.643,
           "tournamentEvents": 30,
@@ -136797,7 +136797,7 @@
           "tags": []
         },
         "180": {
-          "performance": 0.2,
+          "performance": 0.199,
           "presence": 0.674,
           "corroboration": 0.655,
           "tournamentEvents": 5,
@@ -167141,7 +167141,7 @@
       "type": "attack",
       "score": 4.01,
       "scoreBreakdown": {
-        "performance": 0.53,
+        "performance": 0.529,
         "presence": 0,
         "corroboration": 0.855,
         "tournamentEvents": 41,
@@ -167986,7 +167986,7 @@
           ]
         },
         "365": {
-          "performance": 0.53,
+          "performance": 0.529,
           "presence": 0,
           "corroboration": 0.855,
           "tournamentEvents": 41,
@@ -192185,7 +192185,7 @@
       "type": "balance",
       "score": 3.22,
       "scoreBreakdown": {
-        "performance": 0.505,
+        "performance": 0.504,
         "presence": 0,
         "corroboration": 0.722,
         "tournamentEvents": 8,
@@ -192416,7 +192416,7 @@
           ]
         },
         "90": {
-          "performance": 0.505,
+          "performance": 0.504,
           "presence": 0,
           "corroboration": 0.722,
           "tournamentEvents": 8,
@@ -192432,7 +192432,7 @@
           ]
         },
         "180": {
-          "performance": 0.505,
+          "performance": 0.504,
           "presence": 0,
           "corroboration": 0.722,
           "tournamentEvents": 8,
@@ -192448,7 +192448,7 @@
           ]
         },
         "365": {
-          "performance": 0.505,
+          "performance": 0.504,
           "presence": 0,
           "corroboration": 0.722,
           "tournamentEvents": 8,
@@ -225168,7 +225168,7 @@
       "type": "attack",
       "score": 2.32,
       "scoreBreakdown": {
-        "performance": 0.334,
+        "performance": 0.333,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 23,
@@ -225601,7 +225601,7 @@
           ]
         },
         "365": {
-          "performance": 0.334,
+          "performance": 0.333,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 23,
@@ -294655,7 +294655,7 @@
       },
       "windows": {
         "30": {
-          "performance": 0.162,
+          "performance": 0.161,
           "presence": 0,
           "corroboration": 0.333,
           "tournamentEvents": 1,
@@ -370146,138 +370146,6 @@
       }
     },
     {
-      "id": "emperor-blast-heavy-9-60-low-point",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "9-60",
-      "bit": "low-point",
-      "lockChip": "emperor",
-      "mainBlade": "blast",
-      "assistBlade": "heavy",
-      "overBlade": null,
-      "displayName": "Emperor Blast H 9-60 Low Point",
-      "type": "attack",
-      "score": 0.79,
-      "scoreBreakdown": {
-        "performance": 0.117,
-        "presence": 0,
-        "corroboration": 0.444,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-11-28",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Battle City Clash @ BCG #2",
-          "url": "https://worldbeyblade.org/tournaments/battle-city-clash-bcg-2/",
-          "weight": 0.95,
-          "date": "2026-11-28"
-        }
-      ],
-      "dateAdded": "2026-12-09",
-      "dateUpdated": "2026-12-26",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-battle-city-clash-bcg-2",
-            "eventName": "Battle City Clash @ BCG #2",
-            "date": "2026-11-28",
-            "placement": 2,
-            "players": 40,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/battle-city-clash-bcg-2/"
-          }
-        ],
-        "usage": [],
-        "mentions": [
-          {
-            "source": "wbo-battle-city-clash-bcg-2",
-            "date": "2026-11-28",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/battle-city-clash-bcg-2/"
-          }
-        ]
-      },
-      "windows": {
-        "30": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-11-28",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.79,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-11-28",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.79,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-11-28",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.79,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.117,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-11-28",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.79,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "valkyrie-blast-wheel-6-60-hexa",
       "line": "cx",
       "blade": null,
@@ -371448,6 +371316,138 @@
             "xtreme"
           ],
           "score": 0.79,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "emperor-blast-heavy-9-60-low-point",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "low-point",
+      "lockChip": "emperor",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Emperor Blast H 9-60 Low Point",
+      "type": "attack",
+      "score": 0.78,
+      "scoreBreakdown": {
+        "performance": 0.117,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-11-28",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Battle City Clash @ BCG #2",
+          "url": "https://worldbeyblade.org/tournaments/battle-city-clash-bcg-2/",
+          "weight": 0.95,
+          "date": "2026-11-28"
+        }
+      ],
+      "dateAdded": "2026-12-09",
+      "dateUpdated": "2026-12-26",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-battle-city-clash-bcg-2",
+            "eventName": "Battle City Clash @ BCG #2",
+            "date": "2026-11-28",
+            "placement": 2,
+            "players": 40,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/battle-city-clash-bcg-2/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-battle-city-clash-bcg-2",
+            "date": "2026-11-28",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/battle-city-clash-bcg-2/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-11-28",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-11-28",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-11-28",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.117,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-11-28",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.78,
           "tags": [
             "tournament-proven"
           ]
@@ -459145,7 +459145,7 @@
       "type": "attack",
       "score": 0.59,
       "scoreBreakdown": {
-        "performance": 0.057,
+        "performance": 0.056,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -459198,7 +459198,7 @@
       },
       "windows": {
         "30": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459214,7 +459214,7 @@
           ]
         },
         "90": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459230,7 +459230,7 @@
           ]
         },
         "180": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459246,7 +459246,7 @@
           ]
         },
         "365": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459277,7 +459277,7 @@
       "type": "defense",
       "score": 0.59,
       "scoreBreakdown": {
-        "performance": 0.057,
+        "performance": 0.056,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -459330,7 +459330,7 @@
       },
       "windows": {
         "30": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459346,7 +459346,7 @@
           ]
         },
         "90": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459362,7 +459362,7 @@
           ]
         },
         "180": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459378,7 +459378,7 @@
           ]
         },
         "365": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459409,7 +459409,7 @@
       "type": "attack",
       "score": 0.59,
       "scoreBreakdown": {
-        "performance": 0.057,
+        "performance": 0.056,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -459462,7 +459462,7 @@
       },
       "windows": {
         "30": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459478,7 +459478,7 @@
           ]
         },
         "90": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459494,7 +459494,7 @@
           ]
         },
         "180": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -459510,7 +459510,7 @@
           ]
         },
         "365": {
-          "performance": 0.057,
+          "performance": 0.056,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -774016,5 +774016,5 @@
       "solid": 5.5
     }
   },
-  "windowsRef": "2026-12-26T03:06:06.609Z"
+  "windowsRef": "2026-12-26T03:08:38.306Z"
 }
