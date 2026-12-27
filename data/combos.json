@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T03:06:23.612Z",
+  "lastUpdated": "2026-12-27T03:08:34.028Z",
   "combos": [
     {
       "id": "wizard-rod-1-60-hexa",
@@ -80790,7 +80790,7 @@
             "xtreme"
           ],
           "usageTrend": "stable",
-          "score": 4.81,
+          "score": 4.8,
           "tags": [
             "tournament-proven"
           ]
@@ -121308,7 +121308,7 @@
           ]
         },
         "90": {
-          "performance": 0.871,
+          "performance": 0.87,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 55,
@@ -154156,7 +154156,7 @@
           ]
         },
         "90": {
-          "performance": 0.459,
+          "performance": 0.458,
           "presence": 0,
           "corroboration": 0.474,
           "tournamentEvents": 11,
@@ -171510,7 +171510,7 @@
           ]
         },
         "90": {
-          "performance": 0.436,
+          "performance": 0.435,
           "presence": 0,
           "corroboration": 0.333,
           "tournamentEvents": 9,
@@ -182254,7 +182254,7 @@
       },
       "windows": {
         "30": {
-          "performance": 0.351,
+          "performance": 0.35,
           "presence": 0,
           "corroboration": 0.474,
           "tournamentEvents": 6,
@@ -237391,7 +237391,7 @@
       "overBlade": null,
       "displayName": "Hover Wyvern 1-50 Rush",
       "type": "defense",
-      "score": 2.07,
+      "score": 2.06,
       "scoreBreakdown": {
         "performance": 0.229,
         "presence": 0,
@@ -237706,7 +237706,7 @@
           "stadiums": [
             "xtreme"
           ],
-          "score": 2.07,
+          "score": 2.06,
           "tags": [
             "tournament-proven"
           ]
@@ -252559,7 +252559,7 @@
       "type": "stamina",
       "score": 1.77,
       "scoreBreakdown": {
-        "performance": 0.24,
+        "performance": 0.239,
         "presence": 0,
         "corroboration": 0.5,
         "tournamentEvents": 10,
@@ -252758,7 +252758,7 @@
           ]
         },
         "365": {
-          "performance": 0.24,
+          "performance": 0.239,
           "presence": 0,
           "corroboration": 0.5,
           "tournamentEvents": 10,
@@ -330109,7 +330109,7 @@
           "stadiums": [
             "xtreme"
           ],
-          "score": 0.44,
+          "score": 0.43,
           "tags": [
             "tournament-proven"
           ]
@@ -357170,6 +357170,138 @@
           "wins": 0,
           "topCutAppearances": 2,
           "lastPlacementDate": "2026-03-15",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "hells-chain-0-60-wedge",
+      "line": "bx",
+      "blade": "hells-chain",
+      "ratchet": "0-60",
+      "bit": "wedge",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Hells Chain 0-60 Wedge",
+      "type": "balance",
+      "score": 0.84,
+      "scoreBreakdown": {
+        "performance": 0.132,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-21",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dallas Beyblade Association – Limited #12",
+          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
+          "weight": 0.95,
+          "date": "2026-12-21"
+        }
+      ],
+      "dateAdded": "2026-12-27",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
+            "eventName": "Dallas Beyblade Association – Limited #12",
+            "date": "2026-12-21",
+            "placement": 1,
+            "players": 15,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-dallas-beyblade-association-limited-12",
+            "date": "2026-12-21",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.132,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.132,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.132,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.84,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.132,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
           "stadiums": [
             "xtreme"
           ],
@@ -388597,130 +388729,6 @@
       }
     },
     {
-      "id": "hells-chain-0-60-wedge",
-      "line": "bx",
-      "blade": "hells-chain",
-      "ratchet": "0-60",
-      "bit": "wedge",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Hells Chain 0-60 Wedge",
-      "type": "balance",
-      "score": 0.74,
-      "scoreBreakdown": {
-        "performance": 0.132,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 1,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-21",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Dallas Beyblade Association – Limited #12",
-          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
-          "weight": 0.95,
-          "date": "2026-12-21"
-        }
-      ],
-      "dateAdded": "2026-12-27",
-      "dateUpdated": "2026-12-27",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
-            "eventName": "Dallas Beyblade Association – Limited #12",
-            "date": "2026-12-21",
-            "placement": 1,
-            "players": 15,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.132,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.74,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.132,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.74,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.132,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.74,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.132,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 1,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.74,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "shark-scale-3-70-free-ball",
       "line": "bx",
       "blade": "shark-scale",
@@ -399367,6 +399375,138 @@
       }
     },
     {
+      "id": "meteor-dragoon-7-60-needle",
+      "line": "bx",
+      "blade": "meteor-dragoon",
+      "ratchet": "7-60",
+      "bit": "needle",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Meteor Dragoon 7-60 Needle",
+      "type": "attack",
+      "score": 0.71,
+      "scoreBreakdown": {
+        "performance": 0.093,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 1,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-19",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Del Rio Beyblade League at Pla-Mor Bowling Christmas Special",
+          "url": "https://worldbeyblade.org/tournaments/del-rio-beyblade-league-at-pla-mor-bowling-christmas-special/",
+          "weight": 0.95,
+          "date": "2026-12-19"
+        }
+      ],
+      "dateAdded": "2026-12-27",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-del-rio-beyblade-league-at-pla-mor-bowling-christmas-special",
+            "eventName": "Del Rio Beyblade League at Pla-Mor Bowling Christmas Special",
+            "date": "2026-12-19",
+            "placement": 1,
+            "players": 7,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/del-rio-beyblade-league-at-pla-mor-bowling-christmas-special/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-del-rio-beyblade-league-at-pla-mor-bowling-christmas-special",
+            "date": "2026-12-19",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/del-rio-beyblade-league-at-pla-mor-bowling-christmas-special/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.093,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-19",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.093,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-19",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.093,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-19",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.093,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 1,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-19",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
       "id": "shark-scale-7-70-hexa",
       "line": "bx",
       "blade": "shark-scale",
@@ -402676,6 +402816,402 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-05-02",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "croc-bite-5-60-low-point",
+      "line": "bx",
+      "blade": "croc-bite",
+      "ratchet": "5-60",
+      "bit": "low-point",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Croc Crunch 5-60 Low Point",
+      "type": "attack",
+      "score": 0.7,
+      "scoreBreakdown": {
+        "performance": 0.09,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-21",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dallas Beyblade Association – Limited #12",
+          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
+          "weight": 0.95,
+          "date": "2026-12-21"
+        }
+      ],
+      "dateAdded": "2026-12-27",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
+            "eventName": "Dallas Beyblade Association – Limited #12",
+            "date": "2026-12-21",
+            "placement": 2,
+            "players": 15,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-dallas-beyblade-association-limited-12",
+            "date": "2026-12-21",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "dran-sword-v2-3-60-low-rush",
+      "line": "bx",
+      "blade": "dran-sword-v2",
+      "ratchet": "3-60",
+      "bit": "low-rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Dran Sword V2 3-60 Low Rush",
+      "type": "attack",
+      "score": 0.7,
+      "scoreBreakdown": {
+        "performance": 0.09,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-21",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dallas Beyblade Association – Limited #12",
+          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
+          "weight": 0.95,
+          "date": "2026-12-21"
+        }
+      ],
+      "dateAdded": "2026-12-27",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
+            "eventName": "Dallas Beyblade Association – Limited #12",
+            "date": "2026-12-21",
+            "placement": 2,
+            "players": 15,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-dallas-beyblade-association-limited-12",
+            "date": "2026-12-21",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "mammoth-tusk-6-60-taper",
+      "line": "bx",
+      "blade": "mammoth-tusk",
+      "ratchet": "6-60",
+      "bit": "taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Mammoth Tusk 6-60 Taper",
+      "type": "balance",
+      "score": 0.7,
+      "scoreBreakdown": {
+        "performance": 0.09,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-21",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dallas Beyblade Association – Limited #12",
+          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
+          "weight": 0.95,
+          "date": "2026-12-21"
+        }
+      ],
+      "dateAdded": "2026-12-27",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
+            "eventName": "Dallas Beyblade Association – Limited #12",
+            "date": "2026-12-21",
+            "placement": 2,
+            "players": 15,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-dallas-beyblade-association-limited-12",
+            "date": "2026-12-21",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.09,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
           "stadiums": [
             "xtreme"
           ],
@@ -450455,26 +450991,26 @@
       }
     },
     {
-      "id": "meteor-dragoon-7-60-needle",
+      "id": "hells-chain-5-50-low-point",
       "line": "bx",
-      "blade": "meteor-dragoon",
-      "ratchet": "7-60",
-      "bit": "needle",
+      "blade": "hells-chain",
+      "ratchet": "5-50",
+      "bit": "low-point",
       "lockChip": null,
       "mainBlade": null,
       "assistBlade": null,
       "overBlade": null,
-      "displayName": "Meteor Dragoon 7-60 Needle",
-      "type": "attack",
+      "displayName": "Hells Chain 5-50 Low Point",
+      "type": "balance",
       "score": 0.61,
       "scoreBreakdown": {
-        "performance": 0.093,
+        "performance": 0.064,
         "presence": 0,
-        "corroboration": 0.333,
+        "corroboration": 0.444,
         "tournamentEvents": 1,
-        "wins": 1,
+        "wins": 0,
         "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-19",
+        "lastPlacementDate": "2026-12-21",
         "stadiums": [
           "xtreme"
         ]
@@ -450485,10 +451021,10 @@
       "notes": "",
       "sources": [
         {
-          "name": "WBO — Del Rio Beyblade League at Pla-Mor Bowling Christmas Special",
-          "url": "https://worldbeyblade.org/tournaments/del-rio-beyblade-league-at-pla-mor-bowling-christmas-special/",
+          "name": "WBO — Dallas Beyblade Association – Limited #12",
+          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
           "weight": 0.95,
-          "date": "2026-12-19"
+          "date": "2026-12-21"
         }
       ],
       "dateAdded": "2026-12-27",
@@ -450498,28 +451034,36 @@
           {
             "source": "wbo-winning-combos",
             "tier": "structured",
-            "eventId": "wbo-site-del-rio-beyblade-league-at-pla-mor-bowling-christmas-special",
-            "eventName": "Del Rio Beyblade League at Pla-Mor Bowling Christmas Special",
-            "date": "2026-12-19",
-            "placement": 1,
-            "players": 7,
+            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
+            "eventName": "Dallas Beyblade Association – Limited #12",
+            "date": "2026-12-21",
+            "placement": 3,
+            "players": 15,
             "stadium": "xtreme",
             "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/del-rio-beyblade-league-at-pla-mor-bowling-christmas-special/"
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
           }
         ],
         "usage": [],
-        "mentions": []
+        "mentions": [
+          {
+            "source": "wbo-dallas-beyblade-association-limited-12",
+            "date": "2026-12-21",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ]
       },
       "windows": {
         "30": {
-          "performance": 0.093,
+          "performance": 0.064,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-19",
+          "lastPlacementDate": "2026-12-21",
           "stadiums": [
             "xtreme"
           ],
@@ -450529,13 +451073,13 @@
           ]
         },
         "90": {
-          "performance": 0.093,
+          "performance": 0.064,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-19",
+          "lastPlacementDate": "2026-12-21",
           "stadiums": [
             "xtreme"
           ],
@@ -450545,13 +451089,13 @@
           ]
         },
         "180": {
-          "performance": 0.093,
+          "performance": 0.064,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-19",
+          "lastPlacementDate": "2026-12-21",
           "stadiums": [
             "xtreme"
           ],
@@ -450561,13 +451105,145 @@
           ]
         },
         "365": {
-          "performance": 0.093,
+          "performance": 0.064,
           "presence": 0,
-          "corroboration": 0.333,
+          "corroboration": 0.444,
           "tournamentEvents": 1,
-          "wins": 1,
+          "wins": 0,
           "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-19",
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.61,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "luster-dragoon-5-60-jolt",
+      "line": "bx",
+      "blade": "luster-dragoon",
+      "ratchet": "5-60",
+      "bit": "jolt",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Luster Dragoon 5-60 Jolt",
+      "type": "attack",
+      "score": 0.61,
+      "scoreBreakdown": {
+        "performance": 0.064,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-12-21",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dallas Beyblade Association – Limited #12",
+          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
+          "weight": 0.95,
+          "date": "2026-12-21"
+        }
+      ],
+      "dateAdded": "2026-12-27",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
+            "eventName": "Dallas Beyblade Association – Limited #12",
+            "date": "2026-12-21",
+            "placement": 3,
+            "players": 15,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-dallas-beyblade-association-limited-12",
+            "date": "2026-12-21",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
+          }
+        ]
+      },
+      "windows": {
+        "30": {
+          "performance": 0.064,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.61,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "90": {
+          "performance": 0.064,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.61,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "180": {
+          "performance": 0.064,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.61,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.064,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-12-21",
           "stadiums": [
             "xtreme"
           ],
@@ -456010,378 +456686,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-03-10",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "croc-bite-5-60-low-point",
-      "line": "bx",
-      "blade": "croc-bite",
-      "ratchet": "5-60",
-      "bit": "low-point",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Croc Crunch 5-60 Low Point",
-      "type": "attack",
-      "score": 0.6,
-      "scoreBreakdown": {
-        "performance": 0.09,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-21",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Dallas Beyblade Association – Limited #12",
-          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
-          "weight": 0.95,
-          "date": "2026-12-21"
-        }
-      ],
-      "dateAdded": "2026-12-27",
-      "dateUpdated": "2026-12-27",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
-            "eventName": "Dallas Beyblade Association – Limited #12",
-            "date": "2026-12-21",
-            "placement": 2,
-            "players": 15,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "dran-sword-v2-3-60-low-rush",
-      "line": "bx",
-      "blade": "dran-sword-v2",
-      "ratchet": "3-60",
-      "bit": "low-rush",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Dran Sword V2 3-60 Low Rush",
-      "type": "attack",
-      "score": 0.6,
-      "scoreBreakdown": {
-        "performance": 0.09,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-21",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Dallas Beyblade Association – Limited #12",
-          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
-          "weight": 0.95,
-          "date": "2026-12-21"
-        }
-      ],
-      "dateAdded": "2026-12-27",
-      "dateUpdated": "2026-12-27",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
-            "eventName": "Dallas Beyblade Association – Limited #12",
-            "date": "2026-12-21",
-            "placement": 2,
-            "players": 15,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "mammoth-tusk-6-60-taper",
-      "line": "bx",
-      "blade": "mammoth-tusk",
-      "ratchet": "6-60",
-      "bit": "taper",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Mammoth Tusk 6-60 Taper",
-      "type": "balance",
-      "score": 0.6,
-      "scoreBreakdown": {
-        "performance": 0.09,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-21",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Dallas Beyblade Association – Limited #12",
-          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
-          "weight": 0.95,
-          "date": "2026-12-21"
-        }
-      ],
-      "dateAdded": "2026-12-27",
-      "dateUpdated": "2026-12-27",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
-            "eventName": "Dallas Beyblade Association – Limited #12",
-            "date": "2026-12-21",
-            "placement": 2,
-            "players": 15,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.6,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.09,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
           "stadiums": [
             "xtreme"
           ],
@@ -496840,106 +497144,6 @@
       }
     },
     {
-      "id": "meteor-dragoon-7-60-jolt",
-      "line": "bx",
-      "blade": "meteor-dragoon",
-      "ratchet": "7-60",
-      "bit": "jolt",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Meteor Dragoon 7-60 Jolt",
-      "type": "attack",
-      "score": 0.54,
-      "scoreBreakdown": {
-        "performance": 0.041,
-        "presence": 0,
-        "corroboration": 0.444,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-08-18",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — “Bi-Weekly BBX Tournament #2 - Beybladin' X Spokane (3-on-3 +1 Sideboard Bey)”",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-08-18"
-        }
-      ],
-      "dateAdded": "2026-09-12",
-      "dateUpdated": "2026-12-27",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-127364",
-            "eventName": "“Bi-Weekly BBX Tournament #2 - Beybladin' X Spokane (3-on-3 +1 Sideboard Bey)”",
-            "date": "2026-08-18",
-            "placement": 2,
-            "players": 28,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ],
-        "usage": [],
-        "mentions": [
-          {
-            "source": "wbo-bi-weekly-bbx-tournament-2-beybladin-x-spokane-3-on-3-1-sideboard-bey",
-            "date": "2026-08-18",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ]
-      },
-      "windows": {
-        "180": {
-          "performance": 0.041,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-08-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.54,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.041,
-          "presence": 0,
-          "corroboration": 0.444,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-08-18",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.54,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "aero-pegasus-3-60-point",
       "line": "bx",
       "blade": "aero-pegasus",
@@ -499135,6 +499339,106 @@
             "xtreme"
           ],
           "score": 0.54,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "meteor-dragoon-7-60-jolt",
+      "line": "bx",
+      "blade": "meteor-dragoon",
+      "ratchet": "7-60",
+      "bit": "jolt",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Meteor Dragoon 7-60 Jolt",
+      "type": "attack",
+      "score": 0.53,
+      "scoreBreakdown": {
+        "performance": 0.041,
+        "presence": 0,
+        "corroboration": 0.444,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-08-18",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — “Bi-Weekly BBX Tournament #2 - Beybladin' X Spokane (3-on-3 +1 Sideboard Bey)”",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-08-18"
+        }
+      ],
+      "dateAdded": "2026-09-12",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-127364",
+            "eventName": "“Bi-Weekly BBX Tournament #2 - Beybladin' X Spokane (3-on-3 +1 Sideboard Bey)”",
+            "date": "2026-08-18",
+            "placement": 2,
+            "players": 28,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-bi-weekly-bbx-tournament-2-beybladin-x-spokane-3-on-3-1-sideboard-bey",
+            "date": "2026-08-18",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ]
+      },
+      "windows": {
+        "180": {
+          "performance": 0.041,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-08-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.53,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.041,
+          "presence": 0,
+          "corroboration": 0.444,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-08-18",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.53,
           "tags": [
             "tournament-proven"
           ]
@@ -520677,254 +520981,6 @@
           "wins": 0,
           "topCutAppearances": 1,
           "lastPlacementDate": "2026-03-04",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.51,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "hells-chain-5-50-low-point",
-      "line": "bx",
-      "blade": "hells-chain",
-      "ratchet": "5-50",
-      "bit": "low-point",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Hells Chain 5-50 Low Point",
-      "type": "balance",
-      "score": 0.51,
-      "scoreBreakdown": {
-        "performance": 0.064,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-21",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Dallas Beyblade Association – Limited #12",
-          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
-          "weight": 0.95,
-          "date": "2026-12-21"
-        }
-      ],
-      "dateAdded": "2026-12-27",
-      "dateUpdated": "2026-12-27",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
-            "eventName": "Dallas Beyblade Association – Limited #12",
-            "date": "2026-12-21",
-            "placement": 3,
-            "players": 15,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.064,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.51,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.064,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.51,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.064,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.51,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.064,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.51,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
-      "id": "luster-dragoon-5-60-jolt",
-      "line": "bx",
-      "blade": "luster-dragoon",
-      "ratchet": "5-60",
-      "bit": "jolt",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Luster Dragoon 5-60 Jolt",
-      "type": "attack",
-      "score": 0.51,
-      "scoreBreakdown": {
-        "performance": 0.064,
-        "presence": 0,
-        "corroboration": 0.333,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-12-21",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Dallas Beyblade Association – Limited #12",
-          "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/",
-          "weight": 0.95,
-          "date": "2026-12-21"
-        }
-      ],
-      "dateAdded": "2026-12-27",
-      "dateUpdated": "2026-12-27",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-site-dallas-beyblade-association-limited-12",
-            "eventName": "Dallas Beyblade Association – Limited #12",
-            "date": "2026-12-21",
-            "placement": 3,
-            "players": 15,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-limited-12/"
-          }
-        ],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {
-        "30": {
-          "performance": 0.064,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.51,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "90": {
-          "performance": 0.064,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.51,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "180": {
-          "performance": 0.064,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.51,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.064,
-          "presence": 0,
-          "corroboration": 0.333,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-12-21",
           "stadiums": [
             "xtreme"
           ],
@@ -544735,7 +544791,7 @@
       "type": "balance",
       "score": 0.48,
       "scoreBreakdown": {
-        "performance": 0.024,
+        "performance": 0.023,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -544788,7 +544844,7 @@
       },
       "windows": {
         "365": {
-          "performance": 0.024,
+          "performance": 0.023,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -774940,5 +774996,5 @@
       "solid": 5.5
     }
   },
-  "windowsRef": "2026-12-27T03:06:14.722Z"
+  "windowsRef": "2026-12-27T03:08:30.891Z"
 }
