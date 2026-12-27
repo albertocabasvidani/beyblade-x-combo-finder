@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-26",
+  "version": "2026-12-27",
   "generator": "scripts/bootstrap-master.ts (base) — arricchito da /scrape-parts-master",
   "blades": [
     {
@@ -2466,7 +2466,8 @@
         "UX-06",
         "CX-05",
         "G2759",
-        "G1685"
+        "G1685",
+        "G3084"
       ],
       "source": {
         "page": "LeonCrest 7-60GN",
@@ -2475,7 +2476,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-27",
       "stats": {
         "atk": 15,
         "def": 70,
@@ -3929,7 +3930,8 @@
       "products": [
         "CX-11",
         "G3028",
-        "G1686"
+        "G1686",
+        "G3084"
       ],
       "source": {
         "page": "SharkGill 5-60FB",
@@ -3937,7 +3939,7 @@
         "revid": 646153
       },
       "status": "verified",
-      "lastVerified": "2026-08-14",
+      "lastVerified": "2026-12-27",
       "stats": {
         "atk": 20,
         "def": 25,
@@ -4269,7 +4271,8 @@
       "firstReleaseSet": "UX-08",
       "products": [
         "UX-08",
-        "G1674"
+        "G1674",
+        "G3084"
       ],
       "source": {
         "page": "SilverWolf 3-80FB",
@@ -4278,7 +4281,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-27",
       "stats": {
         "atk": 15,
         "def": 30,
@@ -5398,7 +5401,8 @@
         "BX-33",
         "UX-18",
         "G1686",
-        "G2762"
+        "G2762",
+        "G3084"
       ],
       "source": {
         "page": "WeissTiger 3-60U",
@@ -5407,7 +5411,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-27",
       "stats": {
         "atk": 45,
         "def": 30,
@@ -6266,7 +6270,8 @@
       "aliases": [],
       "products": [
         "G1682",
-        "CX-00"
+        "CX-00",
+        "G3084"
       ],
       "firstReleaseSet": "G1682",
       "source": {
@@ -6275,7 +6280,7 @@
         "revid": 645020,
         "lastVerified": "2026-07-28"
       },
-      "lastVerified": "2026-06-29",
+      "lastVerified": "2026-12-27",
       "status": "verified",
       "image": {
         "file": "hornet.png",
@@ -6385,7 +6390,8 @@
       ],
       "products": [
         "G1683",
-        "CX-00"
+        "CX-00",
+        "G3084"
       ],
       "firstReleaseSet": "G1683",
       "source": {
@@ -6394,7 +6400,7 @@
         "revid": 645025,
         "lastVerified": "2026-07-28"
       },
-      "lastVerified": "2026-08-14",
+      "lastVerified": "2026-12-27",
       "status": "verified",
       "image": {
         "file": "kraken.png",
@@ -7622,7 +7628,8 @@
       "aliases": [],
       "products": [
         "G1682",
-        "CX-00"
+        "CX-00",
+        "G3084"
       ],
       "firstReleaseSet": "G1682",
       "source": {
@@ -7631,7 +7638,7 @@
         "revid": 645020,
         "lastVerified": "2026-07-28"
       },
-      "lastVerified": "2026-06-29",
+      "lastVerified": "2026-12-27",
       "status": "verified",
       "type": "balance",
       "stats": {
@@ -8058,7 +8065,8 @@
       ],
       "products": [
         "G1683",
-        "CX-00"
+        "CX-00",
+        "G3084"
       ],
       "firstReleaseSet": "G1683",
       "source": {
@@ -8067,7 +8075,7 @@
         "revid": 645025,
         "lastVerified": "2026-07-28"
       },
-      "lastVerified": "2026-08-14",
+      "lastVerified": "2026-12-27",
       "status": "verified",
       "type": "stamina",
       "stats": {
@@ -8667,12 +8675,13 @@
         "revid": 643067
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-27",
       "products": [
         "CX-02",
         "G1682",
         "G1679",
-        "CX-00"
+        "CX-00",
+        "G3084"
       ],
       "firstReleaseSet": "WizardArc R4-55LO",
       "type": "stamina",
@@ -8711,13 +8720,14 @@
         "revid": 644390
       },
       "status": "verified",
-      "lastVerified": "2026-08-14",
+      "lastVerified": "2026-12-27",
       "products": [
         "CX-01",
         "CX-00",
         "G1683",
         "G2750",
-        "G1677"
+        "G1677",
+        "G3084"
       ],
       "firstReleaseSet": "DranBrave S6-60V",
       "type": "attack",
@@ -9773,7 +9783,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-27",
       "products": [
         "BX-01",
         "G1692",
@@ -9900,7 +9910,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-11-05",
+      "lastVerified": "2026-12-27",
       "products": [
         "BX-04",
         "G1694",
@@ -9924,7 +9934,8 @@
         "BX-16",
         "G0282",
         "BX-14",
-        "G1543"
+        "G1543",
+        "G3084"
       ],
       "firstReleaseSet": "BX-04",
       "stats": {
@@ -9970,7 +9981,7 @@
         "revid": 639479
       },
       "status": "verified",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-27",
       "products": [
         "G3061",
         "BX-48",
@@ -9990,7 +10001,8 @@
         "G3064",
         "G0842",
         "BX-55",
-        "G4678"
+        "G4678",
+        "G3084"
       ],
       "firstReleaseSet": "G3061",
       "stats": {
@@ -10216,7 +10228,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-12-18",
+      "lastVerified": "2026-12-27",
       "products": [
         "BX-31",
         "G1690",
@@ -10228,7 +10240,8 @@
         "G1678",
         "G1670",
         "G1542",
-        "G1686"
+        "G1686",
+        "G3084"
       ],
       "firstReleaseSet": "BX-31",
       "image": {
@@ -10741,7 +10754,7 @@
         "revid": 639476
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-27",
       "products": [
         "G3061",
         "BX-00",
@@ -10750,7 +10763,8 @@
         "CX-05",
         "G1682",
         "CX-00",
-        "G1685"
+        "G1685",
+        "G3084"
       ],
       "firstReleaseSet": "G3061",
       "image": {
@@ -11770,14 +11784,15 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-27",
       "products": [
         "UX-08",
         "CX-11",
         "G3497",
         "G3028",
         "BX-50",
-        "G1674"
+        "G1674",
+        "G3084"
       ],
       "firstReleaseSet": "UX-08",
       "shortName": "FB",
@@ -11994,7 +12009,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-11-03",
+      "lastVerified": "2026-12-27",
       "products": [
         "BX-27",
         "G1691",
@@ -12004,7 +12019,8 @@
         "G4565",
         "G1530",
         "G3392",
-        "G1685"
+        "G1685",
+        "G3084"
       ],
       "firstReleaseSet": "BX-27",
       "shortName": "GN",
@@ -13217,7 +13233,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-27",
       "products": [
         "BX-16",
         "G1692",
@@ -13230,7 +13246,8 @@
         "G2732",
         "G0197",
         "G1686",
-        "G2755"
+        "G2755",
+        "G3084"
       ],
       "firstReleaseSet": "BX-16",
       "shortName": "O",
@@ -13540,7 +13557,7 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-27",
       "products": [
         "BX-02",
         "BX-00",
@@ -13869,14 +13886,15 @@
         "lastVerified": "2026-07-28"
       },
       "status": "verified",
-      "lastVerified": "2026-09-15",
+      "lastVerified": "2026-12-27",
       "products": [
         "BX-33",
         "CX-06",
         "G1898",
         "BX-00",
         "G2748",
-        "G1686"
+        "G1686",
+        "G3084"
       ],
       "firstReleaseSet": "BX-33",
       "shortName": "U",
