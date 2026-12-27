@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T03:06:21.655Z",
+  "lastUpdated": "2026-12-27T03:06:23.896Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -6650,6 +6650,52 @@
       "archivedDate": "2026-12-25"
     },
     {
+      "id": "emperor-might-dual-5-60-point",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "5-60",
+      "bit": "point",
+      "lockChip": "emperor",
+      "mainBlade": "might",
+      "assistBlade": "dual",
+      "overBlade": null,
+      "displayName": "Emperor Might D 5-60 Point",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=vm1NfrRkcbo",
+          "weight": 0.6,
+          "date": "2025-12-26"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-28",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-27"
+    },
+    {
       "id": "emperor-might-heavy-0-60-low-rush",
       "line": "cx",
       "blade": null,
@@ -6736,6 +6782,58 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-24"
+    },
+    {
+      "id": "emperor-might-heavy-4-50-low-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "4-50",
+      "bit": "low-rush",
+      "lockChip": "emperor",
+      "mainBlade": "might",
+      "assistBlade": "heavy",
+      "displayName": "Emperor Might Heavy 4-50 Low Rush",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx",
+        "creator-pick"
+      ],
+      "notes": "HobbyTalk Haru Ren favorite. Low-profile 4-50 ratchet for aggressive CX attack build.",
+      "sources": [
+        {
+          "name": "HobbyTalk Haru Ren",
+          "url": "https://www.youtube.com/@HobbyTalkHaruRen",
+          "weight": 0.8,
+          "date": "2025-12-26"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=vm1NfrRkcbo",
+          "weight": 0.6,
+          "date": "2025-12-26"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-03-04",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-27"
     },
     {
       "id": "emperor-might-heavy-5-60-taper",
@@ -6956,6 +7054,98 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-21"
+    },
+    {
+      "id": "emperor-might-jaggy-1-70-low-flat",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-70",
+      "bit": "low-flat",
+      "lockChip": "emperor",
+      "mainBlade": "might",
+      "assistBlade": "jaggy",
+      "overBlade": null,
+      "displayName": "Emperor Might J 1-70 Low Flat",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=vm1NfrRkcbo",
+          "weight": 0.6,
+          "date": "2025-12-26"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-28",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-27"
+    },
+    {
+      "id": "emperor-might-slash-3-60-under-flat",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "under-flat",
+      "lockChip": "emperor",
+      "mainBlade": "might",
+      "assistBlade": "slash",
+      "overBlade": null,
+      "displayName": "Emperor Might S 3-60 Under Flat",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only",
+        "cx"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=vm1NfrRkcbo",
+          "weight": 0.6,
+          "date": "2025-12-26"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-28",
+      "dateUpdated": "2026-12-27",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-27"
     },
     {
       "id": "emperor-might-wheel-0-60-hexa",
