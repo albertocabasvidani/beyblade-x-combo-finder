@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-21",
+  "lastRun": "2026-12-28",
   "lastProposal": {
-    "messageId": "1a2983a6b1c1cde2",
-    "threadId": "1a2983a6b1c1cde2",
-    "date": "2026-12-21",
-    "subject": "Beyblade - 1 nuova fonte candidata (settimana 21/12)",
-    "note": "Nessun feedback nuovo (la risposta del 02/11 su beywatch.gg era già applicata). Nuovo: 1 propose (website-bladers-arena-ph). 4 nuovi knownNegatives. Discovery YouTube: 85 canali, 81 già noti o scartati.",
+    "messageId": "1a2baa640f090e42",
+    "threadId": "1a2baa640f090e42",
+    "date": "2026-12-28",
+    "subject": "Beyblade — 1 nuova fonte candidata (settimana 28/12)",
+    "note": "Nessun feedback nuovo (controllati anche i thread del 21/12 e del 12/10). Nuovo: 1 propose (website-itabashi-beyblade-kai). 13 nuovi knownNegatives. Discovery YouTube: 88 canali, 80 già noti o scartati.",
     "relatedProposals": [
       "19f7ea6fd17b3060",
       "19fc67292184b2f3",
@@ -17,7 +17,8 @@
       "1a09db1dfe015968",
       "1a0c1c10cc8df4a8",
       "1a0e5d0903b67935",
-      "1a12dde57b56ee0d"
+      "1a12dde57b56ee0d",
+      "1a2983a6b1c1cde2"
     ]
   },
   "candidates": [
@@ -1519,7 +1520,7 @@
       "status": "proposed",
       "verifiedOn": "2026-09-28",
       "dateFound": "2026-09-28",
-      "lastSeen": "2026-09-28"
+      "lastSeen": "2026-12-28"
     },
     {
       "candidateId": "social-bbx-tournament-winning-combination-fb",
@@ -1599,7 +1600,7 @@
       "status": "accepted",
       "verifiedOn": "2026-10-12",
       "dateFound": "2026-10-12",
-      "lastSeen": "2026-10-12",
+      "lastSeen": "2026-12-28",
       "decidedOn": "2026-11-09",
       "feedback": "aggiungi beywatch.gg (email del 02/11/2026)"
     },
@@ -1631,6 +1632,37 @@
       "verifiedOn": "2026-12-21",
       "dateFound": "2026-12-21",
       "lastSeen": "2026-12-21"
+    },
+    {
+      "candidateId": "website-itabashi-beyblade-kai",
+      "name": "板橋ベイブレード会 (Itabashi Beyblade-kai)",
+      "type": "website",
+      "platform": "website",
+      "provides": "combos",
+      "lang": "ja",
+      "region": "JP",
+      "url": "https://itabashibayblade.pages.dev/#history",
+      "urls": [
+        "https://itabashibayblade.pages.dev/#history"
+      ],
+      "signals": {
+        "events": 22,
+        "eventsWithDecks": 16,
+        "firstEvent": "2025-10-18",
+        "lastEvent": "2026-12-05",
+        "publishesResults": true,
+        "loginRequired": false,
+        "youtube": "https://www.youtube.com/@yamizaki",
+        "data": "La pagina carica i dati da fogli Google pubblici (storico eventi in CSV, deck da un foglio a parte): si apre senza login, ma serve un browser che esegua JavaScript o la lettura diretta dei fogli"
+      },
+      "rationale": "Sito ufficiale di un club di Tokyo guidato da un ambasciatore riconosciuto da Takara Tomy. Per ogni torneo pubblica data, stadio, formato, partecipanti e podio 1-4 con i tre bey completi di ciascuno. 16 eventi su 22 hanno i deck. Esempio: 05/12/2026, 31 partecipanti, 1° トイ con Shark Scale 7-60R, Glory Valkyrie FF, Aero Pegasus 1-60LR.",
+      "dedupCheck": "Fonte più vicina: BEYWATCH.GG, che con il tag itabashi riporta il solo deck vincitore di alcuni di questi tornei: se si attiva questa fonte, quel tag va escluso da BEYWATCH. Qui ci sono anche i posti 2-4 e il dato è di prima mano. Nessuna traccia di questi tornei nelle evidenze WBO e MetaBeys. okuyama3093 copre i tornei ufficiali, non questo club. Tornei piccoli (16-31 partecipanti).",
+      "proposedWeight": 0.7,
+      "recommendation": "propose",
+      "status": "proposed",
+      "verifiedOn": "2026-12-28",
+      "dateFound": "2026-12-28",
+      "lastSeen": "2026-12-28"
     }
   ],
   "knownNegatives": [
@@ -1928,6 +1960,19 @@
     "https://www.youtube.com/@bladersarenaph (PH: canale di tutorial dell app Bladers Arena, nessun risultato; la piattaforma è candidata come website-bladers-arena-ph)",
     "https://www.youtube.com/@tevo_channel (IT: video casual su trottole, nessun risultato di torneo)",
     "https://www.youtube.com/@universe_coffee (JA: battaglie di un giocatore, fermo da settembre 2024)",
-    "https://www.youtube.com/@schoolfoodking (KO: canale comico, non Beyblade)"
+    "https://www.youtube.com/@schoolfoodking (KO: canale comico, non Beyblade)",
+    "https://www.youtube.com/@yamizaki (JA: canale del club di Itabashi, video dei tornei senza deck nella descrizione; i deck stanno sul sito, candidato come website-itabashi-beyblade-kai)",
+    "https://www.youtube.com/@beefyhow (EN/CA: test di combo, tecnica di lancio e consigli, nessun risultato di torneo)",
+    "https://www.youtube.com/@みーしー島根ベイブレードx会 (JA: prove di combo, un solo video di finale senza deck nella descrizione)",
+    "https://www.youtube.com/@wingsaudioost (JA: colonne sonore)",
+    "https://www.youtube.com/@말량홍챠 (KO: canale Roblox, non Beyblade)",
+    "https://www.youtube.com/@jameschu9527 (HK: vlog e sfide per strada, nessun flusso di risultati)",
+    "https://www.youtube.com/@握手-j7n (TW: 16 iscritti, fermo da settembre 2026)",
+    "https://www.youtube.com/@wilsonleefun (TW: consigli di gioco, nessun risultato di torneo)",
+    "https://bbxmeta.com (PH: tornei di Davao City, solo 6 eventi e fermo a marzo 2026)",
+    "https://note.com/beybattler (JA: guide ai pezzi e ai set, un solo articolo di risultati sul GP 2026 Tokyo)",
+    "https://anastasiatetris.com (JA: classifica singola ricavata da BEYWATCH)",
+    "https://beybladexhk.com (HK: articoli generici con prodotti che non risultano esistere, per esempio «Titan Giga X-01»; nessuna combo affidabile)",
+    "https://www.4gamers.com.tw (TW: cronaca di singoli eventi, non ricorrente)"
   ]
 }
