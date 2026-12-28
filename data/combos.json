@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T03:05:00.031Z",
+  "lastUpdated": "2026-12-28T03:08:11.353Z",
   "combos": [
     {
       "id": "wizard-rod-1-60-hexa",
@@ -49134,7 +49134,7 @@
             "xtreme"
           ],
           "usageTrend": "stable",
-          "score": 8.27,
+          "score": 8.26,
           "tags": [
             "tournament-proven",
             "top-tier"
@@ -144667,7 +144667,7 @@
       "overBlade": null,
       "displayName": "Suppress Superion 7-60 Hexa",
       "type": "balance",
-      "score": 4.69,
+      "score": 4.68,
       "scoreBreakdown": {
         "performance": 0.763,
         "presence": 0,
@@ -145084,7 +145084,7 @@
           "stadiums": [
             "xtreme"
           ],
-          "score": 4.69,
+          "score": 4.68,
           "tags": [
             "tournament-proven"
           ]
@@ -145100,7 +145100,7 @@
           "stadiums": [
             "xtreme"
           ],
-          "score": 4.69,
+          "score": 4.68,
           "tags": [
             "tournament-proven"
           ]
@@ -149772,7 +149772,7 @@
       "score": 4.6,
       "scoreBreakdown": {
         "performance": 0.485,
-        "presence": 0.352,
+        "presence": 0.351,
         "corroboration": 0.737,
         "tournamentEvents": 39,
         "wins": 13,
@@ -150637,7 +150637,7 @@
       "windows": {
         "30": {
           "performance": 0,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.333,
           "tournamentEvents": 0,
           "wins": 0,
@@ -150649,7 +150649,7 @@
         },
         "90": {
           "performance": 0.276,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.615,
           "tournamentEvents": 5,
           "wins": 3,
@@ -150667,7 +150667,7 @@
         },
         "180": {
           "performance": 0.388,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.615,
           "tournamentEvents": 10,
           "wins": 5,
@@ -150685,7 +150685,7 @@
         },
         "365": {
           "performance": 0.485,
-          "presence": 0.352,
+          "presence": 0.351,
           "corroboration": 0.737,
           "tournamentEvents": 39,
           "wins": 13,
@@ -359098,7 +359098,7 @@
       "type": "attack",
       "score": 0.82,
       "scoreBreakdown": {
-        "performance": 0.129,
+        "performance": 0.128,
         "presence": 0,
         "corroboration": 0.444,
         "tournamentEvents": 1,
@@ -359154,7 +359154,7 @@
       },
       "windows": {
         "90": {
-          "performance": 0.129,
+          "performance": 0.128,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -359170,7 +359170,7 @@
           ]
         },
         "180": {
-          "performance": 0.129,
+          "performance": 0.128,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -359186,7 +359186,7 @@
           ]
         },
         "365": {
-          "performance": 0.129,
+          "performance": 0.128,
           "presence": 0,
           "corroboration": 0.444,
           "tournamentEvents": 1,
@@ -397324,121 +397324,6 @@
       }
     },
     {
-      "id": "cobalt-drake-5-60-elevate",
-      "line": "bx",
-      "blade": "cobalt-drake",
-      "ratchet": "5-60",
-      "bit": "elevate",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Cobalt Drake 5-60 Elevate",
-      "type": "attack",
-      "score": 0.71,
-      "scoreBreakdown": {
-        "performance": 0.065,
-        "presence": 0,
-        "corroboration": 0.545,
-        "tournamentEvents": 1,
-        "wins": 0,
-        "topCutAppearances": 1,
-        "lastPlacementDate": "2026-09-20",
-        "stadiums": [
-          "xtreme"
-        ]
-      },
-      "tags": [
-        "tournament-proven"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Hyper Storm",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2026-09-20"
-        },
-        {
-          "name": "YouTube",
-          "url": "https://youtube.com/watch?v=1dhWK4rxelA",
-          "weight": 0.6,
-          "date": "2026-07-02"
-        }
-      ],
-      "dateAdded": "2026-09-27",
-      "dateUpdated": "2026-12-28",
-      "evidence": {
-        "placements": [
-          {
-            "source": "wbo-winning-combos",
-            "tier": "structured",
-            "eventId": "wbo-thread-128444",
-            "eventName": "Hyper Storm",
-            "date": "2026-09-20",
-            "placement": 2,
-            "players": 41,
-            "stadium": "xtreme",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          }
-        ],
-        "usage": [],
-        "mentions": [
-          {
-            "source": "wbo-hyper-storm",
-            "date": "2026-09-20",
-            "kind": "recommendation",
-            "lang": "en",
-            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-          },
-          {
-            "tier": "narrative",
-            "source": "youtube",
-            "sourceId": "youtube-beyblade-galaxy-br",
-            "url": "https://youtube.com/watch?v=1dhWK4rxelA",
-            "lang": "pt",
-            "date": "2026-07-02",
-            "kind": "tournament-report"
-          }
-        ]
-      },
-      "windows": {
-        "180": {
-          "performance": 0.065,
-          "presence": 0,
-          "corroboration": 0.545,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-09-20",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.71,
-          "tags": [
-            "tournament-proven"
-          ]
-        },
-        "365": {
-          "performance": 0.065,
-          "presence": 0,
-          "corroboration": 0.545,
-          "tournamentEvents": 1,
-          "wins": 0,
-          "topCutAppearances": 1,
-          "lastPlacementDate": "2026-09-20",
-          "stadiums": [
-            "xtreme"
-          ],
-          "score": 0.71,
-          "tags": [
-            "tournament-proven"
-          ]
-        }
-      }
-    },
-    {
       "id": "bullet-griffon-gear-point",
       "line": "ux",
       "blade": "bullet-griffon",
@@ -398792,6 +398677,121 @@
             "xtreme"
           ],
           "score": 0.71,
+          "tags": [
+            "tournament-proven"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cobalt-drake-5-60-elevate",
+      "line": "bx",
+      "blade": "cobalt-drake",
+      "ratchet": "5-60",
+      "bit": "elevate",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Cobalt Drake 5-60 Elevate",
+      "type": "attack",
+      "score": 0.7,
+      "scoreBreakdown": {
+        "performance": 0.065,
+        "presence": 0,
+        "corroboration": 0.545,
+        "tournamentEvents": 1,
+        "wins": 0,
+        "topCutAppearances": 1,
+        "lastPlacementDate": "2026-09-20",
+        "stadiums": [
+          "xtreme"
+        ]
+      },
+      "tags": [
+        "tournament-proven"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Hyper Storm",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-09-20"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=1dhWK4rxelA",
+          "weight": 0.6,
+          "date": "2026-07-02"
+        }
+      ],
+      "dateAdded": "2026-09-27",
+      "dateUpdated": "2026-12-28",
+      "evidence": {
+        "placements": [
+          {
+            "source": "wbo-winning-combos",
+            "tier": "structured",
+            "eventId": "wbo-thread-128444",
+            "eventName": "Hyper Storm",
+            "date": "2026-09-20",
+            "placement": 2,
+            "players": 41,
+            "stadium": "xtreme",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          }
+        ],
+        "usage": [],
+        "mentions": [
+          {
+            "source": "wbo-hyper-storm",
+            "date": "2026-09-20",
+            "kind": "recommendation",
+            "lang": "en",
+            "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+          },
+          {
+            "tier": "narrative",
+            "source": "youtube",
+            "sourceId": "youtube-beyblade-galaxy-br",
+            "url": "https://youtube.com/watch?v=1dhWK4rxelA",
+            "lang": "pt",
+            "date": "2026-07-02",
+            "kind": "tournament-report"
+          }
+        ]
+      },
+      "windows": {
+        "180": {
+          "performance": 0.065,
+          "presence": 0,
+          "corroboration": 0.545,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-09-20",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
+          "tags": [
+            "tournament-proven"
+          ]
+        },
+        "365": {
+          "performance": 0.065,
+          "presence": 0,
+          "corroboration": 0.545,
+          "tournamentEvents": 1,
+          "wins": 0,
+          "topCutAppearances": 1,
+          "lastPlacementDate": "2026-09-20",
+          "stadiums": [
+            "xtreme"
+          ],
+          "score": 0.7,
           "tags": [
             "tournament-proven"
           ]
@@ -774570,5 +774570,5 @@
       "solid": 5.5
     }
   },
-  "windowsRef": "2026-12-28T03:04:56.486Z"
+  "windowsRef": "2026-12-28T03:08:10.549Z"
 }
