@@ -1,0 +1,22 @@
+---
+/**
+ * La combo in testa ai dati per una parte, scritta nel testo alla build: link alla sua pagina
+ * /combos/<id>/ se pubblicata, altrimenti solo il nome. `without` esclude un bit.
+ * Nei .mdx delle pagine parte: <TopCombo part="shark-scale" />
+ */
+import { getCollection } from 'astro:content';
+import { comboById } from '../../lib/build-data';
+import { rankedCombos, type TopComboCategory } from '../../lib/top-combo';
+
+interface Props { part: string; category?: TopComboCategory; without?: string }
+const { part, category = 'blade', without } = Astro.props;
+
+const top = rankedCombos([...comboById.values()], category, part, without)[0];
+if (!top) throw new Error(`<TopCombo>: nessuna combo per ${category} «${part}»`);
+const pages = await getCollection('combos', (e) => !e.data.draft);
+const hasPage = pages.some((p) => p.data.comboId === top.id);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+{hasPage
+  ? <a data-testid="top-combo" href={`${base}/combos/${top.id}/`}><strong>{top.displayName}</strong></a>
+  : <strong data-testid="top-combo">{top.displayName}</strong>}

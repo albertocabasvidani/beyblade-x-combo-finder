@@ -7,7 +7,8 @@
  * SOLO lato build (importa `astro:content` e build-data): da .astro, mai da un componente `client:*`.
  */
 import { getCollection } from 'astro:content';
-import { partMasterById, partRank365 } from './build-data';
+import { partMasterById, partRank365, comboById } from './build-data';
+import { fillTopCombo } from './top-combo';
 
 export interface PartGuide {
   id: string;
@@ -79,7 +80,7 @@ export async function getPartGuides(): Promise<PartGuide[]> {
       id: partId,
       category,
       title,
-      description,
+      description: fillTopCombo(description, [...comboById.values()], category, partId),
       name,
       hasbroName: hasbroNameOf(master, name),
       line: master?.line ? String(master.line).toUpperCase() : undefined,

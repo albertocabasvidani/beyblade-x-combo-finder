@@ -1,0 +1,29 @@
+---
+/**
+ * Tabella delle prime combo di una parte che NON usano un bit, ricalcolata a ogni build.
+ * Nei .mdx delle pagine parte: <CombosWithout part="cobalt-dragoon" bit="elevate" />
+ */
+import { getCollection } from 'astro:content';
+import { comboById } from '../../lib/build-data';
+import { rankedCombos, type TopComboCategory } from '../../lib/top-combo';
+
+interface Props { part: string; bit: string; category?: TopComboCategory; limit?: number }
+const { part, bit, category = 'blade', limit = 5 } = Astro.props;
+
+const rows = rankedCombos([...comboById.values()], category, part, bit).slice(0, limit);
+const pages = new Set((await getCollection('combos', (e) => !e.data.draft)).map((p) => p.data.comboId));
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<table data-testid="combos-without">
+  <thead><tr><th>Combo</th><th>Score</th><th>Events</th><th>Wins</th></tr></thead>
+  <tbody>
+    {rows.map((c) => (
+      <tr>
+        <td>{pages.has(c.id) ? <a href={`${base}/combos/${c.id}/`}>{c.displayName}</a> : c.displayName}</td>
+        <td>{c.score.toFixed(2)}</td>
+        <td>{c.scoreBreakdown.tournamentEvents}</td>
+        <td>{c.scoreBreakdown.wins}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>

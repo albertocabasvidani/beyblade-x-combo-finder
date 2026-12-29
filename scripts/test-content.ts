@@ -8,6 +8,7 @@
  */
 import { readFileSync, readdirSync } from 'fs';
 import { join, extname } from 'path';
+import { fillTopCombo } from '../src/lib/top-combo';
 
 let failed = 0;
 function check(name: string, cond: boolean, extra = '') {
@@ -147,7 +148,9 @@ const titles = new Map<string, string[]>();
 const descriptions = new Map<string, string[]>();
 for (const e of all) {
   const t = e.frontmatter.title ?? '';
-  const d = e.frontmatter.description ?? '';
+  const { partId, category } = e.frontmatter;
+  // La lunghezza si misura sul testo pubblicato, col nome della combo al posto di {topCombo}.
+  const d = fillTopCombo(e.frontmatter.description ?? '', combosData.combos, category, partId);
   check(`${e.collection}/${e.file}: title presente (20-70 char)`, t.length >= 20 && t.length <= 70, `(${t.length})`);
   check(`${e.collection}/${e.file}: description 80-160 char`, d.length >= 80 && d.length <= 160, `(${d.length})`);
   titles.set(t, [...(titles.get(t) ?? []), e.file]);
