@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T03:05:00.312Z",
+  "lastUpdated": "2026-12-29T03:05:00.043Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -5680,6 +5680,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-11-15"
+    },
+    {
+      "id": "emperor-blast-jaggy-7-60-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "rush",
+      "lockChip": "emperor",
+      "mainBlade": "blast",
+      "assistBlade": "jaggy",
+      "overBlade": null,
+      "displayName": "Emperor Blast J 7-60 Rush",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 28, 2025  10:58 PM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-28"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-29",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-29"
     },
     {
       "id": "emperor-blast-slash-1-60-low-rush",
@@ -16008,6 +16052,96 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-01"
+    },
+    {
+      "id": "meteor-dragoon-7-55-elevate",
+      "line": "bx",
+      "blade": "meteor-dragoon",
+      "ratchet": "7-55",
+      "bit": "elevate",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Meteor Dragoon 7-55 Elevate",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=W7G_wLVtONQ",
+          "weight": 0.6,
+          "date": "2025-12-28"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-28",
+      "dateUpdated": "2026-12-29",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-29"
+    },
+    {
+      "id": "meteor-dragoon-9-60-low-flat",
+      "line": "bx",
+      "blade": "meteor-dragoon",
+      "ratchet": "9-60",
+      "bit": "low-flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Meteor Dragoon 9-60 Low Flat",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "Combo mostrata o raccomandata in un video YouTube.",
+      "sources": [
+        {
+          "name": "YouTube",
+          "url": "https://youtube.com/watch?v=W7G_wLVtONQ",
+          "weight": 0.6,
+          "date": "2025-12-28"
+        }
+      ],
+      "amazon": {},
+      "dateAdded": "2026-11-28",
+      "dateUpdated": "2026-12-29",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-29"
     },
     {
       "id": "normal-antler-round-9-70-low-orb",
@@ -29631,56 +29765,6 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-19"
-    },
-    {
-      "id": "shark-scale-4-50-free-ball",
-      "line": "bx",
-      "blade": "shark-scale",
-      "ratchet": "4-50",
-      "bit": "free-ball",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Shark Scale 4-50 Free Ball",
-      "type": "attack",
-      "score": 0,
-      "scoreBreakdown": {
-        "performance": 0,
-        "presence": 0,
-        "corroboration": 0,
-        "tournamentEvents": 0,
-        "wins": 0,
-        "topCutAppearances": 0
-      },
-      "tags": [
-        "theory-only"
-      ],
-      "notes": "",
-      "sources": [
-        {
-          "name": "WBO — Aug. 28, 2025  6:56 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-08-22"
-        },
-        {
-          "name": "WBO — Nov. 23, 2025  8:04 PM",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
-          "weight": 0.95,
-          "date": "2025-11-21"
-        }
-      ],
-      "dateAdded": "2026-06-17",
-      "dateUpdated": "2026-11-24",
-      "evidence": {
-        "placements": [],
-        "usage": [],
-        "mentions": []
-      },
-      "windows": {},
-      "archivedReason": "no-fresh-evidence (cutoff 365d)",
-      "archivedDate": "2026-11-24"
     },
     {
       "id": "shark-scale-4-50-trans-point",

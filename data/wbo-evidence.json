@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "source": "wbo-winning-combos",
   "combos": {
     "aero-pegasus-0-60-rush": {
@@ -4688,6 +4688,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exlipse-arena-v-christmas-tournament/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
         }
       ],
       "usage": []
@@ -6254,6 +6266,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-psa-christmas-eve-ranked",
           "eventName": "PSA Christmas Eve! (RANKED)",
           "date": "2026-12-24",
@@ -7217,17 +7241,6 @@
       "displayName": "Aero Pegasus 1-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-pid-1907463",
-          "eventName": "RC games tournament",
-          "date": "2025-12-28",
-          "placement": 1,
-          "players": 40,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -10138,6 +10151,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
         }
       ],
       "usage": []
@@ -11381,6 +11406,46 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/present-predicament/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
+        }
+      ],
+      "usage": []
+    },
+    "aero-pegasus-1-70-metal-taper": {
+      "id": "aero-pegasus-1-70-metal-taper",
+      "line": "bx",
+      "blade": "aero-pegasus",
+      "ratchet": "1-70",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Aero Pegasus 1-70 Metal Taper",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
         }
       ],
       "usage": []
@@ -13324,16 +13389,6 @@
       "displayName": "Aero Pegasus 3-60 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -15681,6 +15736,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dave-and-busters-weekly-32/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
         }
       ],
       "usage": []
@@ -16985,6 +17052,42 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-197/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 2,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
         }
       ],
       "usage": []
@@ -20770,6 +20873,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-semmes-12-20-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
         }
       ],
       "usage": []
@@ -21388,6 +21503,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/four-horsemen-holiday-edition/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
         }
       ],
       "usage": []
@@ -21587,6 +21714,18 @@
           "stadium": "infinity",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-x-wacky-wednesdays-901-games-15/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
         }
       ],
       "usage": []
@@ -22971,18 +23110,6 @@
       "displayName": "Clock Mirage 4-55 Low Orb",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -27425,6 +27552,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/top-cut-toy-drive/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
         }
       ],
       "usage": []
@@ -27481,16 +27620,6 @@
       "displayName": "Cobalt Dragoon 5-60 Elevate",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -32096,6 +32225,42 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-x-wacky-wednesdays-901-games-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
         }
       ],
       "usage": []
@@ -32768,6 +32933,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dallas-beyblade-association-classic-14/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
         }
       ],
       "usage": []
@@ -37713,6 +37890,17 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 3,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-mogs-x-roulette-7",
           "eventName": "Mog’s X roulette 7",
           "date": "2026-12-18",
@@ -37845,6 +38033,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 1,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-vortex-locals-9",
           "eventName": "Vortex Locals #9",
           "date": "2026-12-20",
@@ -37853,6 +38053,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/vortex-locals-9/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
         },
         {
           "source": "wbo-winning-combos",
@@ -37869,6 +38081,42 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-psa-christmas-eve-ranked",
           "eventName": "PSA Christmas Eve! (RANKED)",
           "date": "2026-12-24",
@@ -37877,6 +38125,66 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/psa-christmas-eve-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
         }
       ],
       "usage": []
@@ -39398,6 +39706,34 @@
       ],
       "usage": []
     },
+    "crimson-garuda-3-70-taper": {
+      "id": "crimson-garuda-3-70-taper",
+      "line": "bx",
+      "blade": "crimson-garuda",
+      "ratchet": "3-70",
+      "bit": "taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Crimson Garuda 3-70 Taper",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
+        }
+      ],
+      "usage": []
+    },
     "crimson-garuda-4-55-kick": {
       "id": "crimson-garuda-4-55-kick",
       "line": "bx",
@@ -39654,6 +39990,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
         }
       ],
       "usage": []
@@ -40521,6 +40869,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-103l-wbo-standard-format/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
         }
       ],
       "usage": []
@@ -40983,6 +41343,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "dragoon-storm-1-50-rubber-accel": {
+      "id": "dragoon-storm-1-50-rubber-accel",
+      "line": "bx",
+      "blade": "dragoon-storm",
+      "ratchet": "1-50",
+      "bit": "rubber-accel",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Dragoon Storm 1-50 Rubber Accel",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
         }
       ],
       "usage": []
@@ -41528,16 +41916,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-124456",
           "eventName": "Nook Arena 27",
           "date": "2026-03-28",
@@ -41779,6 +42157,18 @@
           "stadium": "infinity",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
         }
       ],
       "usage": []
@@ -42255,6 +42645,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
         }
       ],
       "usage": []
@@ -43240,6 +43642,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/teardown-x-limited-23-11-26/"
+        }
+      ],
+      "usage": []
+    },
+    "dran-dagger-9-60-level": {
+      "id": "dran-dagger-9-60-level",
+      "line": "bx",
+      "blade": "dran-dagger",
+      "ratchet": "9-60",
+      "bit": "level",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Dran Dagger 9-60 Level",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
         }
       ],
       "usage": []
@@ -44408,6 +44838,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-unranked-x-1-reaper-blader-special/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 1,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
         }
       ],
       "usage": []
@@ -44999,6 +45441,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-7/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
         }
       ],
       "usage": []
@@ -46738,6 +47192,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
         }
       ],
       "usage": []
@@ -46834,6 +47300,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-8/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
         }
       ],
       "usage": []
@@ -47947,6 +48425,34 @@
       ],
       "usage": []
     },
+    "dran-sword-3-60-hexa": {
+      "id": "dran-sword-3-60-hexa",
+      "line": "bx",
+      "blade": "dran-sword",
+      "ratchet": "3-60",
+      "bit": "hexa",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Dran Sword 3-60 Hexa",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
+        }
+      ],
+      "usage": []
+    },
     "dran-sword-3-60-jolt": {
       "id": "dran-sword-3-60-jolt",
       "line": "bx",
@@ -48468,6 +48974,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "dran-sword-9-60-flat": {
+      "id": "dran-sword-9-60-flat",
+      "line": "bx",
+      "blade": "dran-sword",
+      "ratchet": "9-60",
+      "bit": "flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Dran Sword 9-60 Flat",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
         }
       ],
       "usage": []
@@ -49082,6 +49616,34 @@
       ],
       "usage": []
     },
+    "emperor-blast-free-0-60-kick": {
+      "id": "emperor-blast-free-0-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "0-60",
+      "bit": "kick",
+      "lockChip": "emperor",
+      "mainBlade": "blast",
+      "assistBlade": "free",
+      "overBlade": null,
+      "displayName": "Emperor Blast F 0-60 Kick",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
+        }
+      ],
+      "usage": []
+    },
     "emperor-blast-free-7-60-hexa": {
       "id": "emperor-blast-free-7-60-hexa",
       "line": "cx",
@@ -49231,17 +49793,6 @@
       "displayName": "Emperor Blast F 9-60 Level",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-pid-1907463",
-          "eventName": "RC games tournament",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 40,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -51914,6 +52465,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
         }
       ],
       "usage": []
@@ -52746,16 +53309,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-123055",
           "eventName": "No Limit Blading #6",
           "date": "2026-01-17",
@@ -53561,33 +54114,6 @@
       ],
       "usage": []
     },
-    "emperor-blast-jaggy-7-60-rush": {
-      "id": "emperor-blast-jaggy-7-60-rush",
-      "line": "cx",
-      "blade": null,
-      "ratchet": "7-60",
-      "bit": "rush",
-      "lockChip": "emperor",
-      "mainBlade": "blast",
-      "assistBlade": "jaggy",
-      "overBlade": null,
-      "displayName": "Emperor Blast J 7-60 Rush",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-pid-1907463",
-          "eventName": "RC games tournament",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 40,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
     "emperor-blast-jaggy-9-60-rush": {
       "id": "emperor-blast-jaggy-9-60-rush",
       "line": "cx",
@@ -54353,6 +54879,17 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-107e-wbo-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 1,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
         }
       ],
       "usage": []
@@ -59190,6 +59727,34 @@
       ],
       "usage": []
     },
+    "emperor-peak-delta-heavy-7-60-kick": {
+      "id": "emperor-peak-delta-heavy-7-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "7-60",
+      "bit": "kick",
+      "lockChip": "emperor",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "peak",
+      "displayName": "Emperor Delta Peak H 7-60 Kick",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        }
+      ],
+      "usage": []
+    },
     "emperor-peak-delta-heavy-7-60-low-rush": {
       "id": "emperor-peak-delta-heavy-7-60-low-rush",
       "line": "cx",
@@ -59660,6 +60225,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 1,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-exlipse-arena-v-christmas-tournament",
           "eventName": "Exlipse Arena V (CHRISTMAS TOURNAMENT!!!!)",
           "date": "2026-12-25",
@@ -59668,6 +60245,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exlipse-arena-v-christmas-tournament/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
         }
       ],
       "usage": []
@@ -60104,6 +60693,34 @@
       ],
       "usage": []
     },
+    "emperor-weight-force-heavy-6-60-rush": {
+      "id": "emperor-weight-force-heavy-6-60-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "6-60",
+      "bit": "rush",
+      "lockChip": "emperor",
+      "mainBlade": "force",
+      "assistBlade": "heavy",
+      "overBlade": "weight",
+      "displayName": "Emperor Force Weight H 6-60 Rush",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
+        }
+      ],
+      "usage": []
+    },
     "emperor-weight-force-heavy-9-60-metal-taper": {
       "id": "emperor-weight-force-heavy-9-60-metal-taper",
       "line": "cx",
@@ -60128,6 +60745,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-15-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
         }
       ],
       "usage": []
@@ -60694,6 +61323,34 @@
       ],
       "usage": []
     },
+    "glory-valkyrie-bound-spike": {
+      "id": "glory-valkyrie-bound-spike",
+      "line": "ux",
+      "blade": "glory-valkyrie",
+      "ratchet": null,
+      "bit": "bound-spike",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Glory Valkyrie Bound Spike",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
+        }
+      ],
+      "usage": []
+    },
     "glory-valkyrie-dot": {
       "id": "glory-valkyrie-dot",
       "line": "ux",
@@ -60878,6 +61535,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/across-the-river-4-christmas-drive/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
         }
       ],
       "usage": []
@@ -63623,6 +64292,30 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 2,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 3,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-spin-for-initiative-the-bullet-griffons-court-the-griffons-court-5",
           "eventName": "Spin For Initiative: The Bullet Griffon’s Court @ The Griffon’s Court #5",
           "date": "2026-12-20",
@@ -63658,6 +64351,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-exlipse-arena-v-christmas-tournament",
           "eventName": "Exlipse Arena V (CHRISTMAS TOURNAMENT!!!!)",
           "date": "2026-12-25",
@@ -63666,6 +64371,78 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exlipse-arena-v-christmas-tournament/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
         }
       ],
       "usage": []
@@ -64064,6 +64841,17 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-sunday-tournament-11-01-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 1,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
         }
       ],
       "usage": []
@@ -65015,6 +65803,54 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-community-game-night-68-christmas-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
         }
       ],
       "usage": []
@@ -65191,6 +66027,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/nebo-x-legacy-holiday-bash/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
         },
         {
           "source": "wbo-winning-combos",
@@ -66647,6 +67495,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/impulse-events-meetup-11/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
         }
       ],
       "usage": []
@@ -66747,6 +67607,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/cc-bladers-beys-n-beaches-freeelo-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
         }
       ],
       "usage": []
@@ -70145,6 +71017,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/big-chillin-bad-machines-9-pokemon-battle/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
         }
       ],
       "usage": []
@@ -75431,6 +76315,34 @@
       ],
       "usage": []
     },
+    "hells-scythe-1-50-free-ball": {
+      "id": "hells-scythe-1-50-free-ball",
+      "line": "bx",
+      "blade": "hells-scythe",
+      "ratchet": "1-50",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Hells Scythe 1-50 Free Ball",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
+        }
+      ],
+      "usage": []
+    },
     "hells-scythe-1-50-unite": {
       "id": "hells-scythe-1-50-unite",
       "line": "bx",
@@ -75698,6 +76610,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/uris-birthday-party/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
         }
       ],
       "usage": []
@@ -75782,6 +76706,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/teardown-x-limited-26-10-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
         }
       ],
       "usage": []
@@ -76464,6 +77400,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
         }
       ],
       "usage": []
@@ -76753,6 +77701,61 @@
       ],
       "usage": []
     },
+    "hells-scythe-v2-5-50-narrow": {
+      "id": "hells-scythe-v2-5-50-narrow",
+      "line": "bx",
+      "blade": "hells-scythe-v2",
+      "ratchet": "5-50",
+      "bit": "narrow",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Hells Scythe V2 5-50 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 2,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
+        }
+      ],
+      "usage": []
+    },
+    "hells-scythe-v2-5-80-free-ball": {
+      "id": "hells-scythe-v2-5-80-free-ball",
+      "line": "bx",
+      "blade": "hells-scythe-v2",
+      "ratchet": "5-80",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Hells Scythe V2 5-80 Free Ball",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
+        }
+      ],
+      "usage": []
+    },
     "hells-scythe-v2-7-60-hexa": {
       "id": "hells-scythe-v2-7-60-hexa",
       "line": "bx",
@@ -76805,6 +77808,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/mcb-experimental-series-inazuma-format/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
         }
       ],
       "usage": []
@@ -77432,6 +78447,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-15-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
         }
       ],
       "usage": []
@@ -78675,6 +79714,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/psa-christmas-eve-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
         }
       ],
       "usage": []
@@ -78935,6 +79986,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-3/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 1,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
         }
       ],
       "usage": []
@@ -82311,6 +83374,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-8/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
         }
       ],
       "usage": []
@@ -85570,18 +86645,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 1,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-pid-1909753",
           "eventName": "Event:Warehouse Wreck NYC 3 Powered by Mall of Toys",
           "date": "2026-01-11",
@@ -87614,38 +88677,6 @@
       "displayName": "Wyvern Hover 9-60 Kick",
       "type": "defense",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -91131,6 +92162,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-when-they-spin-kai/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
         }
       ],
       "usage": []
@@ -91434,18 +92477,6 @@
       "displayName": "Wyvern Hover 9-60 Low Rush",
       "type": "defense",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -91982,18 +93013,6 @@
       "displayName": "Wyvern Hover 9-60 Rush",
       "type": "defense",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 34,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -93863,6 +94882,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/goblins-gauntlet-4/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
         }
       ],
       "usage": []
@@ -94317,6 +95348,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "impact-drake-1-60-free-ball": {
+      "id": "impact-drake-1-60-free-ball",
+      "line": "bx",
+      "blade": "impact-drake",
+      "ratchet": "1-60",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Impact Drake 1-60 Free Ball",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
         }
       ],
       "usage": []
@@ -99139,6 +100198,34 @@
       ],
       "usage": []
     },
+    "knight-shield-1-60-rush": {
+      "id": "knight-shield-1-60-rush",
+      "line": "bx",
+      "blade": "knight-shield",
+      "ratchet": "1-60",
+      "bit": "rush",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Knight Shield 1-60 Rush",
+      "type": "defense",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
+        }
+      ],
+      "usage": []
+    },
     "knight-shield-1-60-under-needle": {
       "id": "knight-shield-1-60-under-needle",
       "line": "bx",
@@ -100090,6 +101177,17 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 2,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-beys-n-beaches-7",
           "eventName": "Beys N Beaches #7",
           "date": "2026-12-19",
@@ -100110,6 +101208,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/blading-for-health-presented-by-innovation-montessori-academy/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
         }
       ],
       "usage": []
@@ -100362,6 +101472,66 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 1,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 3,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-dfw-beyblades-community-game-night-68-christmas-event",
           "eventName": "DFW Beyblades Community Game Night #68 – Christmas event",
           "date": "2026-12-25",
@@ -100370,6 +101540,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-community-game-night-68-christmas-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
         }
       ],
       "usage": []
@@ -100490,6 +101684,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/bursting-blades-at-the-conclave-51/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
         }
       ],
       "usage": []
@@ -101185,6 +102391,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/vortex-locals-9/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
         }
       ],
       "usage": []
@@ -110112,6 +111330,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 3,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-bursting-blades-at-the-conclave-54",
           "eventName": "Bursting Blades at The Conclave #54",
           "date": "2026-12-23",
@@ -110119,6 +111349,66 @@
           "players": 19,
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/bursting-blades-at-the-conclave-54/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
         }
       ],
       "usage": []
@@ -112358,6 +113648,42 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/beyblade-x-wacky-wednesdays-901-games-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
         }
       ],
       "usage": []
@@ -129323,6 +130649,34 @@
       ],
       "usage": []
     },
+    "normal-fang-heavy-M-85-low-orb": {
+      "id": "normal-fang-heavy-M-85-low-orb",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "M-85",
+      "bit": "low-orb",
+      "lockChip": "normal",
+      "mainBlade": "fang",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Normal Fang H M-85 Low Orb",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
+        }
+      ],
+      "usage": []
+    },
     "normal-fang-jaggy-1-60-rush": {
       "id": "normal-fang-jaggy-1-60-rush",
       "line": "cx",
@@ -137431,6 +138785,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-6/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
         }
       ],
       "usage": []
@@ -139626,6 +140992,34 @@
       ],
       "usage": []
     },
+    "phoenix-wing-1-50-metal-taper": {
+      "id": "phoenix-wing-1-50-metal-taper",
+      "line": "bx",
+      "blade": "phoenix-wing",
+      "ratchet": "1-50",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Phoenix Wing 1-50 Metal Taper",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
+        }
+      ],
+      "usage": []
+    },
     "phoenix-wing-1-50-point": {
       "id": "phoenix-wing-1-50-point",
       "line": "bx",
@@ -140092,18 +141486,6 @@
       "displayName": "Phoenix Wing 1-60 Kick",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 34,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -140794,16 +142176,6 @@
       "displayName": "Phoenix Wing 1-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -141574,6 +142946,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/winter-cup-at-the-denton-card-show/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
         }
       ],
       "usage": []
@@ -142302,16 +143686,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-challonge-ymmg9jdm",
           "eventName": "DFW Beyblades Weekly Tournament #84 Results",
           "date": "2025-12-31",
@@ -142635,18 +144009,6 @@
       "displayName": "Phoenix Wing 3-60 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 1,
-          "players": 34,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -143366,6 +144728,17 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/moco-showdown-6-moduluss-birthday/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 3,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
         }
       ],
       "usage": []
@@ -146203,6 +147576,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-8/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
         }
       ],
       "usage": []
@@ -146248,16 +147633,6 @@
       "displayName": "Phoenix Wing 7-60 Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -152726,18 +154101,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 34,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-122839",
           "eventName": "Drop Xtreme",
           "date": "2026-01-18",
@@ -157532,6 +158895,34 @@
       ],
       "usage": []
     },
+    "shark-edge-9-60-under-flat": {
+      "id": "shark-edge-9-60-under-flat",
+      "line": "bx",
+      "blade": "shark-edge",
+      "ratchet": "9-60",
+      "bit": "under-flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Edge 9-60 Under Flat",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
+        }
+      ],
+      "usage": []
+    },
     "shark-gill-1-60-low-rush": {
       "id": "shark-gill-1-60-low-rush",
       "line": "bx",
@@ -160495,6 +161886,17 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 1,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-del-rio-beyblade-league-at-pla-mor-bowling-christmas-special",
           "eventName": "Del Rio Beyblade League at Pla-Mor Bowling Christmas Special",
           "date": "2026-12-19",
@@ -161419,6 +162821,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-29-cash-out-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
         }
       ],
       "usage": []
@@ -163302,6 +164716,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/friday-night-beyblades-107l-wbo-standard-format/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
         }
       ],
       "usage": []
@@ -166437,17 +167863,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-pid-1907463",
-          "eventName": "RC games tournament",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 40,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-121983",
           "eventName": "Event",
           "date": "2025-12-29",
@@ -168408,6 +169823,17 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 3,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-19-26",
           "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/19/26",
           "date": "2026-12-19",
@@ -168440,6 +169866,42 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
         }
       ],
       "usage": []
@@ -168712,6 +170174,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-vol-14/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
         }
       ],
       "usage": []
@@ -169838,18 +171312,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 1,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-challonge-aydeja99",
           "eventName": "DFW Beyblades Community Game Night #20 Results",
           "date": "2025-12-29",
@@ -170818,6 +172280,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
         }
       ],
       "usage": []
@@ -171081,29 +172555,6 @@
       "displayName": "Shark Scale 1-70 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-pid-1907463",
-          "eventName": "RC games tournament",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 40,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 34,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -178933,6 +180384,17 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-moco-snowdown",
+          "eventName": "MoCo Snowdown",
+          "date": "2026-12-18",
+          "placement": 2,
+          "players": 10,
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/moco-snowdown/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-torneo-beyblade-x-medellin",
           "eventName": "Torneo beyblade x medellin",
           "date": "2026-12-18",
@@ -179041,6 +180503,30 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-dfw-beyblades-community-game-night-68-christmas-event",
           "eventName": "DFW Beyblades Community Game Night #68 – Christmas event",
           "date": "2026-12-25",
@@ -179049,6 +180535,42 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-community-game-night-68-christmas-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
         }
       ],
       "usage": []
@@ -179141,6 +180663,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-12-19-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
         }
       ],
       "usage": []
@@ -180204,6 +181750,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-2-brooklyn-game-knight-dec-12-12/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 2,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
         }
       ],
       "usage": []
@@ -180456,6 +182014,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
         }
       ],
       "usage": []
@@ -182320,6 +183890,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exlipse-arena-v-christmas-tournament/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
         }
       ],
       "usage": []
@@ -182978,6 +184572,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/spin-for-initiative-the-bullet-griffons-court-the-griffons-court-5/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
         }
       ],
       "usage": []
@@ -182995,18 +184601,6 @@
       "displayName": "Shark Scale 3-60 Kick",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -183509,16 +185103,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-122690",
           "eventName": "The Joyful Toad Weekly Standard #18",
           "date": "2026-01-01",
@@ -183874,16 +185458,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-126196",
           "eventName": "Weekly Humble Rumble BBX #6",
           "date": "2026-06-17",
@@ -184223,16 +185797,6 @@
       "displayName": "Shark Scale 3-60 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -187623,6 +189187,42 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 1,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 2,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 3,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-psa-weekly-12-22-open-league",
           "eventName": "PSA Weekly 12/22 (Open League & Special 1on1 Format!)",
           "date": "2026-12-22",
@@ -187631,6 +189231,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/psa-weekly-12-22-open-league/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-benbale-x-brawl11-2",
+          "eventName": "Benbale x brawl#11",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/benbale-x-brawl11-2/"
         }
       ],
       "usage": []
@@ -190021,6 +191633,150 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exlipse-arena-v-christmas-tournament/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
         }
       ],
       "usage": []
@@ -191904,6 +193660,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-community-game-night-68-christmas-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
         }
       ],
       "usage": []
@@ -192953,6 +194733,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "shark-scale-4-50-free-ball": {
+      "id": "shark-scale-4-50-free-ball",
+      "line": "bx",
+      "blade": "shark-scale",
+      "ratchet": "4-50",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Scale 4-50 Free Ball",
+      "type": "attack",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
         }
       ],
       "usage": []
@@ -196080,6 +197888,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-19-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
         }
       ],
       "usage": []
@@ -196487,16 +198319,6 @@
       "displayName": "Shark Scale 5-60 Level",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -199014,18 +200836,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 1,
-          "players": 34,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-122839",
           "eventName": "Drop Xtreme",
           "date": "2026-01-18",
@@ -200016,6 +201826,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-community-game-night-68-christmas-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
         }
       ],
       "usage": []
@@ -200481,18 +202315,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 34,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-thread-122670",
           "eventName": "GalaXy Games 2: Capricorn Cup",
           "date": "2026-01-03",
@@ -200819,6 +202641,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/cc-club-blading-at-the-villas-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
         }
       ],
       "usage": []
@@ -203565,6 +205399,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/psa-christmas-eve-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
         }
       ],
       "usage": []
@@ -204650,16 +206508,6 @@
       "displayName": "Shark Scale 9-60 Low Rush",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -206673,6 +208521,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-12-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 3,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
         }
       ],
       "usage": []
@@ -208156,6 +210016,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/metoro-shimbun-hai-beyblade-x-limited/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
         }
       ],
       "usage": []
@@ -208184,6 +210056,62 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/counter-attack-wizard-aint-so-scary/"
+        }
+      ],
+      "usage": []
+    },
+    "shatter-horus-9-80-low-orb": {
+      "id": "shatter-horus-9-80-low-orb",
+      "line": "bx",
+      "blade": "shatter-horus",
+      "ratchet": "9-80",
+      "bit": "low-orb",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shatter Horus 9-80 Low Orb",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
+        }
+      ],
+      "usage": []
+    },
+    "shatter-horus-9-80-under-needle": {
+      "id": "shatter-horus-9-80-under-needle",
+      "line": "bx",
+      "blade": "shatter-horus",
+      "ratchet": "9-80",
+      "bit": "under-needle",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shatter Horus 9-80 Under Needle",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
         }
       ],
       "usage": []
@@ -208352,6 +210280,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "shelter-drake-5-60-free-ball": {
+      "id": "shelter-drake-5-60-free-ball",
+      "line": "bx",
+      "blade": "shelter-drake",
+      "ratchet": "5-60",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shelter Drake 5-60 Free Ball",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
         }
       ],
       "usage": []
@@ -210446,6 +212402,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
         }
       ],
       "usage": []
@@ -216307,6 +218275,18 @@
           "players": 19,
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/bursting-blades-at-the-conclave-54/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
         }
       ],
       "usage": []
@@ -217664,6 +219644,34 @@
       ],
       "usage": []
     },
+    "silver-wolf-9-65-free-ball": {
+      "id": "silver-wolf-9-65-free-ball",
+      "line": "bx",
+      "blade": "silver-wolf",
+      "ratchet": "9-65",
+      "bit": "free-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Silver Wolf 9-65 Free Ball",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        }
+      ],
+      "usage": []
+    },
     "silver-wolf-9-65-wedge": {
       "id": "silver-wolf-9-65-wedge",
       "line": "bx",
@@ -217738,6 +219746,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
         }
       ],
       "usage": []
@@ -219545,6 +221565,34 @@
       ],
       "usage": []
     },
+    "suppress-superion-0-70-metal-taper": {
+      "id": "suppress-superion-0-70-metal-taper",
+      "line": "bx",
+      "blade": "suppress-superion",
+      "ratchet": "0-70",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "SiegSuperion 0-70 Metal Taper",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
+        }
+      ],
+      "usage": []
+    },
     "suppress-superion-1-50-free-ball": {
       "id": "suppress-superion-1-50-free-ball",
       "line": "bx",
@@ -219637,6 +221685,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/inbeysion-weekly-november-9th-beyblade-x/"
+        }
+      ],
+      "usage": []
+    },
+    "suppress-superion-1-50-metal-taper": {
+      "id": "suppress-superion-1-50-metal-taper",
+      "line": "bx",
+      "blade": "suppress-superion",
+      "ratchet": "1-50",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "SiegSuperion 1-50 Metal Taper",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
         }
       ],
       "usage": []
@@ -220105,6 +222181,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 3,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-bursting-blades-at-the-conclave-54",
           "eventName": "Bursting Blades at The Conclave #54",
           "date": "2026-12-23",
@@ -220134,6 +222222,18 @@
           "players": 19,
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/bursting-blades-at-the-conclave-54/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dfw-beyblades-weekly-tournament-198",
+          "eventName": "DFW Beyblades Weekly Tournament #198",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 38,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-198/"
         },
         {
           "source": "wbo-winning-combos",
@@ -220488,6 +222588,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/droolers-unlimited-2-brooklyn-game-knight-dec-12-12/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
         }
       ],
       "usage": []
@@ -220743,6 +222855,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/goblins-gauntlet-4/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
         }
       ],
       "usage": []
@@ -221110,6 +223234,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-weekly-tournament-193/"
+        }
+      ],
+      "usage": []
+    },
+    "suppress-superion-3-60-metal-taper": {
+      "id": "suppress-superion-3-60-metal-taper",
+      "line": "bx",
+      "blade": "suppress-superion",
+      "ratchet": "3-60",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "SiegSuperion 3-60 Metal Taper",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
         }
       ],
       "usage": []
@@ -222042,6 +224194,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/the-red-bey-district-29-cash-out-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
         }
       ],
       "usage": []
@@ -222214,6 +224390,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/cosmic-hearth-games-biweekly-4-pokemon-format/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
         }
       ],
       "usage": []
@@ -222326,6 +224514,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-friday-tournament-12-18-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-superstar-card-gaming-local-tournament-11-26-26",
+          "eventName": "SuperStar Card Gaming Local Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 31,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/superstar-card-gaming-local-tournament-11-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
         }
       ],
       "usage": []
@@ -222533,6 +224745,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-dfw-beyblades-community-game-night-68-christmas-event",
           "eventName": "DFW Beyblades Community Game Night #68 – Christmas event",
           "date": "2026-12-25",
@@ -222541,6 +224765,30 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-community-game-night-68-christmas-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
         }
       ],
       "usage": []
@@ -223112,6 +225360,46 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/trentino-alto-adige-beyblade-seconda-ranked-2026/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-dave-and-busters-monthly-19",
+          "eventName": "Dave and busters monthly #19",
+          "date": "2026-12-23",
+          "placement": 1,
+          "players": 49,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/dave-and-busters-monthly-19/"
+        }
+      ],
+      "usage": []
+    },
+    "suppress-superion-9-60-level": {
+      "id": "suppress-superion-9-60-level",
+      "line": "bx",
+      "blade": "suppress-superion",
+      "ratchet": "9-60",
+      "bit": "level",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "SiegSuperion 9-60 Level",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
         }
       ],
       "usage": []
@@ -223152,6 +225440,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/sundown-showdown-5/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
         }
       ],
       "usage": []
@@ -225081,34 +227381,6 @@
           "date": "2026-06-11",
           "placement": 2,
           "players": 24,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        }
-      ],
-      "usage": []
-    },
-    "tyranno-beat-1-60-unite": {
-      "id": "tyranno-beat-1-60-unite",
-      "line": "bx",
-      "blade": "tyranno-beat",
-      "ratchet": "1-60",
-      "bit": "unite",
-      "lockChip": null,
-      "mainBlade": null,
-      "assistBlade": null,
-      "overBlade": null,
-      "displayName": "Tyranno Beat 1-60 Unite",
-      "type": "attack",
-      "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 34,
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
@@ -228990,6 +231262,34 @@
       ],
       "usage": []
     },
+    "unicorn-sting-1-60-low-point": {
+      "id": "unicorn-sting-1-60-low-point",
+      "line": "bx",
+      "blade": "unicorn-sting",
+      "ratchet": "1-60",
+      "bit": "low-point",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Unicorn Sting 1-60 Low Point",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
+        }
+      ],
+      "usage": []
+    },
     "unicorn-sting-1-60-low-rush": {
       "id": "unicorn-sting-1-60-low-rush",
       "line": "bx",
@@ -229042,6 +231342,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/teardown-x-limited-7-12-26/"
+        }
+      ],
+      "usage": []
+    },
+    "unicorn-sting-1-60-narrow": {
+      "id": "unicorn-sting-1-60-narrow",
+      "line": "bx",
+      "blade": "unicorn-sting",
+      "ratchet": "1-60",
+      "bit": "narrow",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Unicorn Sting 1-60 Narrow",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-kokittoramu-kinen-beyblade-x-limited",
+          "eventName": "Kokittoramu Kinen (Beyblade X Limited)",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 26,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/kokittoramu-kinen-beyblade-x-limited/"
         }
       ],
       "usage": []
@@ -231186,16 +233514,6 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
           "eventId": "wbo-shape-center-invitationals-bey-you-ate-challonge-bracket-2025-12-30",
           "eventName": "Shape Center Invitationals: Bey, You Ate | Challonge Bracket",
           "date": "2025-12-30",
@@ -231668,17 +233986,6 @@
       "displayName": "Valkyrie Blast W 9-60 Taper",
       "type": "attack",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-pid-1907463",
-          "eventName": "RC games tournament",
-          "date": "2025-12-28",
-          "placement": 1,
-          "players": 40,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -232848,6 +235155,34 @@
       ],
       "usage": []
     },
+    "valkyrie-weight-delta-heavy-9-60-metal-taper": {
+      "id": "valkyrie-weight-delta-heavy-9-60-metal-taper",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "9-60",
+      "bit": "metal-taper",
+      "lockChip": "valkyrie",
+      "mainBlade": "delta",
+      "assistBlade": "heavy",
+      "overBlade": "weight",
+      "displayName": "Valkyrie Delta Weight H 9-60 Metal Taper",
+      "type": "balance",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
+        }
+      ],
+      "usage": []
+    },
     "valor-bison-ball": {
       "id": "valor-bison-ball",
       "line": "ux",
@@ -233275,6 +235610,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/drans-den-5/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-exl-i-solstice-week-9",
+          "eventName": "EXL I: Solstice – Week 9",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/exl-i-solstice-week-9/"
         }
       ],
       "usage": []
@@ -233575,6 +235922,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/goblins-gauntlet-4/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
         }
       ],
       "usage": []
@@ -233883,6 +236242,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/liga-vale-do-itajai-ranqueado-mensal-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
         }
       ],
       "usage": []
@@ -234635,6 +237006,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "viper-tail-9-60-taper": {
+      "id": "viper-tail-9-60-taper",
+      "line": "bx",
+      "blade": "viper-tail",
+      "ratchet": "9-60",
+      "bit": "taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Viper Tail 9-60 Taper",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
         }
       ],
       "usage": []
@@ -236911,6 +239310,34 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        }
+      ],
+      "usage": []
+    },
+    "wizard-arrow-v2-1-70-metal-taper": {
+      "id": "wizard-arrow-v2-1-70-metal-taper",
+      "line": "bx",
+      "blade": "wizard-arrow-v2",
+      "ratchet": "1-70",
+      "bit": "metal-taper",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Wizard Arrow V2 1-70 Metal Taper",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-gcb-s1t1-first-wave-2027",
+          "eventName": "GCB S1T1 – First Wave 2027",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/gcb-s1t1-first-wave-2027/"
         }
       ],
       "usage": []
@@ -242880,6 +245307,66 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/dfw-beyblades-community-game-night-68-christmas-event/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-curio-cavern-baltimore-local-saturday-tournament-12-26-26",
+          "eventName": "Curio Cavern Baltimore – Local Saturday Tournament 12/26/26",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 34,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/curio-cavern-baltimore-local-saturday-tournament-12-26-26/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
         }
       ],
       "usage": []
@@ -242897,85 +245384,6 @@
       "displayName": "Wizard Rod 1-60 Hexa",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 1,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-dk535ule",
-          "eventName": "Curio Winter Clash",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 40,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 1,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 2,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-pid-1907463",
-          "eventName": "RC games tournament",
-          "date": "2025-12-28",
-          "placement": 3,
-          "players": 40,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-thread-122057",
-          "eventName": "H-Xtreme Showdown vol.3",
-          "date": "2025-12-28",
-          "placement": 1,
-          "players": 34,
-          "stadium": "xtreme",
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -264185,6 +266593,18 @@
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
+          "eventId": "wbo-site-money-monday-16",
+          "eventName": "Money Monday #16",
+          "date": "2026-12-21",
+          "placement": 2,
+          "players": 40,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/money-monday-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
           "eventId": "wbo-site-rocket-city-bladers-weekly-beyjam-christmas-2026-edition",
           "eventName": "Rocket City Bladers Weekly Beyjam (Christmas 2026 Edition)",
           "date": "2026-12-22",
@@ -264253,6 +266673,162 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/exlipse-arena-v-christmas-tournament/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 1,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-plumpy-northwest-special-0-03-one-more-final",
+          "eventName": "Plumpy NorthWest ~Special~ 0.03 One More Final",
+          "date": "2026-12-26",
+          "placement": 2,
+          "players": 23,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/plumpy-northwest-special-0-03-one-more-final/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ide-spin-series",
+          "eventName": "IDE Spin Series",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 48,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ide-spin-series/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ohads-x-rumble-2",
+          "eventName": "Ohad’s X Rumble 2",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 12,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ohads-x-rumble-2/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-out-the-top-%e2%9c%a6-week-1",
+          "eventName": "Out-the-Top ✦ Week 1",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 60,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/out-the-top-%e2%9c%a6-week-1/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pdx-wait-i-didnt-think-youd-ban-that",
+          "eventName": "PDX Wait I Didn’t Think You’d Ban That",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 30,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pdx-wait-i-didnt-think-youd-ban-that/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-rcb-season-3-finale-dave-busters",
+          "eventName": "RCB Season 3 Finale @ Dave & Buster’s",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 20,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/rcb-season-3-finale-dave-busters/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-vanguard-x-monthly-rank",
+          "eventName": "Vanguard X Monthly Rank",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/vanguard-x-monthly-rank/"
         }
       ],
       "usage": []
@@ -266804,6 +269380,66 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/trentino-alto-adige-beyblade-seconda-ranked-2026/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-pyrolumes-bbx-16",
+          "eventName": "Pyrolume’s BBX #16",
+          "date": "2026-12-20",
+          "placement": 2,
+          "players": 11,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/pyrolumes-bbx-16/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-bsb-x-javas-1-beyblade-boogie-down-holiday-brawl",
+          "eventName": "BSB x Javas #1 Beyblade Boogie Down Holiday Brawl",
+          "date": "2026-12-26",
+          "placement": 3,
+          "players": 15,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/bsb-x-javas-1-beyblade-boogie-down-holiday-brawl/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 2,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-the-grid-is-live-ranked",
+          "eventName": "The Grid is Live – Ranked",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 14,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/the-grid-is-live-ranked/"
         }
       ],
       "usage": []
@@ -273369,6 +276005,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-x-sweaty-sundays-901-games-17",
+          "eventName": "Beyblade X Sweaty Sundays @ 901 Games #17",
+          "date": "2026-12-27",
+          "placement": 1,
+          "players": 24,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-x-sweaty-sundays-901-games-17/"
         }
       ],
       "usage": []
@@ -274219,6 +276867,34 @@
       ],
       "usage": []
     },
+    "wizard-rod-7-60-level": {
+      "id": "wizard-rod-7-60-level",
+      "line": "bx",
+      "blade": "wizard-rod",
+      "ratchet": "7-60",
+      "bit": "level",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Wizard Rod 7-60 Level",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-ptl-beyblade-x-masters-vol-3",
+          "eventName": "PTL BEYBLADE X MASTERS VOL. 3",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/ptl-beyblade-x-masters-vol-3/"
+        }
+      ],
+      "usage": []
+    },
     "wizard-rod-7-60-low-orb": {
       "id": "wizard-rod-7-60-low-orb",
       "line": "bx",
@@ -274324,17 +277000,6 @@
       "displayName": "Wizard Rod 7-60 Low Rush",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-pid-1907463",
-          "eventName": "RC games tournament",
-          "date": "2025-12-28",
-          "placement": 2,
-          "players": 40,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -277412,6 +280077,18 @@
           "stadium": "xtreme",
           "lang": "en",
           "url": "https://worldbeyblade.org/tournaments/goblins-gauntlet-4/"
+        },
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-beyblade-izmir-ranked-x-5",
+          "eventName": "Beyblade İzmir – Ranked X #5",
+          "date": "2026-12-27",
+          "placement": 3,
+          "players": 32,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/beyblade-izmir-ranked-x-5/"
         }
       ],
       "usage": []
@@ -277429,16 +280106,6 @@
       "displayName": "Wizard Rod 9-60 Hexa",
       "type": "stamina",
       "placements": [
-        {
-          "source": "wbo-winning-combos",
-          "tier": "structured",
-          "eventId": "wbo-challonge-nookarena9",
-          "eventName": "Event: Nook Arena 15",
-          "date": "2025-12-28",
-          "placement": 3,
-          "lang": "en",
-          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX"
-        },
         {
           "source": "wbo-winning-combos",
           "tier": "structured",
@@ -279732,6 +282399,34 @@
       ],
       "usage": []
     },
+    "wyvern-gale-9-60-wall-ball": {
+      "id": "wyvern-gale-9-60-wall-ball",
+      "line": "bx",
+      "blade": "wyvern-gale",
+      "ratchet": "9-60",
+      "bit": "wall-ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Wyvern Gale 9-60 Wall Ball",
+      "type": "stamina",
+      "placements": [
+        {
+          "source": "wbo-winning-combos",
+          "tier": "structured",
+          "eventId": "wbo-site-crashout-games-weekly-clash-3-x-classic",
+          "eventName": "Crashout Games Weekly Clash 3 (X Classic)",
+          "date": "2026-12-23",
+          "placement": 2,
+          "players": 21,
+          "stadium": "xtreme",
+          "lang": "en",
+          "url": "https://worldbeyblade.org/tournaments/crashout-games-weekly-clash-3-x-classic/"
+        }
+      ],
+      "usage": []
+    },
     "wyvern-gale-operate": {
       "id": "wyvern-gale-operate",
       "line": "bx",
@@ -281799,14 +284494,34 @@
       "ctx": "wbo-pid-1908116"
     },
     {
+      "line": "Event: Nook Arena 15",
+      "reason": "oltre-cutoff (2025-12-28)",
+      "ctx": "wbo-challonge-nookarena9"
+    },
+    {
+      "line": "RC games tournament",
+      "reason": "oltre-cutoff (2025-12-28)",
+      "ctx": "wbo-pid-1907463"
+    },
+    {
       "line": "RCB HoliBey Bash - Sideboard Shuffle",
       "reason": "oltre-cutoff (2025-12-27)",
       "ctx": "wbo-thread-122394"
     },
     {
+      "line": "Curio Winter Clash",
+      "reason": "oltre-cutoff (2025-12-28)",
+      "ctx": "wbo-challonge-dk535ule"
+    },
+    {
       "line": "Featherweight Fight Club 3v3 @ Lloyd Center - 22 Players 12/28/25 🪶",
       "reason": "nessun marcatore di piazzamento (deck list senza podio)",
       "ctx": "wbo-thread-122698"
+    },
+    {
+      "line": "H-Xtreme Showdown vol.3",
+      "reason": "oltre-cutoff (2025-12-28)",
+      "ctx": "wbo-thread-122057"
     },
     {
       "line": "WBO Hybrid Series 3v3 @ Lloyd Center - 20 Players 1/4/26 🌐",
@@ -282215,10 +284930,10 @@
     }
   ],
   "stats": {
-    "events": 2222,
-    "eventsWithPodium": 1770,
-    "combosResolved": 3664,
-    "placements": 18667,
-    "unresolved": 479
+    "events": 2246,
+    "eventsWithPodium": 1790,
+    "combosResolved": 3696,
+    "placements": 18846,
+    "unresolved": 483
   }
 }
