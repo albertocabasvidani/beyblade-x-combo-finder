@@ -7,10 +7,9 @@ import AffiliateDisclosure from '../../components/buy/affiliate-disclosure.astro
 import PartStats from '../../components/parts/part-stats.astro';
 import TopCombo from '../../components/parts/top-combo.astro';
 import CombosWithout from '../../components/parts/combos-without.astro';
-import { fillTopCombo } from '../../lib/top-combo';
 import { getPartGuides, moreFor, hasbroNameOf } from '../../lib/part-guides';
 import { t } from '../../i18n/ui';
-import { combosByBlade,combosByMainBlade, combosByRatchet, combosByBit, placementsByBlade, placementsByMainBlade, placementsByRatchet, placementsByBit, partMasterById, statMaxByCategory, comboById } from '../../lib/build-data';
+import { combosByBlade,combosByMainBlade, combosByRatchet, combosByBit, placementsByBlade, placementsByMainBlade, placementsByRatchet, placementsByBit, partMasterById, statMaxByCategory } from '../../lib/build-data';
 
 export async function getStaticPaths() {
   // Solo le entry non-draft: una pagina nasce dal testo scritto, non dal dataset (4.925 combo,
@@ -21,9 +20,7 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
-const { partId, category, title, author, publishedAt, updatedAt, relatedCombos } = entry.data;
-// {topCombo} nella description = la combo in testa ai dati a questa build.
-const description = fillTopCombo(entry.data.description, [...comboById.values()], category, partId);
+const { partId, category, title, description, author, publishedAt, updatedAt, relatedCombos } = entry.data;
 
 const master = partMasterById.get(`${category}:${partId}`);
 // Scala delle barre «Stats»: il massimo del catalogo per la categoria della parte, su entrambi gli stati.

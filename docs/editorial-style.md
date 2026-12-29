@@ -124,4 +124,6 @@ never written by hand. The "Where to buy" box under the article is added by the 
   name differs, it goes in brackets right after "Combos": "Best Wizard Rod Combos (Wand Wizard): Why
   1-60 Hexa Rules". Many searches use the Hasbro name ("hover wyvern", "soar phoenix", "rock golem").
 - Description: 120 to 155 characters, with the Hasbro name when it differs, and no number that ages.
+- The description uses the words of the search ("best <Name> combos") and gives a reason to open the
+  page. It does not name the combo that answers the search: the answer is in the opening of the page.
 - Ratchet and bit pages: the title starts with the name and what the part is ("Low Rush Bit: ...").

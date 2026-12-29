@@ -5,7 +5,6 @@
  */
 import { readFileSync } from 'fs';
 import { join } from 'path';
-import { fillTopCombo } from '../../src/lib/top-combo';
 import { splitFrontmatter, wordCount, shingles, jaccard, type Db, type Page, type MasterPart } from './editorial-data';
 
 export type Level = 'error' | 'warn';
@@ -105,7 +104,7 @@ export function lintFile(f: LintFile, ctx: LintCtx, batch: LintFile[], bl: Black
     const want = `Best ${part.names.tt} Combos`;
     if (!title.startsWith(want)) add(1, 'error', 'fm-title-start', `title deve cominciare con "${want}"`);
     if (title.length < 50 || title.length > 60) add(1, 'error', 'fm-title-length', `title lungo ${title.length} caratteri, ammessi 50-60`);
-    const desc = fillTopCombo(String(fm.description ?? ''), ctx.db.combos, part.category, String(fm.partId));
+    const desc = String(fm.description ?? '');
     if (desc.length < 120 || desc.length > 155) add(1, 'error', 'fm-description-length', `description lunga ${desc.length} caratteri, ammessi 120-155`);
     const hb = part.names.hasbro;
     if (hb && hb !== part.names.tt && !desc.includes(hb)) add(1, 'error', 'fm-description-hasbro', `description deve contenere il nome Hasbro "${hb}"`);
