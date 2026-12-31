@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T03:07:19.796Z",
+  "lastUpdated": "2026-12-31T03:04:34.221Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -37153,6 +37153,50 @@
       "archivedDate": "2026-12-16"
     },
     {
+      "id": "valkyrie-dark-heavy-3-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "kick",
+      "lockChip": "valkyrie",
+      "mainBlade": "dark",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Valkyrie Dark H 3-60 Kick",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 30, 2025  12:58 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-30"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-31",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-31"
+    },
+    {
       "id": "valkyrie-eclipse-assault-0-60-level",
       "line": "cx",
       "blade": null,
@@ -37333,6 +37377,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-16"
+    },
+    {
+      "id": "valkyrie-volt-heavy-1-60-kick",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "1-60",
+      "bit": "kick",
+      "lockChip": "valkyrie",
+      "mainBlade": "volt",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Valkyrie Volt H 1-60 Kick",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Dec. 30, 2025  12:58 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2025-12-30"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2026-12-31",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2026-12-31"
     },
     {
       "id": "valkyrie-volt-heavy-5-60-level",
