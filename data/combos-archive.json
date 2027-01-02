@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T03:04:03.097Z",
+  "lastUpdated": "2027-01-02T03:04:46.920Z",
   "combos": [
     {
       "id": "aero-pegasus-1-70-low-flat",
@@ -6252,6 +6252,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-08"
+    },
+    {
+      "id": "emperor-brave-heavy-6-60-rush",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "6-60",
+      "bit": "rush",
+      "lockChip": "emperor",
+      "mainBlade": "brave",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Emperor Brave H 6-60 Rush",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "WBO — Jan. 01, 2026  7:55 AM",
+          "url": "https://worldbeyblade.org/Thread-Winning-Combinations-at-WBO-Organized-Events-Beyblade-X-BBX",
+          "weight": 0.95,
+          "date": "2026-01-01"
+        }
+      ],
+      "dateAdded": "2026-06-17",
+      "dateUpdated": "2027-01-02",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2027-01-02"
     },
     {
       "id": "emperor-brave-heavy-7-60-low-rush",
@@ -16962,6 +17006,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-12-23"
+    },
+    {
+      "id": "normal-blast-heavy-3-60-wall-ball",
+      "line": "cx",
+      "blade": null,
+      "ratchet": "3-60",
+      "bit": "wall-ball",
+      "lockChip": "normal",
+      "mainBlade": "blast",
+      "assistBlade": "heavy",
+      "overBlade": null,
+      "displayName": "Normal Blast H 3-60 Wall Ball",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Aero Pegasus Tournament",
+          "url": "https://www.metabeys.com/events/1767069906057",
+          "weight": 1,
+          "date": "2026-01-01"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2027-01-02",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2027-01-02"
     },
     {
       "id": "normal-blast-heavy-7-70-low-rush",
@@ -30269,6 +30357,50 @@
       "archivedDate": "2026-12-13"
     },
     {
+      "id": "shark-scale-1-70-ball",
+      "line": "bx",
+      "blade": "shark-scale",
+      "ratchet": "1-70",
+      "bit": "ball",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Shark Scale 1-70 Ball",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Aero Pegasus Tournament",
+          "url": "https://www.metabeys.com/events/1767069906057",
+          "weight": 1,
+          "date": "2026-01-01"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2027-01-02",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2027-01-02"
+    },
+    {
       "id": "shark-scale-1-70-trans-kick",
       "line": "bx",
       "blade": "shark-scale",
@@ -31370,6 +31502,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-12"
+    },
+    {
+      "id": "silver-wolf-5-60-rubber-accel",
+      "line": "bx",
+      "blade": "silver-wolf",
+      "ratchet": "5-60",
+      "bit": "rubber-accel",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Silver Wolf 5-60 Rubber Accel",
+      "type": "stamina",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Aero Pegasus Tournament",
+          "url": "https://www.metabeys.com/events/1767069906057",
+          "weight": 1,
+          "date": "2026-01-01"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2027-01-02",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2027-01-02"
     },
     {
       "id": "silver-wolf-6-60-point",
@@ -34604,6 +34780,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 365d)",
       "archivedDate": "2026-10-25"
+    },
+    {
+      "id": "tyranno-beat-5-70-level",
+      "line": "bx",
+      "blade": "tyranno-beat",
+      "ratchet": "5-70",
+      "bit": "level",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Tyranno Beat 5-70 Level",
+      "type": "attack",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Aero Pegasus Tournament",
+          "url": "https://www.metabeys.com/events/1767069906057",
+          "weight": 1,
+          "date": "2026-01-01"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2027-01-02",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2027-01-02"
     },
     {
       "id": "tyranno-beat-6-60-orb",
@@ -39030,6 +39250,50 @@
       "windows": {},
       "archivedReason": "no-fresh-evidence (cutoff 12m)",
       "archivedDate": "2026-09-12"
+    },
+    {
+      "id": "whale-wave-1-60-under-flat",
+      "line": "bx",
+      "blade": "whale-wave",
+      "ratchet": "1-60",
+      "bit": "under-flat",
+      "lockChip": null,
+      "mainBlade": null,
+      "assistBlade": null,
+      "overBlade": null,
+      "displayName": "Whale Wave 1-60 Under Flat",
+      "type": "balance",
+      "score": 0,
+      "scoreBreakdown": {
+        "performance": 0,
+        "presence": 0,
+        "corroboration": 0,
+        "tournamentEvents": 0,
+        "wins": 0,
+        "topCutAppearances": 0
+      },
+      "tags": [
+        "theory-only"
+      ],
+      "notes": "",
+      "sources": [
+        {
+          "name": "MetaBeys — LGHS Aero Pegasus Tournament",
+          "url": "https://www.metabeys.com/events/1767069906057",
+          "weight": 1,
+          "date": "2026-01-01"
+        }
+      ],
+      "dateAdded": "2026-06-18",
+      "dateUpdated": "2027-01-02",
+      "evidence": {
+        "placements": [],
+        "usage": [],
+        "mentions": []
+      },
+      "windows": {},
+      "archivedReason": "no-fresh-evidence (cutoff 365d)",
+      "archivedDate": "2027-01-02"
     },
     {
       "id": "whale-wave-1-70-taper",
